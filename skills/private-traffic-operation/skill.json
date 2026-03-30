@@ -1,0 +1,90 @@
+{
+  "name": "private-traffic-operation",
+  "version": "1.0.0",
+  "description": "私域流量运营技能，解决流量获取成本高、用户留存率低、变现转化困难、数据资产分散等实践痛点，培养具备私域引流、社群运营、会员体系搭建、变现转化、数据整合等全链路运营能力的专业人才",
+  "type": "professional",
+  "category": "ecommerce-private",
+  "difficulty": "intermediate",
+  "tags": [
+    "私域流量",
+    "微信运营",
+    "社群运营",
+    "会员体系",
+    "私域电商",
+    "用户运营",
+    "私域变现"
+  ],
+  "prerequisites": [
+    "具备基本的电商知识",
+    "了解微信生态",
+    "具备良好的沟通能力"
+  ],
+  "learning_objectives": [
+    "掌握私域流量全链路运营能力",
+    "能够独立完成私域引流与获客",
+    "具备社群运营与管理能力",
+    "掌握会员体系搭建方法",
+    "具备私域变现转化能力",
+    "建立数据驱动的私域运营思维"
+  ],
+  "target_audience": [
+    "电商从业者",
+    "运营新人",
+    "品牌方运营人员",
+    "创业者和个人IP"
+  ],
+  "level": "四级渐进式教学架构",
+  "modules": [
+    {
+      "id": "module1",
+      "title": "私域引流与获客",
+      "description": "私域引流全流程，包括引流渠道选择、引流内容设计、引流路径优化、引流工具使用、裂变引流、付费引流、线下引流等"
+    },
+    {
+      "id": "module2",
+      "title": "社群运营与管理",
+      "description": "社群运营核心能力，包括社群定位、社群建设、社群活跃、社群价值输出、社群转化等"
+    },
+    {
+      "id": "module3",
+      "title": "会员体系搭建",
+      "description": "会员体系设计方法，包括会员等级体系、会员权益体系、会员成长体系、会员运营策略等"
+    },
+    {
+      "id": "module4",
+      "title": "私域变现转化",
+      "description": "私域变现方法论，包括产品体系设计、转化路径设计、销售话术优化、客户关系管理等"
+    },
+    {
+      "id": "module5",
+      "title": "私域数据运营",
+      "description": "数据驱动私域运营，包括数据采集、数据整合、数据分析、数据应用等"
+    }
+  ],
+  "practice_focus": [
+    {
+      "pain_point": "流量获取成本高",
+      "solution": "引流渠道策略+引流内容设计+引流路径优化+引流工具利用"
+    },
+    {
+      "pain_point": "用户留存率低",
+      "solution": "欢迎响应机制+价值输出计划+用户分层运营+流失预警机制"
+    },
+    {
+      "pain_point": "变现转化困难",
+      "solution": "产品体系设计+信任建立路径+转化时机把握+转化话术优化"
+    },
+    {
+      "pain_point": "数据资产分散",
+      "solution": "数据采集体系+数据打通整合+数据标签体系+数据应用场景"
+    }
+  ],
+  "reference_files": [
+    "curriculum/outline.md",
+    "references/platforms.md",
+    "references/cases.md"
+  ],
+  "author": "Stigmergy Edu Team",
+  "created_date": "2026-02-27",
+  "updated_date": "2026-02-27"
+}

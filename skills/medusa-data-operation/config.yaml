@@ -1,0 +1,249 @@
+skill:
+  name: medusa-data-operation
+  display_name: Medusa数据运营
+  description: 基于Medusa开源电商平台的数据运营技能
+  version: "1.0.0"
+  author: 电商实战专家团队
+
+# 渐进式用户级别配置
+progressive_levels:
+  - level: 1
+    name: Beginner
+    description: 初级 - 数据基础认知能力
+    focus_areas:
+      - 电商数据基本概念
+      - 核心指标理解
+      - 数据报表查看
+      - 基础数据整理
+    learning_objectives:
+      - 理解GMV、客单价、转化率、UV、PV等核心指标
+      - 掌握Medusa后台数据查看方法
+      - 能够进行基础数据记录和统计
+      - 能够理解数据图表的含义
+    task_count: 5
+
+  - level: 2
+    name: Intermediate
+    description: 中级 - 数据分析能力
+    focus_areas:
+      - 数据API提取
+      - 数据清洗处理
+      - 统计分析方法
+      - 数据可视化制作
+    learning_objectives:
+      - 能够使用Medusa API提取数据
+      - 掌握数据清洗和处理方法
+      - 能够进行多维度数据分析
+      - 能够制作数据分析报告
+    task_count: 8
+
+  - level: 3
+    name: Advanced
+    description: 高级 - 数据洞察能力
+    focus_areas:
+      - 数据指标体系设计
+      - 深度分析方法
+      - 业务洞察提炼
+      - 决策支持建议
+    learning_objectives:
+      - 能够设计完整的数据指标体系
+      - 掌握高级数据分析方法
+      - 能够从数据中提炼业务洞察
+      - 能够基于数据提出决策建议
+    task_count: 6
+
+  - level: 4
+    name: Expert
+    description: 专家级 - 数据战略能力
+    focus_areas:
+      - 数据体系建设
+      - 数据团队管理
+      - 数据驱动项目
+      - 数据创新探索
+    learning_objectives:
+      - 能够设计和建设数据运营体系
+      - 能够推动数据文化建设
+      - 能够主导数据驱动业务优化项目
+      - 能够探索数据价值的新应用
+    task_count: 4
+
+# 核心教学模块
+teaching_modules:
+  - module_id: sales_analytics
+    name: 销售数据分析
+    description: GMV、客单价、转化率、复购率等核心指标分析
+    duration: 8课时
+    lessons:
+      - 销售数据指标体系
+      - GMV与收入分析
+      - 客单价分析
+      - 转化率分析
+      - 复购率分析
+      - 销售趋势分析
+      - 销售分布分析
+      - 销售报告撰写
+
+  - module_id: traffic_analytics
+    name: 流量数据分析
+    description: UV、PV、跳出率、会话时长等流量指标分析
+    duration: 6课时
+    lessons:
+      - 流量数据指标体系
+      - 流量来源分析
+      - 用户行为路径分析
+      - 流量质量评估
+      - 流量转化漏斗
+      - 流量优化策略
+
+  - module_id: product_analytics
+    name: 商品数据分析
+    description: 热销商品、滞销商品、关联销售分析
+    duration: 6课时
+    lessons:
+      - 商品数据指标体系
+      - 热销商品分析
+      - 滞销商品分析
+      - 商品关联分析
+      - 商品效率评估
+      - 商品优化策略
+
+  - module_id: customer_analytics
+    name: 客户数据分析
+    description: 客户画像、RFM分层、生命周期价值分析
+    duration: 8课时
+    lessons:
+      - 客户数据指标体系
+      - 客户画像构建
+      - RFM客户分层
+      - 客户生命周期价值
+      - 客户行为分析
+      - 客户留存分析
+      - 客户流失预警
+      - 客户运营策略
+
+# 实训任务配置
+practical_tasks:
+  basic_tasks:
+    - task_id: data_basic_01
+      title: 核心销售指标认知
+      description: 理解GMV、客单价、转化率等核心销售指标
+      difficulty: 1
+      estimated_time: 30分钟
+    - task_id: data_basic_02
+      title: 后台数据查看操作
+      description: 掌握Medusa后台数据查看功能
+      difficulty: 1
+      estimated_time: 30分钟
+    - task_id: data_basic_03
+      title: 基础数据整理
+      description: 使用表格工具进行基础数据整理
+      difficulty: 1
+      estimated_time: 30分钟
+
+  intermediate_tasks:
+    - task_id: data_inter_01
+      title: API数据提取
+      description: 使用Medusa API提取销售数据
+      difficulty: 2
+      estimated_time: 60分钟
+    - task_id: data_inter_02
+      title: 数据清洗与处理
+      description: 掌握数据清洗和处理方法
+      difficulty: 2
+      estimated_time: 60分钟
+    - task_id: data_inter_03
+      title: 销售趋势分析
+      description: 分析销售数据的时间趋势
+      difficulty: 2
+      estimated_time: 60分钟
+    - task_id: data_inter_04
+      title: 流量来源分析
+      description: 分析不同流量渠道的效果
+      difficulty: 2
+      estimated_time: 60分钟
+
+  advanced_tasks:
+    - task_id: data_adv_01
+      title: 客户RFM分层分析
+      description: 构建RFM客户分层模型
+      difficulty: 3
+      estimated_time: 120分钟
+    - task_id: data_adv_02
+      title: 数据指标体系设计
+      description: 设计完整的数据指标体系
+      difficulty: 3
+      estimated_time: 120分钟
+    - task_id: data_adv_03
+      title: 数据驱动优化方案
+      description: 基于数据洞察提出优化建议
+      difficulty: 3
+      estimated_time: 120分钟
+
+# 数据源配置
+data_sources:
+  - name: Orders API
+    description: 订单数据接口
+    capabilities:
+      - 订单列表查询
+      - 订单详情获取
+      - 订单统计汇总
+      - 订单状态分析
+  - name: Products API
+    description: 商品数据接口
+    capabilities:
+      - 商品列表查询
+      - 商品销售统计
+      - 商品库存分析
+  - name: Customers API
+    description: 客户数据接口
+    capabilities:
+      - 客户列表查询
+      - 客户行为追踪
+      - 客户价值分析
+  - name: Analytics API
+    description: 分析数据接口
+    capabilities:
+      - 销售报表
+      - 流量报表
+      - 转化漏斗
+
+# 评估配置
+assessment:
+  process_evaluation:
+    weight: 60%
+    criteria:
+      - name: 课堂参与
+        weight: 15%
+      - name: 实训操作
+        weight: 25%
+      - name: 阶段作业
+        weight: 20%
+  result_evaluation:
+    weight: 40%
+    criteria:
+      - name: 期末考试
+        weight: 20%
+      - name: 综合项目
+        weight: 20%
+
+# 数据分析工具配置
+analysis_tools:
+  primary:
+    - Medusa Admin Dashboard
+    - Google Analytics
+    - Excel/Google Sheets
+  advanced:
+    - Python (Pandas, NumPy)
+    - SQL
+    - Tableau/PowerBI
+
+# 数据安全配置
+data_security:
+  access_control:
+    - 基于角色的权限管理
+    - 数据访问日志
+    - 敏感数据脱敏
+  compliance:
+    - GDPR合规
+    - 数据存储加密
+    - 数据备份策略

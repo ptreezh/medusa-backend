@@ -1,0 +1,32 @@
+evolution:
+  enabled: true
+  mode: auto  # auto | manual | hybrid
+  
+  scheduling:
+    interval_minutes: 30
+    max_duration_seconds: 120
+    max_changes_per_cycle: 5
+    
+  quality_gates:
+    enabled: true
+    min_overall_score: 0.85
+    thresholds:
+      accuracy: 0.90
+      completeness: 0.85
+      freshness: 0.80
+      consistency: 0.90
+      
+  decision_making:
+    llm_provider: qwen
+    model: qwen-max
+    temperature: 0.7
+    
+  notifications:
+    on_success: true
+    on_failure: true
+    on_threshold_breach: true
+    
+  logging:
+    level: info
+    retention_days: 30
+    detailed_logging: true

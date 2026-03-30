@@ -1,0 +1,205 @@
+{
+  "code": "AM001",
+  "name": "AI智能营销",
+  "level": "professional",
+  "duration": "56课时",
+  "prerequisites": [
+    "营销基础",
+    "电商运营实务",
+    "数据分析基础"
+  ],
+  "pain_points": [
+    {
+      "id": "pp01",
+      "name": "工具选择困难",
+      "description": "市场上AI营销工具繁多，功能重叠但各有优劣，企业和营销人员往往不知道如何选择合适的工具",
+      "solution": "设置AI工具选型模块，提供完整工具评估框架和选型决策树"
+    },
+    {
+      "id": "pp02",
+      "name": "提示词写得差",
+      "description": "很多营销人员感觉AI工具不好用，生成的内容总是差强人意，核心原因是提示词设计能力不足",
+      "solution": "将提示词工程作为核心技能进行系统培训，提供200+提示词模板"
+    },
+    {
+      "id": "pp03",
+      "name": "效果难以评估",
+      "description": "AI生成的内容效果如何？投放后能否带来转化提升？这些都是营销人员面临的难题",
+      "solution": "引入AI营销效果评估体系，教授A/B测试方法和数据驱动优化"
+    },
+    {
+      "id": "pp04",
+      "name": "实战能力不足",
+      "description": "很多AI营销课程停留在工具教学层面，学生毕业后发现无法独立完成真实的营销项目",
+      "solution": "设置完整企业级AI营销项目，全流程模拟真实工作场景"
+    }
+  ],
+  "modules": [
+    {
+      "id": "mod01",
+      "name": "AI营销工具入门与选型",
+      "lessons": ["lesson01", "lesson02"],
+      "duration": "6课时",
+      "objectives": [
+        "理解AI营销的定义和发展历程",
+        "了解AI营销工具生态（2024-2026版）",
+        "掌握主流AI工具的选择方法",
+        "建立工具评估框架和选型决策树"
+      ]
+    },
+    {
+      "id": "mod02",
+      "name": "AI内容创作",
+      "lessons": ["lesson03", "lesson04", "lesson05", "lesson06"],
+      "duration": "14课时",
+      "objectives": [
+        "掌握AI文案创作工具和方法",
+        "掌握AI图片生成工具和方法",
+        "掌握AI视频制作工具和方法",
+        "掌握提示词工程核心技巧（CO-STAR、BROKE等框架）",
+        "能够独立完成AI营销内容创作"
+      ]
+    },
+    {
+      "id": "mod03",
+      "name": "AI数据分析",
+      "lessons": ["lesson07", "lesson08", "lesson09", "lesson10"],
+      "duration": "8课时",
+      "objectives": [
+        "掌握AI市场分析方法",
+        "掌握AI用户洞察技术",
+        "了解AI效果预测应用",
+        "能够运用AI工具进行营销数据分析"
+      ]
+    },
+    {
+      "id": "mod04",
+      "name": "AI智能客服",
+      "lessons": ["lesson11", "lesson12", "lesson13", "lesson14"],
+      "duration": "8课时",
+      "objectives": [
+        "理解智能客服的技术原理",
+        "掌握智能客服系统搭建方法",
+        "熟悉智能客服对话设计",
+        "能够进行智能客服效果优化"
+      ]
+    },
+    {
+      "id": "mod05",
+      "name": "AI数字人与自动化营销",
+      "lessons": ["lesson15", "lesson16", "lesson17", "lesson18"],
+      "duration": "8课时",
+      "objectives": [
+        "了解AI数字人技术原理",
+        "掌握AI主播应用方法",
+        "熟悉营销自动化流程设计",
+        "能够设计AI数字人营销方案"
+      ]
+    },
+    {
+      "id": "mod06",
+      "name": "综合实战与效果评估",
+      "lessons": ["lesson19", "lesson20", "lesson21", "lesson22", "lesson23", "lesson24"],
+      "duration": "12课时",
+      "objectives": [
+        "完成AI营销全流程实训",
+        "掌握AI营销效果评估方法",
+        "能够独立制定AI营销方案",
+        "具备解决实际问题的能力",
+        "达到AI营销岗位要求"
+      ]
+    }
+  ],
+  "practices": [
+    {
+      "id": "practice01",
+      "name": "AI工具选型分析实训",
+      "type": "analysis",
+      "duration": "4课时",
+      "description": "分析不同AI营销工具特点，制定工具选择策略，使用工具评估矩阵进行决策"
+    },
+    {
+      "id": "practice02",
+      "name": "AI内容创作实训",
+      "type": "design",
+      "duration": "4课时",
+      "description": "运用AI工具完成营销文案、图片、视频创作，重点训练提示词优化技能"
+    },
+    {
+      "id": "practice03",
+      "name": "AI数据分析实训",
+      "type": "analysis",
+      "duration": "4课时",
+      "description": "运用AI工具进行市场分析和用户洞察"
+    },
+    {
+      "id": "practice04",
+      "name": "智能客服搭建实训",
+      "type": "design",
+      "duration": "4课时",
+      "description": "搭建企业智能客服系统并进行对话设计"
+    },
+    {
+      "id": "practice05",
+      "name": "AI数字人直播实训",
+      "type": "design",
+      "duration": "4课时",
+      "description": "使用AI数字人工具完成直播带货方案设计和实操"
+    },
+    {
+      "id": "practice06",
+      "name": "AI营销效果评估实训",
+      "type": "analysis",
+      "duration": "4课时",
+      "description": "建立AI营销效果评估体系，完成A/B测试和数据分析"
+    },
+    {
+      "id": "practice07",
+      "name": "综合实战项目",
+      "type": "project",
+      "duration": "8课时",
+      "description": "完成AI营销项目全流程实战，形成可展示的作品集"
+    }
+  ],
+  "assessment": {
+    "theoretical": 30,
+    "practical": 70,
+    "components": {
+      "class_participation": 10,
+      "homework": 10,
+      "midterm_exam": 10,
+      "practice_tasks": 30,
+      "comprehensive_project": 30,
+      "effectiveness_evaluation": 10
+    },
+    "criteria": {
+      "excellent": "90-100",
+      "good": "80-89",
+      "pass": "60-79",
+      "fail": "0-59"
+    }
+  },
+  "outcomes": [
+    "具备AI营销全流程应用能力",
+    "能够独立运用AI工具开展营销工作",
+    "掌握AI内容创作技能",
+    "具备AI数据分析能力",
+    "了解AI数字人和自动化营销应用",
+    "具备AI营销效果评估能力",
+    "能够独立完成企业级AI营销项目"
+  ],
+  "resources": {
+    "toolbox": "提供ChatGPT、Claude、Midjourney、Runway等主流工具的访问指南",
+    "prompt_library": "200+可直接使用的提示词模板",
+    "assessment_dashboard": "AI营销效果评估模拟工具和模板",
+    "case_library": "持续更新的AI营销成功案例库",
+    "portfolio_template": "帮助学生整理实训成果的作品集模板"
+  },
+  "frontier_tools": [
+    "GPT-4o及Claude 3.5 Sonnet",
+    "Sora、Runway Gen-3、Pika Labs",
+    "Midjourney V6、Stable Diffusion 3",
+    "HeyGen、D-ID数字人工具",
+    "AI营销自动化平台"
+  ]
+}

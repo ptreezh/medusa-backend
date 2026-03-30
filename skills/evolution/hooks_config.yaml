@@ -1,0 +1,174 @@
+# 进化系统Hooks配置 - V3.0
+# 用于iFlow CLI + Windows计划任务 实现不眠不休持续进化
+
+hooks:
+  # ===== iFlow系统级Hooks (需要在用户iFlow配置中启用) =====
+  iflow_system_hooks:
+    on_tool_call:
+      enabled: true
+      script: "scripts/evolution/hook_tool_call.py"
+      description: "每次工具调用后检查进化需求"
+      
+    on_message:
+      enabled: true  
+      script: "scripts/evolution/hook_message.py"
+      description: "每次消息后处理任务队列"
+      async: true
+      
+    on_session_start:
+      enabled: true
+      script: "scripts/evolution/hook_session_start.py"
+      description: "会话开始初始化进化引擎"
+      
+    on_session_end:
+      enabled: true
+      script: "scripts/evolution/hook_session_end.py"
+      description: "会话结束保存状态"
+
+  # ===== 定时触发器 (Windows计划任务) =====
+  - name: "on_schedule_tick"
+    trigger: "time_elapsed"
+    interval: 300  # 5分钟检查一次（生产环境用300秒）
+    actions:
+      - name: "health_check"
+        type: "system"
+        description: "系统健康检查"
+      - name: "queue_processing"
+        type: "evolution"
+        description: "处理任务队列"
+      - name: "decision_engine"
+        type: "evolution"
+        description: "AI决策是否需要进化"
+    enabled: true
+
+  # ===== 短间隔触发器 (每分钟) =====
+  - name: "on_minute_tick"
+    trigger: "time_elapsed"
+    interval: 60  # 1分钟
+    actions:
+      - name: "task_queue_check"
+        type: "queue"
+        description: "检查待处理任务"
+      - name: "deadlock_detection"
+        type: "safety"
+        description: "死锁检测"
+    enabled: true
+
+  # ===== 文件变更触发 =====
+  - name: "on_content_change"
+    trigger: "file_changed"
+    files:
+      - "curriculum-packages/**/*.md"
+      - "skills/**/*.md"
+      - "progress_log.md"
+      - "feature_list.json"
+    actions:
+      - name: "quality_check"
+        type: "quality"
+        description: "内容质量检查"
+      - name: "consistency_verify"
+        type: "quality"
+        description: "一致性验证"
+    enabled: true
+
+  # ===== 用户反馈触发 =====
+  - name: "on_feedback_received"
+    trigger: "user_feedback"
+    actions:
+      - name: "feedback_analyze"
+        type: "analysis"
+        description: "分析用户反馈"
+      - name: "priority_update"
+        type: "planning"
+        description: "更新任务优先级"
+    enabled: true
+
+  # ===== 进化前快照 =====
+  - name: "pre_evolution_snapshot"
+    trigger: "before_evolution"
+    actions:
+      - name: "create_snapshot"
+        type: "snapshot"
+        description: "创建进化前快照"
+    enabled: true
+
+  # ===== 进化后验证 =====
+  - name: "post_evolution_verify"
+    trigger: "after_evolution"
+    actions:
+      - name: "quality_gate"
+        type: "quality"
+        description: "质量门禁检查"
+      - name: "update_log"
+        type: "logging"
+        description: "更新进化日志"
+    enabled: true
+
+# ===== Windows计划任务配置 =====
+windows_scheduler:
+  # 每分钟运行的任务（高优先级）
+  minute_tasks:
+    - name: "EvolutionMinuteCheck"
+      script: "scripts/evolution/hook_timer.py"
+      trigger: "minute"
+      enabled: true
+      
+  # 每5分钟运行的任务（常规检查）
+  five_minute_tasks:
+    - name: "EvolutionHealthCheck"
+      script: "scripts/evolution/health_check.py"
+      trigger: "every_5_minutes"
+      enabled: true
+      
+    - name: "EvolutionDecision"
+      script: "scripts/evolution/decision_engine.py"
+      trigger: "every_5_minutes"
+      enabled: true
+
+# ===== 质量门禁配置 =====
+quality_gate:
+  min_score: 0.85
+  checkpoints:
+    accuracy: 0.90      # 准确性
+    completeness: 0.85  # 完整性
+    freshness: 0.80     # 新鲜度
+    consistency: 0.90   # 一致性
+  auto_rollback: true   # 不达标自动回滚
+
+# ===== 快照配置 =====
+snapshot:
+  max_snapshots: 20
+  auto_cleanup: true
+  retention_days: 30
+  path: ".evolution/snapshots"
+
+# ===== 任务队列配置 =====
+work_queue:
+  backend: "file"
+  path: ".evolution/queue.json"
+  max_size: 1000
+  ttl: 86400  # 24小时
+  retry:
+    max_attempts: 3
+    backoff_seconds: 30
+
+# ===== 状态持久化配置 =====
+state_persistence:
+  enabled: true
+  path: ".evolution/state.json"
+  sync_interval: 60  # 60秒同步一次
+  checkpoint_interval: 300  # 5分钟检查点
+
+# ===== 死锁检测配置 =====
+deadlock_detection:
+  enabled: true
+  task_timeout: 600  # 任务10分钟无进展视为死锁
+  consecutive_fail_threshold: 5  # 连续5次失败触发重置
+  auto_recovery: true
+
+# ===== 不眠不休运行配置 =====
+ever_running:
+  enabled: true
+  mode: "daemon"  # daemon 或 scheduler
+  max_concurrent_tasks: 3
+  idle_power_mode: false  # 空闲时是否进入低功耗模式

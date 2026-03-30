@@ -1,0 +1,648 @@
+{
+  "version": "1.0",
+  "created": "2026-03-01T12:59:03.519280",
+  "phases": [
+    {
+      "name": "第一阶段：基础文件检查",
+      "tasks": [
+        {
+          "id": "check_ai-customer-service",
+          "name": "检查 ai-customer-service 基础文件",
+          "skill": "ai-customer-service",
+          "action": "check_files",
+          "status": "pending"
+        },
+        {
+          "id": "check_ai-marketing-operation",
+          "name": "检查 ai-marketing-operation 基础文件",
+          "skill": "ai-marketing-operation",
+          "action": "check_files",
+          "status": "pending"
+        },
+        {
+          "id": "check_cross-border-logistics",
+          "name": "检查 cross-border-logistics 基础文件",
+          "skill": "cross-border-logistics",
+          "action": "check_files",
+          "status": "pending"
+        },
+        {
+          "id": "check_cross-border-operation",
+          "name": "检查 cross-border-operation 基础文件",
+          "skill": "cross-border-operation",
+          "action": "check_files",
+          "status": "pending"
+        },
+        {
+          "id": "check_e-commerce-scraper",
+          "name": "检查 e-commerce-scraper 基础文件",
+          "skill": "e-commerce-scraper",
+          "action": "check_files",
+          "status": "pending"
+        },
+        {
+          "id": "check_live-streaming-ecommerce",
+          "name": "检查 live-streaming-ecommerce 基础文件",
+          "skill": "live-streaming-ecommerce",
+          "action": "check_files",
+          "status": "pending"
+        },
+        {
+          "id": "check_medusa-data-operation",
+          "name": "检查 medusa-data-operation 基础文件",
+          "skill": "medusa-data-operation",
+          "action": "check_files",
+          "status": "pending"
+        },
+        {
+          "id": "check_medusa-ecommerce-training",
+          "name": "检查 medusa-ecommerce-training 基础文件",
+          "skill": "medusa-ecommerce-training",
+          "action": "check_files",
+          "status": "pending"
+        },
+        {
+          "id": "check_medusa-marketing",
+          "name": "检查 medusa-marketing 基础文件",
+          "skill": "medusa-marketing",
+          "action": "check_files",
+          "status": "pending"
+        },
+        {
+          "id": "check_medusa-store-operation",
+          "name": "检查 medusa-store-operation 基础文件",
+          "skill": "medusa-store-operation",
+          "action": "check_files",
+          "status": "pending"
+        },
+        {
+          "id": "check_private-traffic-operation",
+          "name": "检查 private-traffic-operation 基础文件",
+          "skill": "private-traffic-operation",
+          "action": "check_files",
+          "status": "pending"
+        },
+        {
+          "id": "check_social-commerce-operation",
+          "name": "检查 social-commerce-operation 基础文件",
+          "skill": "social-commerce-operation",
+          "action": "check_files",
+          "status": "pending"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "name": "第二阶段：课程内容完善",
+      "tasks": [
+        {
+          "id": "assessment_private-traffic-operation",
+          "name": "创建 private-traffic-operation 考核标准",
+          "skill": "private-traffic-operation",
+          "action": "create_assessment",
+          "status": "pending"
+        },
+        {
+          "id": "assessment_social-commerce-operation",
+          "name": "创建 social-commerce-operation 考核标准",
+          "skill": "social-commerce-operation",
+          "action": "create_assessment",
+          "status": "pending"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "name": "第三阶段：质量提升",
+      "tasks": [
+        {
+          "id": "quality_review",
+          "name": "代码质量审查",
+          "skill": "all",
+          "action": "quality_review",
+          "status": "pending"
+        },
+        {
+          "id": "docs_improve",
+          "name": "文档改进",
+          "skill": "all",
+          "action": "improve_docs",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_ai-customer-service",
+          "name": "提升 ai-customer-service 课件质量",
+          "skill": "ai-customer-service",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_ai-marketing-operation",
+          "name": "提升 ai-marketing-operation 课件质量",
+          "skill": "ai-marketing-operation",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_cross-border-logistics",
+          "name": "提升 cross-border-logistics 课件质量",
+          "skill": "cross-border-logistics",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_cross-border-operation",
+          "name": "提升 cross-border-operation 课件质量",
+          "skill": "cross-border-operation",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_e-commerce-scraper",
+          "name": "提升 e-commerce-scraper 课件质量",
+          "skill": "e-commerce-scraper",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_live-streaming-ecommerce",
+          "name": "提升 live-streaming-ecommerce 课件质量",
+          "skill": "live-streaming-ecommerce",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_medusa-data-operation",
+          "name": "提升 medusa-data-operation 课件质量",
+          "skill": "medusa-data-operation",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_medusa-ecommerce-training",
+          "name": "提升 medusa-ecommerce-training 课件质量",
+          "skill": "medusa-ecommerce-training",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_medusa-marketing",
+          "name": "提升 medusa-marketing 课件质量",
+          "skill": "medusa-marketing",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_medusa-store-operation",
+          "name": "提升 medusa-store-operation 课件质量",
+          "skill": "medusa-store-operation",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_private-traffic-operation",
+          "name": "提升 private-traffic-operation 课件质量",
+          "skill": "private-traffic-operation",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_social-commerce-operation",
+          "name": "提升 social-commerce-operation 课件质量",
+          "skill": "social-commerce-operation",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "create_practice_ai-customer-service",
+          "name": "创建 ai-customer-service 实践任务",
+          "skill": "ai-customer-service",
+          "action": "create_practice",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_practice_ai-marketing-operation",
+          "name": "创建 ai-marketing-operation 实践任务",
+          "skill": "ai-marketing-operation",
+          "action": "create_practice",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_practice_cross-border-logistics",
+          "name": "创建 cross-border-logistics 实践任务",
+          "skill": "cross-border-logistics",
+          "action": "create_practice",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_practice_cross-border-operation",
+          "name": "创建 cross-border-operation 实践任务",
+          "skill": "cross-border-operation",
+          "action": "create_practice",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_practice_e-commerce-scraper",
+          "name": "创建 e-commerce-scraper 实践任务",
+          "skill": "e-commerce-scraper",
+          "action": "create_practice",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_practice_live-streaming-ecommerce",
+          "name": "创建 live-streaming-ecommerce 实践任务",
+          "skill": "live-streaming-ecommerce",
+          "action": "create_practice",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_practice_medusa-data-operation",
+          "name": "创建 medusa-data-operation 实践任务",
+          "skill": "medusa-data-operation",
+          "action": "create_practice",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_practice_medusa-ecommerce-training",
+          "name": "创建 medusa-ecommerce-training 实践任务",
+          "skill": "medusa-ecommerce-training",
+          "action": "create_practice",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_practice_medusa-marketing",
+          "name": "创建 medusa-marketing 实践任务",
+          "skill": "medusa-marketing",
+          "action": "create_practice",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_practice_medusa-store-operation",
+          "name": "创建 medusa-store-operation 实践任务",
+          "skill": "medusa-store-operation",
+          "action": "create_practice",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_practice_private-traffic-operation",
+          "name": "创建 private-traffic-operation 实践任务",
+          "skill": "private-traffic-operation",
+          "action": "create_practice",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_practice_social-commerce-operation",
+          "name": "创建 social-commerce-operation 实践任务",
+          "skill": "social-commerce-operation",
+          "action": "create_practice",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_case_ai-customer-service",
+          "name": "创建 ai-customer-service 案例分析",
+          "skill": "ai-customer-service",
+          "action": "create_case",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_case_ai-marketing-operation",
+          "name": "创建 ai-marketing-operation 案例分析",
+          "skill": "ai-marketing-operation",
+          "action": "create_case",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_case_cross-border-logistics",
+          "name": "创建 cross-border-logistics 案例分析",
+          "skill": "cross-border-logistics",
+          "action": "create_case",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_case_cross-border-operation",
+          "name": "创建 cross-border-operation 案例分析",
+          "skill": "cross-border-operation",
+          "action": "create_case",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_case_e-commerce-scraper",
+          "name": "创建 e-commerce-scraper 案例分析",
+          "skill": "e-commerce-scraper",
+          "action": "create_case",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_case_live-streaming-ecommerce",
+          "name": "创建 live-streaming-ecommerce 案例分析",
+          "skill": "live-streaming-ecommerce",
+          "action": "create_case",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_case_medusa-data-operation",
+          "name": "创建 medusa-data-operation 案例分析",
+          "skill": "medusa-data-operation",
+          "action": "create_case",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_case_medusa-ecommerce-training",
+          "name": "创建 medusa-ecommerce-training 案例分析",
+          "skill": "medusa-ecommerce-training",
+          "action": "create_case",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_case_medusa-marketing",
+          "name": "创建 medusa-marketing 案例分析",
+          "skill": "medusa-marketing",
+          "action": "create_case",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_case_medusa-store-operation",
+          "name": "创建 medusa-store-operation 案例分析",
+          "skill": "medusa-store-operation",
+          "action": "create_case",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_case_private-traffic-operation",
+          "name": "创建 private-traffic-operation 案例分析",
+          "skill": "private-traffic-operation",
+          "action": "create_case",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_case_social-commerce-operation",
+          "name": "创建 social-commerce-operation 案例分析",
+          "skill": "social-commerce-operation",
+          "action": "create_case",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_learning_path_ai-customer-service",
+          "name": "创建 ai-customer-service 学习路径",
+          "skill": "ai-customer-service",
+          "action": "create_learning_path",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_learning_path_ai-marketing-operation",
+          "name": "创建 ai-marketing-operation 学习路径",
+          "skill": "ai-marketing-operation",
+          "action": "create_learning_path",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_learning_path_cross-border-logistics",
+          "name": "创建 cross-border-logistics 学习路径",
+          "skill": "cross-border-logistics",
+          "action": "create_learning_path",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_learning_path_cross-border-operation",
+          "name": "创建 cross-border-operation 学习路径",
+          "skill": "cross-border-operation",
+          "action": "create_learning_path",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_learning_path_e-commerce-scraper",
+          "name": "创建 e-commerce-scraper 学习路径",
+          "skill": "e-commerce-scraper",
+          "action": "create_learning_path",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_learning_path_live-streaming-ecommerce",
+          "name": "创建 live-streaming-ecommerce 学习路径",
+          "skill": "live-streaming-ecommerce",
+          "action": "create_learning_path",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_learning_path_medusa-data-operation",
+          "name": "创建 medusa-data-operation 学习路径",
+          "skill": "medusa-data-operation",
+          "action": "create_learning_path",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_learning_path_medusa-ecommerce-training",
+          "name": "创建 medusa-ecommerce-training 学习路径",
+          "skill": "medusa-ecommerce-training",
+          "action": "create_learning_path",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_learning_path_medusa-marketing",
+          "name": "创建 medusa-marketing 学习路径",
+          "skill": "medusa-marketing",
+          "action": "create_learning_path",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_learning_path_medusa-store-operation",
+          "name": "创建 medusa-store-operation 学习路径",
+          "skill": "medusa-store-operation",
+          "action": "create_learning_path",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_learning_path_private-traffic-operation",
+          "name": "创建 private-traffic-operation 学习路径",
+          "skill": "private-traffic-operation",
+          "action": "create_learning_path",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_learning_path_social-commerce-operation",
+          "name": "创建 social-commerce-operation 学习路径",
+          "skill": "social-commerce-operation",
+          "action": "create_learning_path",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_ai-customer-service_6",
+          "name": "提升 ai-customer-service 课件质量 (635->2000字)",
+          "skill": "ai-customer-service",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_ai-marketing-operation_6",
+          "name": "提升 ai-marketing-operation 课件质量 (665->2000字)",
+          "skill": "ai-marketing-operation",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_cross-border-logistics_6",
+          "name": "提升 cross-border-logistics 课件质量 (665->2000字)",
+          "skill": "cross-border-logistics",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_cross-border-operation_6",
+          "name": "提升 cross-border-operation 课件质量 (665->2000字)",
+          "skill": "cross-border-operation",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_e-commerce-scraper_6",
+          "name": "提升 e-commerce-scraper 课件质量 (625->2000字)",
+          "skill": "e-commerce-scraper",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_live-streaming-ecommerce_6",
+          "name": "提升 live-streaming-ecommerce 课件质量 (685->2000字)",
+          "skill": "live-streaming-ecommerce",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_medusa-data-operation_6",
+          "name": "提升 medusa-data-operation 课件质量 (655->2000字)",
+          "skill": "medusa-data-operation",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_medusa-ecommerce-training_6",
+          "name": "提升 medusa-ecommerce-training 课件质量 (695->2000字)",
+          "skill": "medusa-ecommerce-training",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_medusa-marketing_6",
+          "name": "提升 medusa-marketing 课件质量 (605->2000字)",
+          "skill": "medusa-marketing",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_medusa-store-operation_6",
+          "name": "提升 medusa-store-operation 课件质量 (665->2000字)",
+          "skill": "medusa-store-operation",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_private-traffic-operation_6",
+          "name": "提升 private-traffic-operation 课件质量 (695->2000字)",
+          "skill": "private-traffic-operation",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_social-commerce-operation_6",
+          "name": "提升 social-commerce-operation 课件质量 (695->2000字)",
+          "skill": "social-commerce-operation",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        },
+        {
+          "id": "create_practice_evolution",
+          "name": "创建 evolution 实践任务",
+          "skill": "evolution",
+          "action": "create_practice",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_case_evolution",
+          "name": "创建 evolution 案例分析",
+          "skill": "evolution",
+          "action": "create_case",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "create_learning_path_evolution",
+          "name": "创建 evolution 学习路径",
+          "skill": "evolution",
+          "action": "create_learning_path",
+          "priority": "medium",
+          "status": "pending"
+        },
+        {
+          "id": "improve_quality_evolution_3",
+          "name": "提升 evolution 课件质量 (316->2000字)",
+          "skill": "evolution",
+          "action": "improve_courseware_quality",
+          "priority": "high",
+          "status": "pending"
+        }
+      ],
+      "status": "pending"
+    }
+  ]
+}

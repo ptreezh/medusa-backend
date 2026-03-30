@@ -1,0 +1,133 @@
+# 社交电商运营技能配置文件
+
+## 基础设置
+skill:
+  name: "社交电商运营技能"
+  code: "social-commerce-operation"
+  version: "1.0.0"
+  language: "zh-CN"
+  category: "电商运营"
+
+## 难度与先验知识
+difficulty:
+  level: "intermediate"
+  estimated_hours: 40
+  prerequisites:
+    - "具备基本的电商知识"
+    - "了解主流社交平台规则"
+    - "具备良好的沟通能力"
+
+## 教学目标
+learning_objectives:
+  - "掌握社交电商全链路运营能力"
+  - "能够独立完成社群运营与转化"
+  - "具备裂变活动设计与执行能力"
+  - "掌握KOL/KOC合作运营方法"
+  - "建立私域流量构建与变现体系"
+
+## 课程模块配置
+modules:
+  - id: "社交电商模式与平台"
+    duration_hours: 8
+    key_topics:
+      - "社交电商主要模式解析"
+      - "社群电商运营方法"
+      - "社区团购运营模式"
+      - "社交分销机制设计"
+      - "内容社交电商运营"
+      - "直播社交电商玩法"
+      - "主流社交电商平台特点"
+
+  - id: "社群运营实战"
+    duration_hours: 10
+    key_topics:
+      - "社群定位与价值主张"
+      - "社群内容规划与创作"
+      - "社群互动活动设计"
+      - "社群转化技巧"
+      - "社群数据运营"
+      - "社群问题处理"
+      - "社群用户体验优化"
+
+  - id: "裂变活动设计"
+    duration_hours: 8
+    key_topics:
+      - "裂变机制设计原理"
+      - "邀请制裂变运营"
+      - "拼团制裂变设计"
+      - "分销制裂变机制"
+      - "任务制裂变玩法"
+      - "诱饵设计技巧"
+      - "裂变路径优化"
+      - "裂变数据监控"
+
+  - id: "KOL/KOC合作运营"
+    duration_hours: 6
+    key_topics:
+      - "达人筛选与评估"
+      - "达人合作模式选择"
+      - "合作流程标准化"
+      - "合作内容审核"
+      - "效果评估与优化"
+      - "达人关系维护"
+      - "KOC矩阵建设"
+
+  - id: "私域流量构建"
+    duration_hours: 8
+    key_topics:
+      - "私域流量概念与价值"
+      - "私域获客渠道与方法"
+      - "私域用户分层运营"
+      - "私域内容运营策略"
+      - "私域变现模式设计"
+      - "私域数据运营"
+      - "私域与公域协同"
+
+## 实践痛点配置
+practice_pain_points:
+  - name: "社交裂变效果差"
+    description: "裂变传播效率低，用户分享意愿不强"
+    solutions:
+      - "裂变机制设计方法论"
+      - "诱饵设计技巧"
+      - "裂变路径优化"
+      - "数据驱动迭代"
+
+  - name: "KOL/KOC合作难"
+    description: "达人筛选困难，合作成本高，效果难以量化"
+    solutions:
+      - "达人筛选方法论"
+      - "合作模式设计"
+      - "流程标准化"
+      - "效果评估体系"
+
+  - name: "社区团购运营乱"
+    description: "团长管理混乱，供应链不稳定"
+    solutions:
+      - "团长管理体系"
+      - "供应链管理方法"
+      - "用户运营体系"
+      - "流程标准化"
+
+  - name: "社交信任转化慢"
+    description: "用户建立信任周期长，转化效率低"
+    solutions:
+      - "内容信任建设"
+      - "人格信任塑造"
+      - "社交信任激活"
+      - "转化时机把握"
+
+## 评估方式
+assessment:
+  methods:
+    - "理论测验"
+    - "实操演练"
+    - "项目作业"
+    - "社群模拟"
+  passing_score: 70
+
+## 参考文献
+references:
+  - "curriculum/outline.md"
+  - "references/platforms.md"
+  - "references/models.md"

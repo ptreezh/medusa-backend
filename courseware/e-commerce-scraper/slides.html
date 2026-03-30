@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Microsoft YaHei', Arial, sans-serif; background: #475569; }
+.slide { width: 720pt; height: 405pt; position: relative; overflow: hidden; }
+.slide-content { padding: 40pt; height: 100%; display: flex; flex-direction: column; justify-content: center; }
+.cover { background: linear-gradient(135deg, #1E293B 0%, #475569 100%); }
+.cover h1 { font-size: 36pt; color: #FFFFFF; margin-bottom: 16pt; }
+.cover h2 { font-size: 18pt; color: rgba(255,255,255,0.85); margin-bottom: 40pt; }
+.content { background: #FFFFFF; }
+.content h1 { font-size: 28pt; color: #1E293B; margin-bottom: 24pt; border-left: 4pt solid #475569; padding-left: 16pt; }
+.content h2 { font-size: 20pt; color: #475569; margin-bottom: 16pt; }
+.content ul { margin-left: 20pt; }
+.content li { font-size: 11pt; color: #4A5568; line-height: 1.8; margin-bottom: 8pt; }
+.columns { display: flex; gap: 30pt; }
+.column { flex: 1; }
+.column h3 { font-size: 14pt; color: #475569; margin-bottom: 12pt; padding-bottom: 8pt; border-bottom: 2pt solid #475569; }
+.highlight-box { background: #F1F5F9; border-radius: 8pt; padding: 16pt; margin: 12pt 0; }
+.highlight-box h3 { font-size: 13pt; color: #334155; }
+.footer { position: absolute; bottom: 20pt; left: 40pt; right: 40pt; display: flex; justify-content: space-between; font-size: 9pt; color: #94A3B8; border-top: 1pt solid #E2E8F0; padding-top: 10pt; }
+.ending { background: linear-gradient(135deg, #475569 0%, #1E293B 100%); }
+.ending h1 { font-size: 32pt; color: #FFFFFF; text-align: center; }
+.ending p { font-size: 14pt; color: rgba(255,255,255,0.7); text-align: center; margin-top: 20pt; }
+</style>
+</head>
+<body>
+
+<!-- Slide 1: Cover -->
+<div class="slide cover">
+  <div class="slide-content">
+    <h1>电商数据采集</h1>
+    <h2>竞品分析与数据挖掘</h2>
+    <div class="tagline" style="font-size: 14pt; color: rgba(255,255,255,0.6); border-top: 1pt solid rgba(255,255,255,0.2); padding-top: 20pt; margin-top: auto;">网页爬虫 · 竞品监控 · 数据清洗 · 市场洞察</div>
+  </div>
+  <div class="footer"><span>电商数据采集</span><span>第 1 页</span></div>
+</div>
+
+<!-- Slide 2: 应用场景 -->
+<div class="slide content">
+  <div class="slide-content">
+    <h1>数据采集应用场景</h1>
+    <div class="columns">
+      <div class="column">
+        <h3>市场分析</h3>
+        <ul>
+          <li><strong>竞品监控</strong>：对手价格、销量、评价</li>
+          <li><strong>行业趋势</strong>：类目热度、新品动态</li>
+          <li><strong>用户反馈</strong>：评论分析、痛点挖掘</li>
+          <li><strong>流量分析</strong>：对手流量来源、推广策略</li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>数据价值</h3>
+        <div class="highlight-box">
+          <h3>价格监控</h3>
+          <p>实时掌握竞品价格动态</p>
+        </div>
+        <div class="highlight-box">
+          <h3>评价分析</h3>
+          <p>提取用户真实反馈</p>
+        </div>
+        <div class="highlight-box">
+          <h3>趋势预测</h3>
+          <p>把握市场发展方向</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>电商数据采集</span><span>第 2 页</span></div>
+</div>
+
+<!-- Slide 3: 核心技能 -->
+<div class="slide content">
+  <div class="slide-content">
+    <h1>核心技能模块</h1>
+    <div class="columns">
+      <div class="column">
+        <h3>技术技能</h3>
+        <ul>
+          <li>Python爬虫基础</li>
+          <li>反爬策略应对</li>
+          <li>数据清洗存储</li>
+          <li>API接口调用</li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>业务技能</h3>
+        <ul>
+          <li>采集方案设计</li>
+          <li>指标体系构建</li>
+          <li>数据分析可视化</li>
+          <li>报告撰写</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>电商数据采集</span><span>第 3 页</span></div>
+</div>
+
+<!-- Slide 4: 考核 -->
+<div class="slide content">
+  <div class="slide-content">
+    <h1>考核评估方式</h1>
+    <div class="columns">
+      <div class="column">
+        <h3>实训任务 (70%)</h3>
+        <ul>
+          <li>爬虫代码编写 - 20分</li>
+          <li>数据清洗处理 - 15分</li>
+          <li>分析报告 - 35分</li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>理论考试 (30%)</h3>
+        <ul>
+          <li>选择题 - 20分</li>
+          <li>简答题 - 30分</li>
+        </ul>
+        <div class="highlight-box" style="margin-top: 12pt;">
+          <h3>及格标准</h3>
+          <p>总分 ≥ 60分</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>电商数据采集</span><span>第 4 页</span></div>
+</div>
+
+<!-- Slide 5: Ending -->
+<div class="slide ending">
+  <div class="slide-content">
+    <h1>谢谢观看</h1>
+    <p>电商专业核心技能课程系列</p>
+  </div>
+  <div class="footer" style="border-color: rgba(255,255,255,0.2);"><span>电商数据采集</span><span>第 5 页</span></div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,220 @@
+{
+  "code": "VD001",
+  "name": "电商视觉设计实务",
+  "level": "practical",
+  "duration": "48课时",
+  "prerequisites": ["电商基础", "平面设计基础"],
+  "platform": "通用",
+  "modules": [
+    {
+      "id": 1,
+      "name": "主图详情页设计",
+      "duration": "12课时",
+      "lessons": [
+        {
+          "id": "lesson01",
+          "title": "电商主图设计基础",
+          "duration": "2课时",
+          "topics": [
+            "电商主图的重要性与价值",
+            "主流电商平台主图规范",
+            "主图尺寸与构图原则",
+            "主图设计的基本流程"
+          ]
+        },
+        {
+          "id": "lesson02",
+          "title": "主图构图技巧",
+          "duration": "4课时",
+          "topics": [
+            "中心构图与对称构图",
+            "三分法与黄金分割",
+            "留白与视觉焦点",
+            "主体突出与背景处理"
+          ]
+        },
+        {
+          "id": "lesson03",
+          "title": "详情页逻辑结构",
+          "duration": "4课时",
+          "topics": [
+            "详情页的信息架构",
+            "消费者决策旅程与详情页设计",
+            "详情页内容规划",
+            "移动端适配设计要点"
+          ]
+        },
+        {
+          "id": "lesson04",
+          "title": "主图详情页工具实践",
+          "duration": "2课时",
+          "topics": [
+            "Photoshop主图制作",
+            "创客贴模板应用",
+            "Canva快速设计",
+            "工具实操练习"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "AI作图工具实训",
+      "duration": "14课时",
+      "lessons": [
+        {
+          "id": "lesson05",
+          "title": "Midjourney提示词工程",
+          "duration": "4课时",
+          "topics": [
+            "Midjourney基础操作",
+            "提示词结构与语法",
+            "风格关键词应用",
+            "电商场景提示词实战"
+          ]
+        },
+        {
+          "id": "lesson06",
+          "title": "Stable Diffusion电商应用",
+          "duration": "4课时",
+          "topics": [
+            "Stable Diffusion部署与安装",
+            "模型选择与参数设置",
+            "ControlNet控制生成",
+            "电商素材批量生成"
+          ]
+        },
+        {
+          "id": "lesson07",
+          "title": "Canva AI设计工具",
+          "duration": "2课时",
+          "topics": [
+            "Canva AI功能介绍",
+            "Magic Design智能设计",
+            "AI生成图片应用",
+            "模板快速套用"
+          ]
+        },
+        {
+          "id": "lesson08",
+          "title": "美图AI设计工具",
+          "duration": "2课时",
+          "topics": [
+            "美图AI功能概述",
+            "AI商品图生成",
+            "AI背景移除与替换",
+            "批量处理技巧"
+          ]
+        },
+        {
+          "id": "lesson09",
+          "title": "AI工具综合实战",
+          "duration": "2课时",
+          "topics": [
+            "多工具协同工作流",
+            "AI素材后期处理",
+            "版权与合规要求",
+            "实战项目练习"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "品牌视觉设计",
+      "duration": "12课时",
+      "lessons": [
+        {
+          "id": "lesson10",
+          "title": "VI设计基础",
+          "duration": "4课时",
+          "topics": [
+            "VI设计的概念与构成",
+            "品牌视觉识别系统",
+            "LOGO设计原则",
+            "标准色彩与字体规范"
+          ]
+        },
+        {
+          "id": "lesson11",
+          "title": "品牌视觉统一",
+          "duration": "4课时",
+          "topics": [
+            "品牌视觉一致性",
+            "多平台视觉适配",
+            "品牌调性传达",
+            "视觉风格定位"
+          ]
+        },
+        {
+          "id": "lesson12",
+          "title": "视觉规范制定",
+          "duration": "4课时",
+          "topics": [
+            "品牌视觉手册制作",
+            "设计元素库建立",
+            "模板体系规划",
+            "规范应用与监督"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "视频视觉设计",
+      "duration": "10课时",
+      "lessons": [
+        {
+          "id": "lesson13",
+          "title": "短视频封面设计",
+          "duration": "4课时",
+          "topics": [
+            "封面设计的重要性",
+            "封面构图与色彩",
+            "文字与标题设计",
+            "平台尺寸适配"
+          ]
+        },
+        {
+          "id": "lesson14",
+          "title": "片头片尾制作",
+          "duration": "3课时",
+          "topics": [
+            "片头设计原则",
+            "品牌元素融入",
+            "片尾设计要点",
+            "动态效果制作"
+          ]
+        },
+        {
+          "id": "lesson15",
+          "title": "动效设计基础",
+          "duration": "3课时",
+          "topics": [
+            "动效设计原理",
+            "关键帧动画制作",
+            "转场效果应用",
+            "PR/AE基础操作"
+          ]
+        }
+      ]
+    }
+  ],
+  "practices": {
+    "main-image-design-task": "PRACTICES/main-image-design-task.md",
+    "ai-image-generation-task": "PRACTICES/ai-image-generation-task.md",
+    "brand-visual-design-task": "PRACTICES/brand-visual-design-task.md",
+    "video-visual-design-task": "PRACTICES/video-visual-design-task.md",
+    "comprehensive-design-task": "PRACTICES/comprehensive-design-task.md"
+  },
+  "teacher_notes": "本课程是电商视觉设计的实务课程，重点培养学生的电商主图设计、详情页设计、AI工具应用、品牌视觉设计、视频视觉设计等核心能力。建议采用项目驱动式教学，以一个完整的视觉设计项目贯穿整个课程，让学生在实践中掌握各项技能。本课程融合AI设计工具，强调智能化设计能力培养。",
+  "version": "1.0",
+  "created_date": "2026-02-28",
+  "optimization_highlights": {
+    "主图详情页": "深入讲解主图设计原则和构图技巧，掌握详情页逻辑结构和移动端适配",
+    "AI作图工具": "覆盖Midjourney、Stable Diffusion、Canva、美图等主流AI设计工具",
+    "品牌视觉": "系统讲解VI设计基础、品牌视觉统一和视觉规范制定",
+    "视频视觉": "短视频封面设计、片头片尾制作和动效设计全流程覆盖",
+    "工具实战": "Photoshop、Canva、Midjourney、Stable Diffusion、创客贴五大工具综合应用"
+  }
+}

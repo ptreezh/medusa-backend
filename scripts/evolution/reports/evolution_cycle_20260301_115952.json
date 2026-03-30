@@ -1,0 +1,31 @@
+{
+  "stages": [
+    {
+      "stage": "snapshot",
+      "status": "success",
+      "snapshot_id": "20260301_115952"
+    },
+    {
+      "stage": "planning",
+      "status": "success",
+      "goals": 4
+    },
+    {
+      "stage": "restart",
+      "status": "success",
+      "restarted": 0
+    },
+    {
+      "stage": "quality_gate",
+      "status": "passed"
+    },
+    {
+      "stage": "skill_evolution",
+      "status": "success",
+      "improvements": 0
+    }
+  ],
+  "success": true,
+  "duration_seconds": 0.003023,
+  "timestamp": "2026-03-01T11:59:52.565943"
+}

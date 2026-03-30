@@ -1,0 +1,69 @@
+// 测试专用 Schema - 使用 SQLite
+// 这样无需数据库服务器即可执行测试
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./test.db"
+}
+
+// 学校表
+model School {
+  id          String   @id @default(uuid())
+  name        String
+  code        String   @unique
+  logo        String?
+  banner      String?
+  themeColor  String?  @default("#2563EB")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  users       User[]
+  classes     Class[]
+}
+
+// 用户表
+model User {
+  id          String   @id @default(uuid())
+  username    String   @unique
+  password    String
+  name        String
+  pinyin      String?
+  email       String?
+  phone       String?
+  role        String   @default("STUDENT") // 使用 String 代替 enum（SQLite 不支持）
+  schoolId    String
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  school      School   @relation(fields: [schoolId], references: [id])
+  classes     Class[]  @relation("ClassStudents")
+  classStudents ClassStudent[]
+}
+
+// 班级表
+model Class {
+  id          String   @id @default(uuid())
+  name        String
+  grade       String
+  schoolId    String
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  school      School   @relation(fields: [schoolId], references: [id])
+  students    User[]   @relation("ClassStudents")
+  classStudents ClassStudent[]
+}
+
+// 班级 - 学生关联表
+model ClassStudent {
+  classId   String
+  userId    String
+  class     Class  @relation(fields: [classId], references: [id])
+  user      User   @relation(fields: [userId], references: [id])
+
+  @@id([classId, userId])
+}

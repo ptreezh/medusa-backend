@@ -1,0 +1,85 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// 学校表
+model School {
+  id          String   @id @default(uuid())
+  name        String
+  code        String   @unique
+  logo        String?
+  banner      String?
+  themeColor  String?  @default("#2563EB")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  
+  users       User[]
+  classes     Class[]
+  
+  @@map("schools")
+}
+
+// 用户表
+model User {
+  id          String   @id @default(uuid())
+  username    String   @unique
+  password    String
+  name        String
+  pinyin      String?  // 姓名拼音，用于初始密码
+  email       String?
+  phone       String?
+  role        UserRole @default(STUDENT)
+  schoolId    String
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  school      School   @relation(fields: [schoolId], references: [id])
+  classes     Class[]  @relation("ClassStudents")
+  classStudents ClassStudent[]
+
+  @@unique([schoolId, username])
+  @@map("users")
+}
+
+enum UserRole {
+  ADMIN       // 超级管理员
+  SCHOOL_ADMIN // 学校管理员
+  TEACHER     // 教师
+  STUDENT     // 学生
+}
+
+// 班级表
+model Class {
+  id          String   @id @default(uuid())
+  name        String
+  grade       String   // 年级，如"2023 级"
+  schoolId    String
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  school      School   @relation(fields: [schoolId], references: [id])
+  students    User[]   @relation("ClassStudents")
+  classStudents ClassStudent[]
+
+  @@unique([schoolId, name])
+  @@map("classes")
+}
+
+// 班级 - 学生关联表
+model ClassStudent {
+  classId   String @id @map("class_id")
+  userId    String @map("user_id")
+  class     Class  @relation(fields: [classId], references: [id])
+  user      User   @relation(fields: [userId], references: [id])
+  
+  @@unique([classId, userId])
+  @@map("class_students")
+}

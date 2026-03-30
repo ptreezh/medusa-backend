@@ -1,0 +1,36 @@
+scraper:
+  # 默认并发数
+  concurrency: 5
+  
+  # 请求间隔(秒)
+  request_delay: 2
+  
+  # 重试次数
+  retry_count: 3
+  
+  # 超时时间(秒)
+  timeout: 30
+  
+  # 是否使用代理
+  use_proxy: false
+
+parser:
+  # 支持的电商平台
+  platforms:
+    - taobao
+    - jd
+    - pinduoduo
+    -1688
+  
+  # 输出格式
+  output_format: json
+
+storage:
+  # 数据存储方式: file | database
+  storage_type: file
+  
+  # 文件编码
+  encoding: utf-8
+  
+  # 是否压缩
+  compress: false

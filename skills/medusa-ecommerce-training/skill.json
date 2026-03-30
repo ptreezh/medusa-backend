@@ -1,0 +1,49 @@
+{
+  "name": "medusa-ecommerce-training",
+  "version": "1.0.0",
+  "description": "电商实战培训技能 - 提供完整的电商运营培训体系",
+  "triggers": [
+    "电商培训",
+    "运营培训",
+    "技能培训"
+  ],
+  "capabilities": [
+    "培训体系设计",
+    "实战项目演练",
+    "技能评估认证",
+    "学习路径定制",
+    "一对一辅导"
+  ],
+  "curriculum": {
+    "modules": [
+      {
+        "id": "intro",
+        "name": "电商入门",
+        "duration": "4小时",
+        "topics": ["电商行业概览", "平台规则", "基础操作"]
+      },
+      {
+        "id": "store-management",
+        "name": "店铺管理",
+        "duration": "8小时",
+        "topics": ["店铺搭建", "视觉设计", "商品管理"]
+      },
+      {
+        "id": "marketing",
+        "name": "营销推广",
+        "duration": "12小时",
+        "topics": ["站内推广", "站外引流", "活动策划"]
+      },
+      {
+        "id": "data-analysis",
+        "name": "数据分析",
+        "duration": "8小时",
+        "topics": ["数据指标", "分析工具", "决策支持"]
+      }
+    ]
+  },
+  "references": [
+    "curriculum/outline.md",
+    "references/cases.md"
+  ]
+}

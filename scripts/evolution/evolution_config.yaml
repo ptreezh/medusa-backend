@@ -1,0 +1,187 @@
+# 电商AI实训平台 - 持久化进化系统配置
+# 配置文件：evolution_config.yaml
+
+# ==================== 基础配置 ====================
+system:
+  name: "电商AI实训平台持久化进化系统"
+  version: "1.0.0"
+  log_level: "INFO"
+
+# ==================== 任务调度配置 ====================
+scheduler:
+  # 守护进程模式配置
+  daemon:
+    enabled: true
+    check_interval: 60  # 检查间隔（秒）
+    
+  # 定时任务配置
+  tasks:
+    daily_market_scan:
+      enabled: true
+      schedule: "0 2 * * *"  # 每天凌晨2点
+      description: "每日电商行业趋势扫描"
+      
+    daily_feedback_analysis:
+      enabled: true
+      schedule: "0 3 * * *"  # 每天凌晨3点
+      description: "每日用户反馈聚合分析"
+      
+    weekly_content_update:
+      enabled: true
+      schedule: "0 4 * * 0"  # 每周日凌晨4点
+      description: "每周课程内容更新"
+      
+    weekly_skill_optimization:
+      enabled: true
+      schedule: "0 5 * * 0"  # 每周日凌晨5点
+      description: "每周技能系统优化"
+      
+    monthly_version_release:
+      enabled: true
+      schedule: "0 6 1 * *"  # 每月1日凌晨6点
+      description: "月度版本发布"
+
+# ==================== 数据源配置 ====================
+data_sources:
+  # 电商数据API
+  e-commerce:
+    - name: "Amazon"
+      enabled: true
+      api_key_env: "AMAZON_API_KEY"
+      
+    - name: "Jungle Scout"
+      enabled: true
+      api_key_env: "JUNGLE_SCOUT_API_KEY"
+      
+    - name: "1688遨虾"
+      enabled: true
+      api_key_env: "AOXIAO_API_KEY"
+      
+    - name: "卖家精灵"
+      enabled: true
+      api_key_env: "MIJIANYING_API_KEY"
+
+  # AI工具更新追踪
+  ai_tools:
+    - name: "OpenAI"
+      enabled: true
+      
+    - name: "Anthropic"
+      enabled: true
+      
+    - name: "Midjourney"
+      enabled: true
+      
+    - name: "Stability AI"
+      enabled: true
+
+# ==================== LLM配置 ====================
+llm:
+  # 是否启用LLM生成
+  enabled: false
+  provider: "openai"  # openai, anthropic, local
+  model: "gpt-4"
+  temperature: 0.7
+  max_tokens: 2000
+
+# ==================== 内容更新配置 ====================
+content_update:
+  # 课程更新策略
+  strategy:
+    auto_update: true
+    require_approval: true  # 是否需要人工审核
+    
+  # 更新频率
+  frequency:
+    critical: "immediate"  # 关键更新立即
+    important: "weekly"    # 重要更新每周
+    normal: "monthly"     # 普通更新每月
+    
+  # 质量控制
+  quality:
+    min_rating_threshold: 3  # 低于此评分需要更新
+    review_required: true    # 是否需要审核
+
+# ==================== 技能优化配置 ====================
+skill_optimization:
+  # 优化策略
+  strategy:
+    auto_optimize: true
+    performance_threshold: 80  # 性能阈值
+    
+  # 代码质量
+  code_quality:
+    lint_on_change: true
+    test_required: true
+    
+  # 监控
+  monitoring:
+    track_usage: true
+    track_errors: true
+
+# ==================== 版本管理配置 ====================
+version_management:
+  # 版本号规则
+  versioning:
+    scheme: "semver"  # semver, date-based
+    prefix: "v"
+    
+  # 发布策略
+  release:
+    auto_release: false  # 重要版本需要手动确认
+    changelog_auto: true
+    notify_stakeholders: true
+    
+  # 回滚配置
+  rollback:
+    enabled: true
+    keep_versions: 5  # 保留最近5个版本
+
+# ==================== 数据库配置 ====================
+database:
+  type: "sqlite"  # sqlite, postgres
+  path: "data/evolution/evolution.db"
+  
+# ==================== 通知配置 ====================
+notifications:
+  # 邮件通知
+  email:
+    enabled: false
+    smtp_server: "smtp.example.com"
+    smtp_port: 587
+    from_addr: "evolution@example.com"
+    to_addrs:
+      - "admin@example.com"
+      
+  # Webhook通知
+  webhook:
+    enabled: false
+    url: "https://example.com/webhook"
+    
+  # 通知事件
+  events:
+    - task_completed
+    - version_released
+    - critical_error
+    - quality_alert
+
+# ==================== 商业化配置 ====================
+commercialization:
+  # 功能开关
+  features:
+    multi_tenant: false  # 多租户
+    custom_branding: false  # 自定义品牌
+    advanced_analytics: false  # 高级分析
+    priority_support: false  # 优先支持
+    
+  # 数据保留
+  data_retention:
+    logs_days: 90
+    feedback_days: 365
+    analytics_days: 730
+    
+  # 限制
+  limits:
+    max_schools: 10
+    max_concurrent_users: 100
+    max_api_calls_per_day: 1000

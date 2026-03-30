@@ -1,0 +1,75 @@
+{
+  "skill_name": "e-commerce-data-api",
+  "display_name": "电商数据平台API对接",
+  "version": "1.0.0",
+  "description": "对接专业数据服务平台API进行电商选品数据分析",
+  "category": "ecommerce",
+  "tags": ["电商", "选品", "API", "数据分析", "Jungle Scout", "Helium 10", "卖家精灵", "遨虾"],
+  
+  "platforms": {
+    "jungle_scout": {
+      "name": "Jungle Scout",
+      "register_url": "https://www.junglescout.cn/",
+      "api_key_url": "个人中心→开发者工具→API",
+      "free_quota": "每日1次",
+      "key_variable": "JUNGLE_SCOUT_API_KEY"
+    },
+    "helium_10": {
+      "name": "Helium 10",
+      "register_url": "https://www.helium10.com/",
+      "api_key_url": "Tools→API→Generate API Key",
+      "free_quota": "7天试用",
+      "key_variable": "HELIUM10_API_KEY"
+    },
+    "seller_sprite": {
+      "name": "卖家精灵",
+      "register_url": "https://www.sellersprite.com/",
+      "api_key_url": "个人中心→API",
+      "free_quota": "每日100次",
+      "key_variable": "SELLER_API_KEY"
+    },
+    "aoxiao": {
+      "name": "遨虾(AOS)",
+      "register_url": "https://aoxiao.1688.com/",
+      "api_key_url": "开发者中心→API管理",
+      "free_quota": "基础功能",
+      "key_variable": "AOXIAO_API_KEY"
+    }
+  },
+  
+  "files": {
+    "main": "core/api_client.py",
+    "config_template": "config.env.example",
+    "requirements": "requirements.txt"
+  },
+  
+  "dependencies": {
+    "python": ">=3.8",
+    "playwright": ">=1.40.0",
+    "aiohttp": ">=3.9.0",
+    "pandas": ">=2.0.0"
+  },
+  
+  "usage_steps": [
+    "1. 访问各平台官网注册账号",
+    "2. 在开发者中心获取API Key",
+    "3. 在config.env中配置API Key",
+    "4. 运行示例代码测试连接",
+    "5. 根据需要调用API获取数据"
+  ],
+  
+  "examples": [
+    {
+      "name": "Amazon选品分析",
+      "code": "python -c \"from core.api_client import JungleScoutAPI; import asyncio; asyncio.run(JungleScoutAPI().search_products('蓝牙耳机'))\""
+    },
+    {
+      "name": "利润计算",
+      "code": "python -c \"from core.api_client import Helium10API; import asyncio; asyncio.run(Helium10API().profitability_calc(50, 199))\""
+    },
+    {
+      "name": "1688供应商搜索",
+      "code": "python -c \"from core.api_client import AoxiaoAPI; import asyncio; asyncio.run(AoxiaoAPI().supplier_search('蓝牙耳机'))\""
+    }
+  ]
+}

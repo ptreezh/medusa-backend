@@ -1,0 +1,62 @@
+[
+  {
+    "timestamp": "2026-02-28T20:15:39.676026",
+    "status": {
+      "completion_rate": 0,
+      "has_active_tasks": false,
+      "in_progress_count": 0,
+      "pending_count": 0
+    },
+    "new_goals_count": 4
+  },
+  {
+    "timestamp": "2026-02-28T20:16:41.529350",
+    "status": {
+      "completion_rate": 0,
+      "has_active_tasks": false,
+      "in_progress_count": 0,
+      "pending_count": 0
+    },
+    "new_goals_count": 4
+  },
+  {
+    "timestamp": "2026-02-28T22:05:46.140250",
+    "status": {
+      "completion_rate": 0,
+      "has_active_tasks": false,
+      "in_progress_count": 0,
+      "pending_count": 0
+    },
+    "new_goals_count": 4
+  },
+  {
+    "timestamp": "2026-03-01T11:50:41.234345",
+    "status": {
+      "completion_rate": 0,
+      "has_active_tasks": false,
+      "in_progress_count": 0,
+      "pending_count": 0
+    },
+    "new_goals_count": 4
+  },
+  {
+    "timestamp": "2026-03-01T11:53:08.273279",
+    "status": {
+      "completion_rate": 0,
+      "has_active_tasks": false,
+      "in_progress_count": 0,
+      "pending_count": 0
+    },
+    "new_goals_count": 4
+  },
+  {
+    "timestamp": "2026-03-01T11:59:52.564953",
+    "status": {
+      "completion_rate": 0,
+      "has_active_tasks": false,
+      "in_progress_count": 0,
+      "pending_count": 0
+    },
+    "new_goals_count": 4
+  }
+]

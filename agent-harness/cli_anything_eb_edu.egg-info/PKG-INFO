@@ -1,0 +1,64 @@
+Metadata-Version: 2.4
+Name: cli-anything-eb-edu
+Version: 1.0.0
+Summary: CLI harness for eb-edu teaching platform
+Home-page: https://github.com/stigmergy/stigmergy-eb-edu
+Author: stigmergy Team
+Author-email: team@stigmergy.com
+License: MIT
+Keywords: cli education e-commerce medusa teaching platform
+Classifier: Development Status :: 4 - Beta
+Classifier: Environment :: Console
+Classifier: Intended Audience :: Education
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Topic :: Education
+Classifier: Topic :: Office/Business
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: click>=8.0.0
+Requires-Dist: requests>=2.28.0
+Requires-Dist: requests-toolbelt>=1.0.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0.0; extra == "dev"
+Requires-Dist: pytest-cov>=4.0.0; extra == "dev"
+Requires-Dist: responses>=0.21.0; extra == "dev"
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: keywords
+Dynamic: license
+Dynamic: provides-extra
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+eb_edu CLI - 电商教学平台命令行工具
+
+基于 CLI-Anything 方法论构建的 Python CLI 工具，用于管理电商教学
+平台的多高校、多班级、多角色用户体系。
+
+主要功能:
+- 认证管理 (登录/登出/拼音登录)
+- 学校管理 (CRUD)
+- 班级管理 (CRUD/学生分配)
+- 用户管理 (CRUD/Excel批量导入)
+- 系统管理 (健康检查)
+
+支持角色: ADMIN / SCHOOL_ADMIN / TEACHER / STUDENT
+
+安装:
+    pip install -e .
+
+使用:
+    eb-edu --help
+    eb-edu auth login -u admin -p
+    eb-edu school list
+    eb-edu class create -n 电商1班 -g 2024 -s <school_id>
+    eb-edu user import-students -f students.xlsx -c <class_id>

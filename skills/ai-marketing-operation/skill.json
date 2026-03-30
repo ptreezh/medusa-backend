@@ -1,0 +1,196 @@
+{
+  "name": "ai-marketing-operation",
+  "version": "1.0.0",
+  "description": "AI智能营销技能，培养利用人工智能技术提升电商营销效率和效果的專業能力，涵盖大语言模型内容生成、AI图像创作、智能推荐系统、AI数据分析、AI数字人和自动化营销工作流等核心模块，对接AARRR增长模型和4A用户旅程模型等经典理论框架",
+  "type": "professional",
+  "category": "ecommerce-marketing",
+  "difficulty": "intermediate",
+  "duration": "48课时",
+  "prerequisites": [
+    "基础电商知识",
+    "熟悉主流社交媒体平台",
+    "基本电脑操作能力"
+  ],
+  "learning_objectives": [
+    "掌握主流AI营销工具的使用方法",
+    "理解并应用AARRR增长模型于AI营销实践",
+    "掌握AI内容创作技能",
+    "具备AI图像生成和应用能力",
+    "能够进行AI数据分析与洞察",
+    "熟练构建智能客服系统",
+    "掌握AI数字人营销应用",
+    "具备自动化营销工作流设计能力"
+  ],
+  "cli_dependencies": ["qwen", "codebuddy"],
+  "modules": [
+    {
+      "name": "AI营销工具入门",
+      "code": "ai-tools-basics",
+      "lessons": 6,
+      "description": "主流AI营销工具的基础操作",
+      "skills": [
+        "大语言模型基础与使用",
+        "ChatGPT提示工程入门",
+        "AI图像生成工具概述",
+        "AI设计工具使用",
+        "AI数据分析工具入门",
+        "AI智能客服基础认知"
+      ]
+    },
+    {
+      "name": "AI内容创作",
+      "code": "ai-content-creation",
+      "lessons": 8,
+      "description": "AI赋能的高效内容创作",
+      "skills": [
+        "AI文案创作基础",
+        "提示工程进阶技巧",
+        "产品文案AI创作",
+        "社交媒体内容AI创作",
+        "邮件营销内容AI创作",
+        "广告文案AI创作",
+        "AI视频脚本创作",
+        "多模态内容整合"
+      ]
+    },
+    {
+      "name": "AI图像生成",
+      "code": "ai-image-generation",
+      "lessons": 6,
+      "description": "AI图像创作与营销应用",
+      "skills": [
+        "Midjourney基础入门",
+        "Midjourney高级技巧",
+        "Stable Diffusion部署",
+        "AI图像提示词工程",
+        "AI图像后期处理",
+        "营销视觉资产创作"
+      ]
+    },
+    {
+      "name": "AI数据分析",
+      "code": "ai-data-analytics",
+      "lessons": 6,
+      "description": "AI驱动的数据洞察",
+      "skills": [
+        "AI数据分析基础",
+        "自然语言数据查询",
+        "用户行为分析",
+        "转化漏斗分析",
+        "营销归因分析",
+        "AI预测分析"
+      ]
+    },
+    {
+      "name": "AI智能客服",
+      "code": "ai-customer-service",
+      "lessons": 6,
+      "description": "大语言模型客服系统构建",
+      "skills": [
+        "智能客服基础",
+        "提示工程客服应用",
+        "客服知识库构建",
+        "对话流程设计",
+        "人机协作策略",
+        "客服效果优化"
+      ]
+    },
+    {
+      "name": "AI数字人与自动化营销",
+      "code": "ai-digital-human",
+      "lessons": 6,
+      "description": "前沿AI技术的营销应用",
+      "skills": [
+        "AI数字人基础",
+        "AI数字人创建配置",
+        "AI数字人直播应用",
+        "自动化营销工作流",
+        "AI营销自动化工具",
+        "AI Agent营销应用"
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "name": "AI营销工具入门",
+      "description": "主流AI营销工具基础操作",
+      "duration": "8课时",
+      "outcomes": [
+        "能够熟练使用ChatGPT等AI聊天工具",
+        "掌握AI图像生成工具的基本操作",
+        "了解AI数据分析工具的功能",
+        "理解AI对营销工作的赋能价值"
+      ]
+    },
+    {
+      "level": 2,
+      "name": "AI内容创作",
+      "description": "AI赋能的高效内容创作",
+      "duration": "12课时",
+      "outcomes": [
+        "能够利用AI工具高效创作营销文案",
+        "掌握AI图像创作的高级技巧",
+        "具备AI视频创作基础能力",
+        "能够进行多形式内容的AI创作"
+      ]
+    },
+    {
+      "level": 3,
+      "name": "AI数据与推荐",
+      "description": "AI数据分析和智能推荐",
+      "duration": "14课时",
+      "outcomes": [
+        "能够进行AI辅助的数据分析",
+        "理解智能推荐系统的原理",
+        "能够构建基础智能客服系统",
+        "具备AI数字人应用能力"
+      ]
+    },
+    {
+      "level": 4,
+      "name": "AI营销专家",
+      "description": "AI营销战略规划",
+      "duration": "14课时",
+      "outcomes": [
+        "能够制定企业AI营销战略",
+        "具备AI团队管理能力",
+        "能够设计和实施自动化营销体系",
+        "把握AI营销前沿趋势"
+      ]
+    }
+  ],
+  "certification": {
+    "name": "AI智能营销专家",
+    "requirements": "完成全部四个等级课程并通过考核",
+    "validity_period": "2年"
+  },
+  "references": [
+    {
+      "name": "AI工具对比",
+      "file": "references/tools.md"
+    },
+    {
+      "name": "提示词库",
+      "file": "references/prompts.md"
+    },
+    {
+      "name": "课程大纲",
+      "file": "curriculum/outline.md"
+    }
+  ],
+  "author": "AI电商教育团队",
+  "license": "MIT",
+  "tags": [
+    "ai",
+    "marketing",
+    "digital-marketing",
+    "ai-content",
+    "ai-image",
+    "ai-analytics",
+    "ai-customer-service",
+    "chatgpt",
+    "midjourney",
+    "stable-diffusion"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "name": "medusa-marketing",
+  "version": "1.0.0",
+  "description": "基于Medusa开源电商平台的网络营销技能，培养搜索引擎营销、社交媒体营销、内容营销、付费广告投放、邮件营销及营销数据分析等专业能力，对接4P营销理论、整合营销传播和AISAS消费者行为模型等经典理论框架",
+  "type": "professional",
+  "category": "ecommerce-marketing",
+  "difficulty": "intermediate",
+  "duration": "48课时",
+  "prerequisites": [
+    "基础电商知识",
+    "了解HTML/CSS基础",
+    "熟悉主流社交媒体平台"
+  ],
+  "learning_objectives": [
+    "掌握Medusa平台的营销工具使用",
+    "理解并应用4P营销理论于电商实践",
+    "掌握搜索引擎营销（SEO/SEM）技能",
+    "具备社交媒体营销运营能力",
+    "能够进行内容营销策划与执行",
+    "熟练使用付费广告投放平台",
+    "建立邮件营销体系",
+    "具备营销数据分析与优化能力"
+  ],
+  "cli_dependencies": ["qwen", "codebuddy"],
+  "modules": [
+    {
+      "name": "搜索引擎营销",
+      "code": "sem",
+      "lessons": 6,
+      "description": "搜索引擎优化与付费广告投放",
+      "skills": [
+        "SEO基础与关键词研究",
+        "页面优化技术",
+        "技术SEO",
+        "Google Ads搜索广告",
+        "购物广告投放",
+        "SEM效果优化"
+      ]
+    },
+    {
+      "name": "社交媒体营销",
+      "code": "social-media",
+      "lessons": 6,
+      "description": "主流社交平台运营与网红营销",
+      "skills": [
+        "社交媒体营销战略",
+        "内容策略与规划",
+        "Instagram营销",
+        "Facebook营销",
+        "TikTok短视频营销",
+        "网红合作与KOL营销"
+      ]
+    },
+    {
+      "name": "内容营销",
+      "code": "content-marketing",
+      "lessons": 6,
+      "description": "有价值内容的创作与分发",
+      "skills": [
+        "内容营销策略",
+        "产品文案撰写",
+        "视觉内容创作",
+        "用户生成内容管理",
+        "内容分发与推广",
+        "内容效果评估"
+      ]
+    },
+    {
+      "name": "付费广告投放",
+      "code": "paid-advertising",
+      "lessons": 6,
+      "description": "主流广告平台效果投放",
+      "skills": [
+        "数字广告基础",
+        "Google广告投放",
+        "Meta广告投放",
+        "TikTok广告投放",
+        "再营销策略",
+        "广告效果归因"
+      ]
+    },
+    {
+      "name": "邮件营销",
+      "code": "email-marketing",
+      "lessons": 4,
+      "description": "许可式邮件营销与自动化",
+      "skills": [
+        "邮件营销基础",
+        "邮件列表构建",
+        "邮件内容设计",
+        "邮件自动化"
+      ]
+    },
+    {
+      "name": "营销数据分析",
+      "code": "marketing-analytics",
+      "lessons": 6,
+      "description": "数据驱动营销决策",
+      "skills": [
+        "数据分析基础",
+        "Google Analytics应用",
+        "转化漏斗分析",
+        "客户价值分析",
+        "营销效果评估",
+        "数据驱动优化"
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "name": "基础操作",
+      "description": "Medusa平台营销工具基础操作",
+      "duration": "8课时",
+      "outcomes": [
+        "能够独立完成店铺基础营销设置",
+        "掌握商品管理和促销活动设置",
+        "理解4P营销理论基础"
+      ]
+    },
+    {
+      "level": 2,
+      "name": "中级运营",
+      "description": "内容营销与SEO基础",
+      "duration": "12课时",
+      "outcomes": [
+        "能够进行产品页面SEO优化",
+        "具备内容营销策划能力",
+        "掌握社交媒体基础运营"
+      ]
+    },
+    {
+      "level": 3,
+      "name": "高级策略",
+      "description": "付费广告与数据优化",
+      "duration": "14课时",
+      "outcomes": [
+        "能够独立投放效果广告",
+        "具备整合营销传播能力",
+        "能够进行数据驱动优化"
+      ]
+    },
+    {
+      "level": 4,
+      "name": "专家级",
+      "description": "全渠道营销整合",
+      "duration": "14课时",
+      "outcomes": [
+        "能够制定全渠道营销战略",
+        "具备营销团队管理能力",
+        "能够进行营销战略规划"
+      ]
+    }
+  ],
+  "certification": {
+    "name": "Medusa网络营销专家",
+    "requirements": "完成全部四个等级课程并通过考核",
+    "validity_period": "2年"
+  },
+  "references": [
+    {
+      "name": "营销指标参考",
+      "file": "references/metrics.md"
+    },
+    {
+      "name": "课程大纲",
+      "file": "curriculum/outline.md"
+    }
+  ],
+  "author": "Medusa电商教育团队",
+  "license": "MIT",
+  "tags": [
+    "medusa",
+    "ecommerce",
+    "marketing",
+    "digital-marketing",
+    "seo",
+    "sem",
+    "social-media-marketing",
+    "content-marketing"
+  ]
+}

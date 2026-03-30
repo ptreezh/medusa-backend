@@ -1,0 +1,307 @@
+{
+  "code": "PO001",
+  "name": "Medusa店铺运营实务",
+  "level": "practical",
+  "duration": "72课时",
+  "prerequisites": ["电商基础"],
+  "platform": "medusa",
+  "modules": [
+    {
+      "id": 1,
+      "name": "Medusa平台认知与店铺开设",
+      "duration": "8课时",
+      "lessons": [
+        {
+          "id": "lesson01",
+          "title": "Medusa开源电商平台概述",
+          "duration": "2课时",
+          "topics": [
+            "Medusa平台定位与技术架构",
+            "Medusa与传统电商平台的区别",
+            "Medusa生态体系介绍",
+            "商家入驻Medusa的优势与挑战"
+          ]
+        },
+        {
+          "id": "lesson02",
+          "title": "Medusa店铺开设流程",
+          "duration": "4课时",
+          "topics": [
+            "店铺类型选择与定位",
+            "资质准备与入驻申请",
+            "店铺基本信息设置",
+            "支付与物流配置"
+          ]
+        },
+        {
+          "id": "lesson03",
+          "title": "店铺基础配置",
+          "duration": "2课时",
+          "topics": [
+            "店铺视觉形象设计",
+            "客服体系搭建",
+            "店铺装修与页面布局",
+            "基础运营指标设置"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "商品管理与运营",
+      "duration": "12课时",
+      "lessons": [
+        {
+          "id": "lesson04",
+          "title": "商品管理与上下架",
+          "duration": "4课时",
+          "topics": [
+            "商品选品策略与方法",
+            "商品信息采集与录入",
+            "商品分类与属性设置",
+            "商品上下架操作与时间规划"
+          ]
+        },
+        {
+          "id": "lesson05",
+          "title": "商品详情页优化",
+          "duration": "4课时",
+          "topics": [
+            "商品标题撰写技巧",
+            "商品描述写作要点",
+            "商品图片与视频优化",
+            "商品价格策略制定"
+          ]
+        },
+        {
+          "id": "lesson06",
+          "title": "商品库存与销售管理",
+          "duration": "4课时",
+          "topics": [
+            "库存管理与预警设置",
+            "多SKU商品管理",
+            "商品关联销售策略",
+            "滞销商品处理方法"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "订单处理与客户服务",
+      "duration": "10课时",
+      "lessons": [
+        {
+          "id": "lesson07",
+          "title": "订单处理流程",
+          "duration": "4课时",
+          "topics": [
+            "订单接收与确认",
+            "订单状态管理",
+            "异常订单处理",
+            "订单发货与物流跟踪"
+          ]
+        },
+        {
+          "id": "lesson08",
+          "title": "客户服务与售后",
+          "duration": "4课时",
+          "topics": [
+            "客服沟通技巧",
+            "售前咨询处理",
+            "售后服务流程",
+            "客户评价管理"
+          ]
+        },
+        {
+          "id": "lesson09",
+          "title": "客户关系管理",
+          "duration": "2课时",
+          "topics": [
+            "客户分类与标签管理",
+            "客户回访与维护",
+            "复购促进策略",
+            "客户投诉处理"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "营销活动策划与执行",
+      "duration": "10课时",
+      "lessons": [
+        {
+          "id": "lesson10",
+          "title": "营销活动基础",
+          "duration": "4课时",
+          "topics": [
+            "营销活动类型与特点",
+            "活动策划流程与要点",
+            "活动预算与资源配置",
+            "活动效果预估方法"
+          ]
+        },
+        {
+          "id": "lesson11",
+          "title": "促销工具使用",
+          "duration": "4课时",
+          "topics": [
+            "优惠券设计与发放",
+            "满减满折活动设置",
+            "限时折扣与秒杀",
+            "组合销售与赠品策略"
+          ]
+        },
+        {
+          "id": "lesson12",
+          "title": "内容营销与流量获取",
+          "duration": "2课时",
+          "topics": [
+            "内容营销策略",
+            "社交媒体引流",
+            "私域流量运营",
+            "达人合作与直播"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "数据分析与运营优化",
+      "duration": "8课时",
+      "lessons": [
+        {
+          "id": "lesson13",
+          "title": "数据分析与报表",
+          "duration": "4课时",
+          "topics": [
+            "核心数据指标解读",
+            "流量数据分析",
+            "转化率分析",
+            "竞品数据分析"
+          ]
+        },
+        {
+          "id": "lesson14",
+          "title": "运营策略优化",
+          "duration": "4课时",
+          "topics": [
+            "数据驱动的决策方法",
+            "A/B测试应用",
+            "爆款打造策略",
+            "店铺持续优化路径"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "店铺痛点诊断与解决",
+      "duration": "8课时",
+      "lessons": [
+        {
+          "id": "lesson15",
+          "title": "店铺运营痛点识别",
+          "duration": "4课时",
+          "topics": [
+            "常见店铺运营痛点类型",
+            "痛点识别与数据分析",
+            "原因分析方法",
+            "解决方案设计思路"
+          ]
+        },
+        {
+          "id": "lesson16",
+          "title": "痛点解决实战",
+          "duration": "4课时",
+          "topics": [
+            "转化率提升策略",
+            "流量成本控制方法",
+            "差评处理与信誉维护",
+            "库存优化与资金周转"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "AI赋能店铺运营",
+      "duration": "8课时",
+      "lessons": [
+        {
+          "id": "lesson17",
+          "title": "AI运营工具实战",
+          "duration": "4课时",
+          "topics": [
+            "AI文案生成工具使用",
+            "AI数据分析工具使用",
+            "AI客服系统配置",
+            "AI视觉内容创作"
+          ]
+        },
+        {
+          "id": "lesson19",
+          "title": "AI综合应用",
+          "duration": "4课时",
+          "topics": [
+            "人机协作运营模式",
+            "AI效率提升案例",
+            "AI工具选型建议",
+            "AI运营未来趋势"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "智能选品与市场分析",
+      "duration": "8课时",
+      "lessons": [
+        {
+          "id": "lesson20",
+          "title": "AI选品工具与应用",
+          "duration": "4课时",
+          "topics": [
+            "AI选品工具介绍与使用",
+            "数据驱动选品方法",
+            "选品决策流程",
+            "AI选品实战演练"
+          ]
+        },
+        {
+          "id": "lesson21",
+          "title": "市场需求分析与预测",
+          "duration": "4课时",
+          "topics": [
+            "市场需求分析方法",
+            "市场趋势预测技术",
+            "竞品分析策略",
+            "选品报告撰写"
+          ]
+        }
+      ]
+    }
+  ],
+  "practices": {
+    "store-setup-task": "PRACTICES/store-setup-task.md",
+    "product-management-task": "PRACTICES/product-management-task.md",
+    "order-processing-task": "PRACTICES/order-processing-task.md",
+    "marketing-task": "PRACTICES/marketing-task.md",
+    "painpoint-diagnosis-task": "PRACTICES/painpoint-diagnosis-task.md",
+    "ai-product-selection-task": "PRACTICES/ai-product-selection-task.md",
+    "market-analysis-task": "PRACTICES/market-analysis-task.md",
+    "competitor-analysis-task": "PRACTICES/competitor-analysis-task.md",
+    "assessment": "PRACTICES/assessment.md"
+  },
+  "teacher_notes": "本课程以Medusa开源电商平台为载体，重点培养学生的店铺运营实操能力。建议采用项目驱动式教学，以一个完整的店铺运营项目贯穿整个课程，让学生在实践中掌握各项技能。本课程新增痛点导向和AI运营模块，强调解决实际问题和工具应用能力。",
+  "version": "2.0",
+  "created_date": "2026-02-27",
+  "optimization_highlights": {
+    "智能选品": "新增智能选品与市场分析模块，掌握AI选品工具和市场分析方法",
+    "痛点导向": "新增店铺痛点诊断与解决模块，解决转化率低、流量成本高、差评处理等真实痛点",
+    "实战强化": "增加完整实操流程和真实运营案例",
+    "前沿工具": "新增AI运营工具实战模块，融入AI辅助运营",
+    "考核优化": "增加过程性评价（40%）和痛点解决实训考核"
+  }
+}

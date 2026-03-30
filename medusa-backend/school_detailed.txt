@@ -1,0 +1,35 @@
+
+> medusa-backend@2.1.0 test
+> jest --coverage tests/integration/school-onboarding.test.ts --no-coverage --forceExit
+
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/register","timestamp":"2026-03-18T13:30:39.497Z"}
+  console.error
+    Register error: PrismaClientKnownRequestError: 
+    Invalid `prisma.user.create()` invocation in
+    F:\aa\stigmergy-eb-edu\medusa-backend\src\routes\auth.ts:62:38
+    
+      59 const hashedPassword = await bcrypt.hash(password, 10);
+      60 
+      61 // 创建用户
+    → 62 const user = await prisma.user.create(
+    Foreign key constraint violated: `foreign key`
+        at $n.handleRequestError (F:\aa\stigmergy-eb-edu\medusa-backend\node_modules\@prisma\client\runtime\library.js:121:7315)
+        at $n.handleAndLogRequestError (F:\aa\stigmergy-eb-edu\medusa-backend\node_modules\@prisma\client\runtime\library.js:121:6623)
+        at $n.request (F:\aa\stigmergy-eb-edu\medusa-backend\node_modules\@prisma\client\runtime\library.js:121:6307)
+        at l (F:\aa\stigmergy-eb-edu\medusa-backend\node_modules\@prisma\client\runtime\library.js:130:9633)
+        at F:\aa\stigmergy-eb-edu\medusa-backend\src\routes\auth.ts:62:20 {
+      code: 'P2003',
+      clientVersion: '5.22.0',
+      meta: { modelName: 'User', field_name: 'foreign key' }
+    }
+
+    [0m [90m 88 |[39m       })[33m;[39m
+     [90m 89 |[39m     } [36mcatch[39m (error[33m:[39m any) {
+    [31m[1m>[22m[39m[90m 90 |[39m       console[33m.[39merror([32m'Register error:'[39m[33m,[39m error)[33m;[39m
+     [90m    |[39m               [31m[1m^[22m[39m
+     [90m 91 |[39m       res[33m.[39mstatus([35m500[39m)[33m.[39mjson({
+     [90m 92 |[39m         success[33m:[39m [36mfalse[39m[33m,[39m
+     [90m 93 |[39m         error[33m:[39m [32m'注册失败'[39m[33m,[39m[0m
+
+      at src/routes/auth.ts:90:15
+

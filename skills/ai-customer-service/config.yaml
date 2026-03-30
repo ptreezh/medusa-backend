@@ -1,0 +1,26 @@
+nlp:
+  framework: rasa
+  intent_model: transformer
+  entity_recognition: true
+  languages:
+    - zh-CN
+    - en-US
+
+knowledge:
+  kb_types:
+    - faq
+    - product
+    - policy
+  auto_update: true
+  update_interval: 24
+
+dialog:
+  max_turns: 10
+  timeout: 30
+  handoff_enabled: true
+  handoff_threshold: 0.7
+
+analytics:
+  enabled: true
+  retention_days: 90
+  report_frequency: weekly

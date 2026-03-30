@@ -1,0 +1,349 @@
+skill:
+  name: cross-border-operation
+  display_name: 跨境电商运营
+  description: 跨境电商运营全链路技能，培养具备全球化视野的专业人才
+  version: "1.0.0"
+  author: 跨境电商实战专家团队
+
+# 渐进式用户级别配置
+progressive_levels:
+  - level: 1
+    name: Beginner
+    description: 初级 - 基础认知能力
+    focus_areas:
+      - 跨境电商基本概念
+      - 主流平台了解
+      - 基础术语掌握
+      - 基本业务流程
+    learning_objectives:
+      - 理解跨境电商的定义、模式和行业发展趋势
+      - 了解主流跨境电商平台的特点和入驻要求
+      - 掌握跨境电商基础术语和常用概念
+      - 熟悉跨境电商的基本业务流程
+    task_count: 5
+
+  - level: 2
+    name: Intermediate
+    description: 中级 - 运营执行能力
+    focus_areas:
+      - 平台运营规则
+      - 选品与产品优化
+      - 物流方案设计
+      - 支付工具使用
+      - 基础营销推广
+    learning_objectives:
+      - 熟练掌握主流跨境电商平台的运营规则和操作方法
+      - 能够进行市场调研和竞品分析，制定选品策略
+      - 能够设计和优化产品listing页面，提升转化率
+      - 能够制定物流方案，控制物流成本
+      - 能够处理客户咨询和售后问题
+      - 能够进行基本的广告投放和营销推广
+    task_count: 10
+
+  - level: 3
+    name: Advanced
+    description: 高级 - 策略规划能力
+    focus_areas:
+      - 店铺运营策略
+      - 数据分析与优化
+      - 多平台运营
+      - 品牌建设
+      - 供应链管理
+      - 团队协作
+    learning_objectives:
+      - 能够制定完整的店铺运营策略和发展规划
+      - 能够进行数据分析和运营优化，提升经营业绩
+      - 能够设计和管理多平台运营矩阵
+      - 能够制定品牌出海战略，建立品牌资产
+      - 能够管理供应链和库存，优化运营效率
+      - 能够组建和管理跨境电商团队
+    task_count: 8
+
+  - level: 4
+    name: Expert
+    description: 专家级 - 战略思维能力
+    focus_areas:
+      - 全球市场战略
+      - 生态构建
+      - 投资并购
+      - 趋势预判
+      - 资源整合
+    learning_objectives:
+      - 理解全球跨境电商市场的发展趋势和机会
+      - 能够制定企业的全球化战略和布局规划
+      - 能够评估和把握投资并购机会
+      - 能够建立企业的核心竞争力和护城河
+      - 具备行业洞察和趋势预判能力
+      - 具备资源整合和生态构建能力
+    task_count: 4
+
+# 核心教学模块
+teaching_modules:
+  - module_id: platform_operation
+    name: 跨境电商平台运营
+    description: 亚马逊、eBay、速卖通、Temu、TikTok Shop等主流平台的运营规则和操作方法
+    duration: 8课时
+    lessons:
+      - 亚马逊平台运营核心要素
+      - eBay平台运营特点与方法
+      - 速卖通平台运营策略
+      - 新兴平台运营（Temu、TikTok Shop）
+      - 多平台运营策略
+      - 平台规则与合规经营
+      - 产品listing优化技巧
+      - 客户服务与评价管理
+
+  - module_id: international_logistics
+    name: 国际物流与仓储
+    description: 跨境物流模式选择、海外仓运营、物流成本控制
+    duration: 6课时
+    lessons:
+      - 跨境物流主要模式
+      - 国际商业快递操作
+      - 邮政小包与专线物流
+      - 海外仓运营管理
+      - FBA头程与履约
+      - 物流成本控制策略
+
+  - module_id: cross_border_payment
+    name: 跨境支付与结算
+    description: 主流支付工具、汇率风险管理、资金回笼策略
+    duration: 6课时
+    lessons:
+      - 跨境支付体系概述
+      - 主流支付工具介绍
+      - 支付工具选择策略
+      - 汇率风险管理方法
+      - 资金回笼与结算
+      - 支付合规要求
+
+  - module_id: overseas_marketing
+    name: 海外营销推广
+    description: 社交媒体营销、搜索引擎营销、网红合作、内容营销
+    duration: 6课时
+    lessons:
+      - 海外营销渠道概述
+      - Facebook与Instagram营销
+      - YouTube与TikTok内容营销
+      - Google搜索广告投放
+      - 网红合作策略
+      - 营销效果分析与优化
+
+  - module_id: tax_compliance
+    name: 跨境税务合规
+    description: 主要市场VAT要求、知识产权保护、消费者保护法规
+    duration: 4课时
+    lessons:
+      - 跨境电商合规概述
+      - 欧盟VAT税务要求
+      - 美国市场税务合规
+      - 其他主要市场税务
+      - 知识产权保护策略
+      - 消费者保护法规
+
+  - module_id: brand_strategy
+    name: 品牌出海战略
+    description: 品牌定位与策略、品牌传播与运营、品牌资产管理
+    duration: 6课时
+    lessons:
+      - 品牌出海机遇与挑战
+      - 品牌定位与策略
+      - 品牌传播渠道
+      - 品牌运营与管理
+      - 品牌资产保护
+      - 品牌案例分析
+
+# 实训任务配置
+practical_tasks:
+  basic_tasks:
+    - task_id: basic_01
+      title: 跨境电商市场调研
+      description: 了解目标市场的电商发展状况和消费者特点
+      difficulty: 1
+      estimated_time: 60分钟
+
+    - task_id: basic_02
+      title: 平台入驻模拟
+      description: 熟悉跨境电商平台的开店流程和入驻要求
+      difficulty: 1
+      estimated_time: 60分钟
+
+    - task_id: basic_03
+      title: 跨境物流成本计算
+      description: 掌握跨境物流成本的计算方法
+      difficulty: 1
+      estimated_time: 45分钟
+
+    - task_id: basic_04
+      title: 支付工具了解
+      description: 了解主流跨境支付工具的特点和使用方法
+      difficulty: 1
+      estimated_time: 45分钟
+
+    - task_id: basic_05
+      title: 基础术语学习
+      description: 掌握跨境电商基础术语和常用概念
+      difficulty: 1
+      estimated_time: 30分钟
+
+  intermediate_tasks:
+    - task_id: intermediate_01
+      title: 选品分析报告
+      description: 掌握跨境电商选品的方法和思路
+      difficulty: 2
+      estimated_time: 120分钟
+
+    - task_id: intermediate_02
+      title: 产品listing优化
+      description: 掌握产品listing优化的方法和技巧
+      difficulty: 2
+      estimated_time: 90分钟
+
+    - task_id: intermediate_03
+      title: 物流方案设计
+      description: 掌握跨境物流方案的设计和优化
+      difficulty: 2
+      estimated_time: 90分钟
+
+    - task_id: intermediate_04
+      title: 支付方案配置
+      description: 掌握跨境支付方案的配置和使用
+      difficulty: 2
+      estimated_time: 60分钟
+
+    - task_id: intermediate_05
+      title: 广告投放实操
+      description: 掌握海外广告投放的基本方法和优化技巧
+      difficulty: 2
+      estimated_time: 120分钟
+
+    - task_id: intermediate_06
+      title: 客户服务处理
+      description: 掌握跨境电商客户服务和售后处理方法
+      difficulty: 2
+      estimated_time: 60分钟
+
+    - task_id: intermediate_07
+      title: 税务合规了解
+      description: 了解主要市场的税务合规要求
+      difficulty: 2
+      estimated_time: 60分钟
+
+    - task_id: intermediate_08
+      title: 竞品分析
+      description: 掌握竞品分析的方法和思路
+      difficulty: 2
+      estimated_time: 90分钟
+
+    - task_id: intermediate_09
+      title: 社交媒体运营
+      description: 掌握海外社交媒体运营的方法和技巧
+      difficulty: 2
+      estimated_time: 90分钟
+
+    - task_id: intermediate_10
+      title: 数据分析基础
+      description: 掌握跨境电商数据分析的基本方法
+      difficulty: 2
+      estimated_time: 90分钟
+
+  advanced_tasks:
+    - task_id: advanced_01
+      title: 店铺运营计划
+      description: 具备制定完整店铺运营计划的能力
+      difficulty: 3
+      estimated_time: 180分钟
+
+    - task_id: advanced_02
+      title: 品牌出海方案
+      description: 具备品牌出海战略规划和执行能力
+      difficulty: 3
+      estimated_time: 180分钟
+
+    - task_id: advanced_03
+      title: 多平台布局
+      description: 具备多平台运营策略设计和执行能力
+      difficulty: 3
+      estimated_time: 150分钟
+
+    - task_id: advanced_04
+      title: 供应链优化
+      description: 具备供应链管理和优化能力
+      difficulty: 3
+      estimated_time: 120分钟
+
+    - task_id: advanced_05
+      title: 营销策略制定
+      description: 具备完整的海外营销策略规划能力
+      difficulty: 3
+      estimated_time: 150分钟
+
+    - task_id: advanced_06
+      title: 合规体系建设
+      description: 具备跨境电商合规体系建设能力
+      difficulty: 3
+      estimated_time: 120分钟
+
+    - task_id: advanced_07
+      title: 团队管理方案
+      description: 具备跨境电商团队管理能力
+      difficulty: 3
+      estimated_time: 120分钟
+
+    - task_id: advanced_08
+      title: 财务规划
+      description: 具备跨境电商财务规划和成本控制能力
+      difficulty: 3
+      estimated_time: 120分钟
+
+# 评估配置
+assessment:
+  process_evaluation:
+    weight: 60%
+    criteria:
+      - name: 课堂参与
+        weight: 15%
+      - name: 实训操作
+        weight: 25%
+      - name: 阶段作业
+        weight: 20%
+  result_evaluation:
+    weight: 40%
+    criteria:
+      - name: 期末考试
+        weight: 20%
+      - name: 综合项目
+        weight: 20%
+
+# 平台配置
+platforms:
+  - name: 亚马逊
+    code: amazon
+    regions:
+      - 北美
+      - 欧洲
+      - 日本
+      - 澳洲
+  - name: eBay
+    code: ebay
+    regions:
+      - 美国
+      - 欧洲
+      - 澳洲
+  - name: 速卖通
+    code: aliexpress
+    regions:
+      - 俄罗斯
+      - 巴西
+      - 美国
+      - 欧洲
+  - name: Temu
+    code: temu
+    regions:
+      - 北美
+      - 欧洲
+  - name: TikTok Shop
+    code: tiktok_shop
+    regions:
+      - 东南亚
+      - 北美

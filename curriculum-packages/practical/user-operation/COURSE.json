@@ -1,0 +1,282 @@
+{
+  "code": "UO001",
+  "name": "电商用户运营实务",
+  "level": "practical",
+  "duration": "64课时",
+  "prerequisites": ["电商基础", "数据分析基础"],
+  "platform": "通用",
+  "modules": [
+    {
+      "id": 1,
+      "name": "用户画像构建",
+      "duration": "12课时",
+      "lessons": [
+        {
+          "id": "lesson01",
+          "title": "用户画像概述与价值",
+          "duration": "2课时",
+          "topics": [
+            "用户画像概念与定义",
+            "用户画像的商业价值",
+            "用户画像在电商中的应用场景",
+            "用户画像构建的基本流程"
+          ]
+        },
+        {
+          "id": "lesson02",
+          "title": "用户标签体系设计",
+          "duration": "4课时",
+          "topics": [
+            "标签体系的架构设计",
+            "基础属性标签设计",
+            "行为特征标签设计",
+            "消费特征标签设计",
+            "价值分层标签设计"
+          ]
+        },
+        {
+          "id": "lesson03",
+          "title": "RFM模型应用",
+          "duration": "4课时",
+          "topics": [
+            "RFM模型原理",
+            "RFM值计算方法",
+            "RFM用户分群",
+            "RFM模型进阶应用"
+          ]
+        },
+        {
+          "id": "lesson04",
+          "title": "用户画像工具实践",
+          "duration": "2课时",
+          "topics": [
+            "神策数据用户画像功能",
+            "GrowingIO用户画像功能",
+            "网易有数用户画像功能",
+            "工具实操练习"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "精准投放实训",
+      "duration": "16课时",
+      "lessons": [
+        {
+          "id": "lesson05",
+          "title": "人群定向策略",
+          "duration": "4课时",
+          "topics": [
+            "人群定向的原理与价值",
+            "人口属性定向",
+            "行为定向与兴趣定向",
+            "Lookalike人群扩展",
+            "人群包创建与管理"
+          ]
+        },
+        {
+          "id": "lesson06",
+          "title": "投放素材设计",
+          "duration": "4课时",
+          "topics": [
+            "投放素材的设计原则",
+            "巨量引擎素材特点",
+            "腾讯广告素材特点",
+            "阿里妈妈素材特点",
+            "AI素材生成工具"
+          ]
+        },
+        {
+          "id": "lesson07",
+          "title": "投放平台实操",
+          "duration": "6课时",
+          "topics": [
+            "巨量引擎投放后台操作",
+            "腾讯广告投放后台操作",
+            "阿里妈妈投放后台操作",
+            "投放出价策略",
+            "投放预算管理"
+          ]
+        },
+        {
+          "id": "lesson08",
+          "title": "投放效果分析",
+          "duration": "2课时",
+          "topics": [
+            "投放效果评估指标",
+            "人群效果分析",
+            "素材效果分析",
+            "投放优化策略"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "转化漏斗优化",
+      "duration": "14课时",
+      "lessons": [
+        {
+          "id": "lesson09",
+          "title": "漏斗分析模型",
+          "duration": "4课时",
+          "topics": [
+            "转化漏斗的概念",
+            "电商漏斗模型构建",
+            "漏斗指标计算",
+            "漏斗分析方法"
+          ]
+        },
+        {
+          "id": "lesson10",
+          "title": "转化节点优化",
+          "duration": "4课时",
+          "topics": [
+            "点击到访问优化",
+            "访问到加购优化",
+            "加购到支付优化",
+            "新客到复购优化"
+          ]
+        },
+        {
+          "id": "lesson11",
+          "title": "A/B测试应用",
+          "duration": "4课时",
+          "topics": [
+            "A/B测试原理",
+            "测试方案设计",
+            "测试实施与数据分析",
+            "测试结果应用"
+          ]
+        },
+        {
+          "id": "lesson12",
+          "title": "分析工具实践",
+          "duration": "2课时",
+          "topics": [
+            "Google Analytics漏斗分析",
+            "神策数据漏斗分析",
+            "工具实操练习"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "用户生命周期运营",
+      "duration": "14课时",
+      "lessons": [
+        {
+          "id": "lesson13",
+          "title": "用户生命周期模型",
+          "duration": "2课时",
+          "topics": [
+            "AARRR模型解析",
+            "各生命周期阶段特点",
+            "阶段运营重点"
+          ]
+        },
+        {
+          "id": "lesson14",
+          "title": "用户获取与激活",
+          "duration": "4课时",
+          "topics": [
+            "用户获取渠道与策略",
+            "新用户激活策略",
+            "首单转化优化",
+            "获客成本优化"
+          ]
+        },
+        {
+          "id": "lesson15",
+          "title": "用户留存与价值提升",
+          "duration": "4课时",
+          "topics": [
+            "用户留存分析方法",
+            "提升用户活跃度策略",
+            "用户价值提升方法",
+            "会员体系设计"
+          ]
+        },
+        {
+          "id": "lesson16",
+          "title": "流失预警与挽留",
+          "duration": "4课时",
+          "topics": [
+            "流失预警模型构建",
+            "流失原因分析",
+            "流失挽留策略",
+            "SCRM系统应用"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "AI用户运营实战",
+      "duration": "8课时",
+      "lessons": [
+        {
+          "id": "lesson17",
+          "title": "AI用户洞察",
+          "duration": "2课时",
+          "topics": [
+            "AI用户画像自动生成",
+            "AI用户行为预测",
+            "AI用户需求洞察"
+          ]
+        },
+        {
+          "id": "lesson18",
+          "title": "AI精准营销",
+          "duration": "2课时",
+          "topics": [
+            "AI人群定向优化",
+            "AI素材智能生成",
+            "AI投放策略优化"
+          ]
+        },
+        {
+          "id": "lesson19",
+          "title": "AI运营自动化",
+          "duration": "2课时",
+          "topics": [
+            "AI自动化触达",
+            "AI个性化推荐",
+            "AI流失预警与挽留"
+          ]
+        },
+        {
+          "id": "lesson20",
+          "title": "综合实战项目",
+          "duration": "2课时",
+          "topics": [
+            "项目需求分析",
+            "方案设计",
+            "实施与优化"
+          ]
+        }
+      ]
+    }
+  ],
+  "practices": {
+    "user-portrait-task": "PRACTICES/user-portrait-task.md",
+    "targeting-task": "PRACTICES/targeting-task.md",
+    "funnel-optimization-task": "PRACTICES/funnel-optimization-task.md",
+    "lifecycle-operation-task": "PRACTICES/lifecycle-operation-task.md",
+    "ab-testing-task": "PRACTICES/ab-testing-task.md",
+    "ai-user-operation-task": "PRACTICES/ai-user-operation-task.md",
+    "comprehensive-assessment": "PRACTICES/comprehensive-assessment.md"
+  },
+  "teacher_notes": "本课程是电商用户运营的实务课程，重点培养学生的用户画像构建、精准投放、转化优化、生命周期运营等核心能力。建议采用项目驱动式教学，以一个完整的用户运营项目贯穿整个课程，让学生在实践中掌握各项技能。本课程融合AI用户运营工具，强调数据驱动的精细化运营能力。",
+  "version": "1.0",
+  "created_date": "2026-02-28",
+  "optimization_highlights": {
+    "用户画像": "深入讲解用户画像构建方法和RFM模型应用，掌握主流用户画像工具",
+    "精准投放": "覆盖主流投放平台实操，培养人群定向和素材设计能力",
+    "转化优化": "系统讲解漏斗分析和A/B测试方法，提升转化优化能力",
+    "生命周期": "完整的用户生命周期运营体系，覆盖获取到挽留全流程",
+    "AI赋能": "融入AI用户运营工具和方法，培养智能化运营能力"
+  }
+}

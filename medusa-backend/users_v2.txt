@@ -1,0 +1,30 @@
+
+> medusa-backend@2.1.0 test
+> jest --coverage tests/unit/users.test.ts --no-coverage --forceExit
+
+{"level":"info","message":"服务器启动在端口 3000","timestamp":"2026-03-17T13:07:12.379Z"}
+{"level":"info","message":"环境：test","timestamp":"2026-03-17T13:07:12.380Z"}
+{"level":"info","message":"健康检查：http://localhost:3000/health","timestamp":"2026-03-17T13:07:12.381Z"}
+{"level":"info","message":"API 文档：http://localhost:3000/api/v1","timestamp":"2026-03-17T13:07:12.381Z"}
+{"level":"info","message":"API 端点:","timestamp":"2026-03-17T13:07:12.381Z"}
+{"level":"info","message":"  - POST /api/v1/auth/register","timestamp":"2026-03-17T13:07:12.381Z"}
+{"level":"info","message":"  - POST /api/v1/auth/login","timestamp":"2026-03-17T13:07:12.381Z"}
+{"level":"info","message":"  - POST /api/v1/auth/login-by-pinyin","timestamp":"2026-03-17T13:07:12.395Z"}
+{"level":"info","message":"  - GET/POST /api/v1/schools","timestamp":"2026-03-17T13:07:12.395Z"}
+{"level":"info","message":"  - GET/POST /api/v1/classes","timestamp":"2026-03-17T13:07:12.396Z"}
+{"level":"info","message":"  - GET/POST /api/v1/users","timestamp":"2026-03-17T13:07:12.396Z"}
+{"level":"info","message":"  - POST /api/v1/users/students/import","timestamp":"2026-03-17T13:07:12.396Z"}
+  console.log
+    Database connection successful
+
+      at setupTestSchema (tests/fixtures/database.ts:30:13)
+
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/register","timestamp":"2026-03-17T13:07:12.432Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/login","timestamp":"2026-03-17T13:07:12.498Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/register","timestamp":"2026-03-17T13:07:12.551Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/login","timestamp":"2026-03-17T13:07:12.607Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"GET /api/v1/users","timestamp":"2026-03-17T13:07:12.656Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/users","timestamp":"2026-03-17T13:07:12.685Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/users","timestamp":"2026-03-17T13:07:12.699Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/users","timestamp":"2026-03-17T13:07:12.711Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/users","timestamp":"2026-03-17T13:07:12.723Z"}

@@ -1,0 +1,298 @@
+{
+  "code": "CE001",
+  "name": "跨境电商实战",
+  "level": "professional",
+  "duration": "64课时",
+  "prerequisites": [
+    "电商基础",
+    "店铺运营实务",
+    "数据运营实务"
+  ],
+  "pain_points": [
+    {
+      "id": "pp01",
+      "name": "物流成本高",
+      "description": "跨境物流成本占总成本30%-50%，中小卖家利润被压缩",
+      "solutions": ["海外仓布局", "物流方案优化", "AI智能比价"]
+    },
+    {
+      "id": "pp02",
+      "name": "语言障碍",
+      "description": "多语言市场入驻难，客服成本高，listing优化困难",
+      "solutions": ["AI智能翻译", "多语言客服机器人", "本地化内容生成"]
+    },
+    {
+      "id": "pp03",
+      "name": "合规风险",
+      "description": "各国法规差异大，知识产权侵权频发，税务合规复杂",
+      "solutions": ["AI合规检测", "知识产权预警", "税务自动化"]
+    },
+    {
+      "id": "pp04",
+      "name": "选品困难",
+      "description": "市场调研不充分，跟风选品导致滞销，利润难以保证",
+      "solutions": ["遨虾（AOS）AI智能选品", "AI大数据选品", "竞品分析工具", "趋势预测"]
+    },
+    {
+      "id": "pp05",
+      "name": "汇率波动",
+      "description": "跨境结算周期长，汇率波动影响利润",
+      "solutions": ["汇率风险管理", "多币种结算", "AI汇率预测"]
+    }
+  ],
+  "ai_tools": [
+    {
+      "name": "AI智能翻译",
+      "tools": ["DeepL", "Google Translate API", "ChatGPT", "DeepSeek"],
+      "application": "Listing翻译、客服沟通、广告投放"
+    },
+    {
+      "name": "AI选品工具",
+      "tools": ["遨虾（AOS）", "Jungle Scout", "Helium 10", "AMZ123", "卖家精灵"],
+      "application": "市场需求分析、竞品调研、利润计算、工厂智能匹配"
+    },
+    {
+      "name": "AI合规检测",
+      "tools": ["Trademark Electronic Search System", "WIPO", "专利数据库"],
+      "application": "商标查询、专利检索、合规预警"
+    },
+    {
+      "name": "AI运营助手",
+      "tools": ["ChatGPT", "Claude", "KIMI", "豆包"],
+      "application": "文案生成、数据分析、客服自动化"
+    }
+  ],
+  "modules": [
+    {
+      "id": "mod01",
+      "name": "跨境电商行业概述与痛点分析",
+      "lessons": ["lesson01", "lesson02"],
+      "duration": "4课时",
+      "objectives": [
+        "理解跨境电商的定义和分类",
+        "了解跨境电商行业发展历程",
+        "掌握全球跨境电商市场格局",
+        "识别跨境电商五大核心痛点"
+      ]
+    },
+    {
+      "id": "mod02",
+      "name": "主流跨境电商平台",
+      "lessons": ["lesson03", "lesson04", "lesson05", "lesson06"],
+      "duration": "8课时",
+      "objectives": [
+        "掌握亚马逊平台运营规则",
+        "了解eBay、速卖通等平台特点",
+        "熟悉Temu、SHEIN等新兴平台",
+        "能够根据产品特性选择合适平台"
+      ]
+    },
+    {
+      "id": "mod03",
+      "name": "AI智能选品与数据化运营",
+      "lessons": ["lesson06_ai", "lesson07_ai"],
+      "duration": "4课时",
+      "objectives": [
+        "掌握AI选品工具使用方法",
+        "能够进行大数据市场需求分析",
+        "使用AI工具进行竞品分析",
+        "建立数据驱动的选品决策体系"
+      ]
+    },
+    {
+      "id": "mod04",
+      "name": "跨境物流与仓储",
+      "lessons": ["lesson07", "lesson08", "lesson09", "lesson10"],
+      "duration": "8课时",
+      "objectives": [
+        "掌握国际物流方式选择",
+        "了解海外仓运作模式",
+        "能够设计跨境物流方案",
+        "掌握物流成本控制方法"
+      ]
+    },
+    {
+      "id": "mod05",
+      "name": "跨境支付与结算",
+      "lessons": ["lesson11", "lesson12"],
+      "duration": "4课时",
+      "objectives": [
+        "掌握主流跨境支付工具",
+        "了解外汇管理规定",
+        "能够处理汇率风险",
+        "熟悉回款流程"
+      ]
+    },
+    {
+      "id": "mod06",
+      "name": "AI赋能跨境营销",
+      "lessons": ["lesson13_ai", "lesson14_ai", "lesson15", "lesson16"],
+      "duration": "8课时",
+      "objectives": [
+        "掌握AI翻译在营销中的应用",
+        "了解社交媒体AI营销技巧",
+        "熟悉AI内容生成和网红营销",
+        "能够制定AI驱动的营销推广方案"
+      ]
+    },
+    {
+      "id": "mod07",
+      "name": "跨境电商运营策略",
+      "lessons": ["lesson17", "lesson18", "lesson19", "lesson20"],
+      "duration": "8课时",
+      "objectives": [
+        "掌握选品策略和方法",
+        "了解定价策略",
+        "熟悉客户服务技巧",
+        "能够进行店铺数据分析"
+      ]
+    },
+    {
+      "id": "mod08",
+      "name": "合规与税务",
+      "lessons": ["lesson21", "lesson22", "lesson23", "lesson24"],
+      "duration": "8课时",
+      "objectives": [
+        "了解主要目标市场法规",
+        "掌握知识产权保护方法",
+        "熟悉跨境税务规定",
+        "能够规避合规风险"
+      ]
+    },
+    {
+      "id": "mod09",
+      "name": "AI智能体在跨境电商中的应用",
+      "lessons": ["lesson25_ai", "lesson26_ai"],
+      "duration": "4课时",
+      "objectives": [
+        "了解AI智能体在跨境电商中的应用场景",
+        "掌握智能客服机器人配置",
+        "使用AI智能体进行数据分析与决策",
+        "构建AI驱动的跨境电商运营体系"
+      ]
+    },
+    {
+      "id": "mod10",
+      "name": "综合实训",
+      "lessons": ["lesson25", "lesson26", "lesson27", "lesson28", "lesson29", "lesson30", "lesson31", "lesson32"],
+      "duration": "12课时",
+      "objectives": [
+        "完成跨境电商全流程实训",
+        "能够独立运营跨境电商店铺",
+        "具备解决实际问题的能力",
+        "达到跨境电商运营岗位要求"
+      ]
+    }
+  ],
+  "practices": [
+    {
+      "id": "practice01",
+      "name": "平台选择分析实训",
+      "type": "analysis",
+      "duration": "4课时",
+      "description": "分析不同跨境电商平台特点，制定平台选择策略",
+      "tools": ["各平台卖家中心", "店雷达", "卖家精灵"]
+    },
+    {
+      "id": "practice02",
+      "name": "AI智能选品实战",
+      "type": "analysis",
+      "duration": "4课时",
+      "description": "使用AI选品工具进行市场需求分析，完成选品报告",
+      "tools": ["遨虾（AOS）", "Jungle Scout", "Helium 10", "ChatGPT", "DeepSeek"]
+    },
+    {
+      "id": "practice03",
+      "name": "跨境物流方案设计实训",
+      "type": "design",
+      "duration": "4课时",
+      "description": "根据产品特性设计最优跨境物流方案",
+      "tools": ["17Track", "物流服务商官网", "AI比价工具"]
+    },
+    {
+      "id": "practice04",
+      "name": "AI翻译与Listing优化实训",
+      "type": "optimization",
+      "duration": "4课时",
+      "description": "使用AI工具完成多语言Listing优化",
+      "tools": ["DeepL", "ChatGPT", "Google Translate", "SellerSprite"]
+    },
+    {
+      "id": "practice05",
+      "name": "跨境营销方案设计实训",
+      "type": "design",
+      "duration": "4课时",
+      "description": "制定产品跨境营销推广方案",
+      "tools": ["Facebook Ads", "Google Ads", "TikTok Ads", "AI内容生成工具"]
+    },
+    {
+      "id": "practice06",
+      "name": "合规风险检测实训",
+      "type": "analysis",
+      "duration": "4课时",
+      "description": "使用AI工具进行知识产权和合规风险检测",
+      "tools": ["WIPO", "USPTO", "欧盟商标数据库", "AI合规检测工具"]
+    },
+    {
+      "id": "practice07",
+      "name": "综合实战项目",
+      "type": "project",
+      "duration": "12课时",
+      "description": "完成跨境电商项目全流程实战，使用AI工具提升运营效率",
+      "tools": ["全平台工具", "AI运营助手", "数据分析工具"]
+    }
+  ],
+  "assessment": {
+    "theoretical": 30,
+    "practical": 70,
+    "ai_tools_usage": 20,
+    "criteria": {
+      "excellent": "90-100",
+      "good": "80-89",
+      "pass": "60-79",
+      "fail": "0-59"
+    },
+    "practical_exams": [
+      {
+        "name": "AI选品实战考核",
+        "weight": 15,
+        "description": "使用AI工具完成市场调研、竞品分析和选品报告"
+      },
+      {
+        "name": "Listing优化实战考核",
+        "weight": 15,
+        "description": "使用AI翻译和生成工具完成多语言Listing优化"
+      },
+      {
+        "name": "物流方案设计考核",
+        "weight": 10,
+        "description": "设计跨境物流方案并计算成本"
+      },
+      {
+        "name": "营销方案设计考核",
+        "weight": 15,
+        "description": "制定AI驱动的跨境营销推广方案"
+      },
+      {
+        "name": "合规检测实战考核",
+        "weight": 10,
+        "description": "使用工具完成知识产权和合规风险检测"
+      },
+      {
+        "name": "综合实战项目答辩",
+        "weight": 20,
+        "description": "跨境电商全流程项目实战，含AI工具应用展示"
+      }
+    ]
+  },
+  "outcomes": [
+    "具备跨境电商全流程运营能力",
+    "能够独立开展跨境电商业务",
+    "掌握主流跨境电商平台操作技能",
+    "具备跨境营销和物流方案设计能力",
+    "了解跨境电商合规要求",
+    "熟练使用AI工具进行选品、翻译、内容生成",
+    "具备AI驱动的跨境电商运营思维",
+    "能够识别和解决跨境电商五大痛点"
+  ]
+}

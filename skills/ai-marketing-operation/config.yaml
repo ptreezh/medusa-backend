@@ -1,0 +1,108 @@
+skill:
+  name: ai-marketing-operation
+  display_name: AI智能营销
+  version: "1.0.0"
+  difficulty: intermediate
+  duration: 48课时
+  type: professional
+  category: ecommerce-marketing
+
+learning:
+  prerequisites:
+    - 基础电商知识
+    - 熟悉主流社交媒体平台
+    - 基本电脑操作能力
+
+  objectives:
+    - 掌握主流AI营销工具的使用方法
+    - 理解并应用AARRR增长模型于AI营销实践
+    - 掌握AI内容创作技能
+    - 具备AI图像生成和应用能力
+    - 能够进行AI数据分析与洞察
+    - 熟练构建智能客服系统
+    - 掌握AI数字人营销应用
+    - 具备自动化营销工作流设计能力
+
+  methodology:
+    - 理论讲授与案例分析相结合
+    - 实践操作与项目驱动
+    - AI工具与人机协作并重
+    - 渐进式学习路径
+
+levels:
+  level_1:
+    name: AI营销工具入门
+    duration: 8课时
+    focus: 主流AI营销工具基础操作
+
+  level_2:
+    name: AI内容创作
+    duration: 12课时
+    focus: AI赋能的高效内容创作
+
+  level_3:
+    name: AI数据与推荐
+    duration: 14课时
+    focus: AI数据分析和智能推荐
+
+  level_4:
+    name: AI营销专家
+    duration: 14课时
+    focus: AI营销战略规划
+
+modules:
+  - code: ai-tools-basics
+    name: AI营销工具入门
+    lessons: 6
+
+  - code: ai-content-creation
+    name: AI内容创作
+    lessons: 8
+
+  - code: ai-image-generation
+    name: AI图像生成
+    lessons: 6
+
+  - code: ai-data-analytics
+    name: AI数据分析
+    lessons: 6
+
+  - code: ai-customer-service
+    name: AI智能客服
+    lessons: 6
+
+  - code: ai-digital-human
+    name: AI数字人与自动化营销
+    lessons: 6
+
+tools:
+  required:
+    - ChatGPT/Claude/通义千问等AI聊天工具
+    - Midjourney/Stable Diffusion等AI图像工具
+    - Google Analytics
+    - Canva AI设计工具
+
+  recommended:
+    - Adobe Firefly
+    - DALL-E 3
+    - Runway
+    - HeyGen/D-ID等AI数字人平台
+    - Zapier/Make自动化工具
+
+assessment:
+  methods:
+    - 理论考试
+    - 实践项目
+    - 案例分析
+    - 课堂参与
+
+  criteria:
+    - 理论知识掌握程度：25%
+    - AI工具操作能力：35%
+    - 项目完成质量：30%
+    - 课堂参与度：10%
+
+certification:
+  name: AI智能营销专家
+  requirements: 完成全部四个等级课程并通过考核
+  validity_period: 2年

@@ -1,0 +1,90 @@
+{
+  "name": "social-commerce-operation",
+  "version": "1.0.0",
+  "description": "社交电商运营技能，解决社交裂变效果差、KOL/KOC合作难、社区团购运营乱、社交信任转化慢等实践痛点，培养具备社群运营、裂变设计、达人合作、私域构建等全链路运营能力的专业人才",
+  "type": "professional",
+  "category": "ecommerce-social",
+  "difficulty": "intermediate",
+  "tags": [
+    "社交电商",
+    "社群运营",
+    "私域流量",
+    "KOL运营",
+    "KOC合作",
+    "社区团购",
+    "裂变增长",
+    "微信营销"
+  ],
+  "prerequisites": [
+    "具备基本的电商知识",
+    "了解主流社交平台规则",
+    "具备良好的沟通能力"
+  ],
+  "learning_objectives": [
+    "掌握社交电商全链路运营能力",
+    "能够独立完成社群运营与转化",
+    "具备裂变活动设计与执行能力",
+    "掌握KOL/KOC合作运营方法",
+    "建立私域流量构建与变现体系"
+  ],
+  "target_audience": [
+    "电商从业者",
+    "社群运营人员",
+    "品牌方运营人员",
+    "创业者和MCN机构"
+  ],
+  "level": "四级渐进式教学架构",
+  "modules": [
+    {
+      "id": "module1",
+      "title": "社交电商模式与平台",
+      "description": "社交电商主要模式和主流平台特点，包括社群电商、社区团购、社交分销、内容社交电商、直播社交电商等模式"
+    },
+    {
+      "id": "module2",
+      "title": "社群运营实战",
+      "description": "社群运营核心技能，包括社群定位、内容运营、互动运营、转化运营等"
+    },
+    {
+      "id": "module3",
+      "title": "裂变活动设计",
+      "description": "裂变活动设计与运营，包括邀请制裂变、拼团制裂变、分销制裂变、任务制裂变等"
+    },
+    {
+      "id": "module4",
+      "title": "KOL/KOC合作运营",
+      "description": "达人合作运营全流程，包括达人筛选、合作模式、流程标准化、效果评估等"
+    },
+    {
+      "id": "module5",
+      "title": "私域流量构建",
+      "description": "私域流量获取、运营和变现，包括私域定位、获客方法、运营策略、变现模式等"
+    }
+  ],
+  "practice_focus": [
+    {
+      "pain_point": "社交裂变效果差",
+      "solution": "裂变机制设计+诱饵设计技巧+裂变路径优化+数据驱动迭代"
+    },
+    {
+      "pain_point": "KOL/KOC合作难",
+      "solution": "达人筛选方法论+合作模式设计+流程标准化+效果评估体系"
+    },
+    {
+      "pain_point": "社区团购运营乱",
+      "solution": "团长管理体系+供应链管理方法+用户运营体系+流程标准化"
+    },
+    {
+      "pain_point": "社交信任转化慢",
+      "solution": "内容信任建设+人格信任塑造+社交信任激活+转化时机把握"
+    }
+  ],
+  "reference_files": [
+    "curriculum/outline.md",
+    "references/platforms.md",
+    "references/models.md"
+  ],
+  "author": "Stigmergy Edu Team",
+  "created_date": "2026-02-27",
+  "updated_date": "2026-02-27"
+}

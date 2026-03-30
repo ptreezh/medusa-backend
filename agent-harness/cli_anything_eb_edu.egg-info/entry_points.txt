@@ -1,0 +1,2 @@
+[console_scripts]
+eb-edu = cli_anything.eb_edu.eb_edu_cli:main

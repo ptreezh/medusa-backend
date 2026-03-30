@@ -1,0 +1,266 @@
+[
+  {
+    "id": "goal_20260228201539",
+    "goal": "加快项目进度",
+    "priority": "high",
+    "actions": [
+      "优先处理待办任务",
+      "增加并行度"
+    ],
+    "status": "pending",
+    "created_at": "2026-02-28T20:15:39.675497"
+  },
+  {
+    "id": "goal_20260228201641",
+    "goal": "加快项目进度",
+    "priority": "high",
+    "actions": [
+      "优先处理待办任务",
+      "增加并行度"
+    ],
+    "status": "pending",
+    "created_at": "2026-02-28T20:16:41.529350"
+  },
+  {
+    "id": "goal_20260228220546",
+    "goal": "加快项目进度",
+    "priority": "high",
+    "actions": [
+      "优先处理待办任务",
+      "增加并行度"
+    ],
+    "status": "pending",
+    "created_at": "2026-02-28T22:05:46.140250"
+  },
+  {
+    "id": "goal_20260301115041",
+    "goal": "加快项目进度",
+    "priority": "high",
+    "actions": [
+      "优先处理待办任务",
+      "增加并行度"
+    ],
+    "status": "pending",
+    "created_at": "2026-03-01T11:50:41.233839"
+  },
+  {
+    "id": "goal_20260301115308",
+    "goal": "加快项目进度",
+    "priority": "high",
+    "actions": [
+      "优先处理待办任务",
+      "增加并行度"
+    ],
+    "status": "pending",
+    "created_at": "2026-03-01T11:53:08.273279"
+  },
+  {
+    "id": "goal_20260301115952",
+    "goal": "加快项目进度",
+    "priority": "high",
+    "actions": [
+      "优先处理待办任务",
+      "增加并行度"
+    ],
+    "status": "pending",
+    "created_at": "2026-03-01T11:59:52.563953"
+  },
+  {
+    "id": "goal_20260228201539",
+    "goal": "启动新任务",
+    "priority": "medium",
+    "actions": [
+      "从目标池选取任务",
+      "分配资源"
+    ],
+    "status": "pending",
+    "created_at": "2026-02-28T20:15:39.675497"
+  },
+  {
+    "id": "goal_20260228201641",
+    "goal": "启动新任务",
+    "priority": "medium",
+    "actions": [
+      "从目标池选取任务",
+      "分配资源"
+    ],
+    "status": "pending",
+    "created_at": "2026-02-28T20:16:41.529350"
+  },
+  {
+    "id": "goal_20260228220546",
+    "goal": "启动新任务",
+    "priority": "medium",
+    "actions": [
+      "从目标池选取任务",
+      "分配资源"
+    ],
+    "status": "pending",
+    "created_at": "2026-02-28T22:05:46.140250"
+  },
+  {
+    "id": "goal_20260301115041",
+    "goal": "启动新任务",
+    "priority": "medium",
+    "actions": [
+      "从目标池选取任务",
+      "分配资源"
+    ],
+    "status": "pending",
+    "created_at": "2026-03-01T11:50:41.233839"
+  },
+  {
+    "id": "goal_20260301115308",
+    "goal": "启动新任务",
+    "priority": "medium",
+    "actions": [
+      "从目标池选取任务",
+      "分配资源"
+    ],
+    "status": "pending",
+    "created_at": "2026-03-01T11:53:08.273279"
+  },
+  {
+    "id": "goal_20260301115952",
+    "goal": "启动新任务",
+    "priority": "medium",
+    "actions": [
+      "从目标池选取任务",
+      "分配资源"
+    ],
+    "status": "pending",
+    "created_at": "2026-03-01T11:59:52.563953"
+  },
+  {
+    "id": "goal_20260228201539",
+    "goal": "持续学习新知识",
+    "priority": "low",
+    "actions": [
+      "扫描行业趋势",
+      "更新知识库"
+    ],
+    "status": "pending",
+    "created_at": "2026-02-28T20:15:39.675497"
+  },
+  {
+    "id": "goal_20260228201539",
+    "goal": "优化技能系统",
+    "priority": "low",
+    "actions": [
+      "自检技能状态",
+      "改进薄弱环节"
+    ],
+    "status": "pending",
+    "created_at": "2026-02-28T20:15:39.675497"
+  },
+  {
+    "id": "goal_20260228201641",
+    "goal": "持续学习新知识",
+    "priority": "low",
+    "actions": [
+      "扫描行业趋势",
+      "更新知识库"
+    ],
+    "status": "pending",
+    "created_at": "2026-02-28T20:16:41.529350"
+  },
+  {
+    "id": "goal_20260228201641",
+    "goal": "优化技能系统",
+    "priority": "low",
+    "actions": [
+      "自检技能状态",
+      "改进薄弱环节"
+    ],
+    "status": "pending",
+    "created_at": "2026-02-28T20:16:41.529350"
+  },
+  {
+    "id": "goal_20260228220546",
+    "goal": "持续学习新知识",
+    "priority": "low",
+    "actions": [
+      "扫描行业趋势",
+      "更新知识库"
+    ],
+    "status": "pending",
+    "created_at": "2026-02-28T22:05:46.140250"
+  },
+  {
+    "id": "goal_20260228220546",
+    "goal": "优化技能系统",
+    "priority": "low",
+    "actions": [
+      "自检技能状态",
+      "改进薄弱环节"
+    ],
+    "status": "pending",
+    "created_at": "2026-02-28T22:05:46.140250"
+  },
+  {
+    "id": "goal_20260301115041",
+    "goal": "持续学习新知识",
+    "priority": "low",
+    "actions": [
+      "扫描行业趋势",
+      "更新知识库"
+    ],
+    "status": "pending",
+    "created_at": "2026-03-01T11:50:41.233839"
+  },
+  {
+    "id": "goal_20260301115041",
+    "goal": "优化技能系统",
+    "priority": "low",
+    "actions": [
+      "自检技能状态",
+      "改进薄弱环节"
+    ],
+    "status": "pending",
+    "created_at": "2026-03-01T11:50:41.233839"
+  },
+  {
+    "id": "goal_20260301115308",
+    "goal": "持续学习新知识",
+    "priority": "low",
+    "actions": [
+      "扫描行业趋势",
+      "更新知识库"
+    ],
+    "status": "pending",
+    "created_at": "2026-03-01T11:53:08.273279"
+  },
+  {
+    "id": "goal_20260301115308",
+    "goal": "优化技能系统",
+    "priority": "low",
+    "actions": [
+      "自检技能状态",
+      "改进薄弱环节"
+    ],
+    "status": "pending",
+    "created_at": "2026-03-01T11:53:08.273279"
+  },
+  {
+    "id": "goal_20260301115952",
+    "goal": "持续学习新知识",
+    "priority": "low",
+    "actions": [
+      "扫描行业趋势",
+      "更新知识库"
+    ],
+    "status": "pending",
+    "created_at": "2026-03-01T11:59:52.563953"
+  },
+  {
+    "id": "goal_20260301115952",
+    "goal": "优化技能系统",
+    "priority": "low",
+    "actions": [
+      "自检技能状态",
+      "改进薄弱环节"
+    ],
+    "status": "pending",
+    "created_at": "2026-03-01T11:59:52.563953"
+  }
+]

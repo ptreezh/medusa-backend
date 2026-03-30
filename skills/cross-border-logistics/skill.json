@@ -1,0 +1,56 @@
+{
+  "name": "cross-border-logistics",
+  "version": "1.0.0",
+  "description": "跨境物流管理技能 - 跨境电商物流全链路管理",
+  "triggers": [
+    "跨境物流",
+    "国际快递",
+    "海外仓"
+  ],
+  "capabilities": [
+    "物流报价",
+    "渠道选择",
+    "清关申报",
+    "物流追踪",
+    "异常处理",
+    "海外仓管理"
+  ],
+  "curriculum": {
+    "modules": [
+      {
+        "id": "intro",
+        "name": "跨境物流基础",
+        "duration": "4小时",
+        "topics": ["跨境物流概述", "主要渠道", "基本流程"]
+      },
+      {
+        "id": "channels",
+        "name": "物流渠道",
+        "duration": "8小时",
+        "topics": ["国际快递", "邮政小包", "专线物流", "海外仓"]
+      },
+      {
+        "id": "customs",
+        "name": "清关实务",
+        "duration": "6小时",
+        "topics": ["HS编码", "申报价值", "关税计算", "清关文件"]
+      },
+      {
+        "id": "tracking",
+        "name": "物流追踪",
+        "duration": "4小时",
+        "topics": ["追踪系统", "异常处理", "客户沟通"]
+      },
+      {
+        "id": "warehouse",
+        "name": "海外仓运营",
+        "duration": "6小时",
+        "topics": ["海外仓布局", "头程物流", "库存管理", "尾程派送"]
+      }
+    ]
+  },
+  "references": [
+    "curriculum/outline.md",
+    "references/channels.md"
+  ]
+}

@@ -1,0 +1,38 @@
+logistics:
+  default_warehouse: CN-Shenzhen
+  default_channel: YunExpress
+  channels:
+    - name: DHL
+      code: dhl
+      priority: 1
+      regions: [GLOBAL]
+    - name: YunExpress
+      code: yunexpress
+      priority: 2
+      regions: [US, EU, UK]
+    - name: 4PX
+      code: 4px
+      priority: 3
+      regions: [US, EU]
+
+customs:
+  target_countries:
+    - US
+    - DE
+    - UK
+    - JP
+  hs_code_cache: true
+  duty_calculator: true
+
+warehouse:
+  overseas_warehouses:
+    - id: US-West
+      location: "Los Angeles, CA"
+      code: USLA
+    - id: US-East
+      location: "New York, NY"
+      code: USNY
+    - id: DE-West
+      location: "Frankfurt, DE"
+      code: DEFR
+  sync_interval: 30

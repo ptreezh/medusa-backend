@@ -1,0 +1,37 @@
+
+> medusa-backend@2.1.0 test
+> jest --coverage tests/unit/auth.test.ts --no-coverage --forceExit
+
+{"level":"info","message":"服务器启动在端口 3000","timestamp":"2026-03-16T23:55:10.210Z"}
+{"level":"info","message":"环境：test","timestamp":"2026-03-16T23:55:10.211Z"}
+{"level":"info","message":"健康检查：http://localhost:3000/health","timestamp":"2026-03-16T23:55:10.211Z"}
+{"level":"info","message":"API 文档：http://localhost:3000/api/v1","timestamp":"2026-03-16T23:55:10.211Z"}
+{"level":"info","message":"API 端点:","timestamp":"2026-03-16T23:55:10.211Z"}
+{"level":"info","message":"  - POST /api/v1/auth/register","timestamp":"2026-03-16T23:55:10.225Z"}
+{"level":"info","message":"  - POST /api/v1/auth/login","timestamp":"2026-03-16T23:55:10.226Z"}
+{"level":"info","message":"  - POST /api/v1/auth/login-by-pinyin","timestamp":"2026-03-16T23:55:10.226Z"}
+{"level":"info","message":"  - GET/POST /api/v1/schools","timestamp":"2026-03-16T23:55:10.226Z"}
+{"level":"info","message":"  - GET/POST /api/v1/classes","timestamp":"2026-03-16T23:55:10.226Z"}
+{"level":"info","message":"  - GET/POST /api/v1/users","timestamp":"2026-03-16T23:55:10.226Z"}
+{"level":"info","message":"  - POST /api/v1/users/students/import","timestamp":"2026-03-16T23:55:10.226Z"}
+  console.log
+    Database connection successful
+
+      at setupTestSchema (tests/fixtures/database.ts:30:13)
+
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/register","timestamp":"2026-03-16T23:55:10.265Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/register","timestamp":"2026-03-16T23:55:10.350Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/register","timestamp":"2026-03-16T23:55:10.363Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/register","timestamp":"2026-03-16T23:55:10.376Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/register","timestamp":"2026-03-16T23:55:10.389Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/login","timestamp":"2026-03-16T23:55:10.441Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/register","timestamp":"2026-03-16T23:55:10.501Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/login","timestamp":"2026-03-16T23:55:10.555Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/register","timestamp":"2026-03-16T23:55:10.613Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/login","timestamp":"2026-03-16T23:55:10.664Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/register","timestamp":"2026-03-16T23:55:10.683Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/login-by-pinyin","timestamp":"2026-03-16T23:55:10.747Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/register","timestamp":"2026-03-16T23:55:10.765Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/login-by-pinyin","timestamp":"2026-03-16T23:55:10.816Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/register","timestamp":"2026-03-16T23:55:10.833Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/login-by-pinyin","timestamp":"2026-03-16T23:55:10.887Z"}

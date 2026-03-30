@@ -1,0 +1,4 @@
+
+> medusa-backend@2.1.0 test
+> jest --coverage tests/unit/auth.test.ts --no-coverage --forceExit
+

@@ -1,0 +1,18 @@
+# Nixpacks 配置 - Railway 构建优化
+
+[phases.setup]
+nixPkgs = ["nodejs-20_x" "python312"]
+
+[phases.install]
+cmds = ["npm ci --only=production"]
+
+[phases.build]
+cmds = ["npm run build"]
+
+[start]
+cmd = "npm start"
+
+[healthcheck]
+path = "/health"
+timeout = 100
+interval = 30

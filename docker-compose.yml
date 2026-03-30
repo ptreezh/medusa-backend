@@ -1,0 +1,94 @@
+version: '3.8'
+
+services:
+  # PostgreSQL 数据库
+  postgres:
+    image: postgres:15-alpine
+    container_name: eb_edu_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: eb_edu
+      POSTGRES_PASSWORD: eb_edu_password
+      POSTGRES_DB: eb_edu_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./docker/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U eb_edu"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Redis 缓存
+  redis:
+    image: redis:7-alpine
+    container_name: eb_edu_redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Medusa Backend
+  medusa:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.medusa
+    container_name: eb_edu_medusa
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgres://eb_edu:eb_edu_password@postgres:5432/eb_edu_db
+      REDIS_URL: redis://redis:6379
+      NODE_ENV: development
+      JWT_SECRET: your-jwt-secret-change-in-production
+      COOKIE_SECRET: your-cookie-secret-change-in-production
+    ports:
+      - "9000:9000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    volumes:
+      - ./uploads:/app/uploads
+      - ./medusa-backend:/app/medusa-backend
+
+  # 自研后端 API
+  api:
+    build:
+      context: ./medusa-backend
+      dockerfile: ../docker/Dockerfile.api
+    container_name: eb_edu_api
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgres://eb_edu:eb_edu_password@postgres:5432/eb_edu_db
+      REDIS_URL: redis://redis:6379
+      NODE_ENV: development
+      JWT_SECRET: your-jwt-secret-change-in-production
+      PORT: 3000
+    ports:
+      - "3000:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      medusa:
+        condition: service_started
+    volumes:
+      - ./medusa-backend:/app
+
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  default:
+    name: eb_edu_network

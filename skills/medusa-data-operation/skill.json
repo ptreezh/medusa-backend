@@ -1,0 +1,57 @@
+{
+  "name": "medusa-data-operation",
+  "version": "1.0.0",
+  "description": "Medusa数据运营技能 - 销售分析、流量分析、转化分析、客户洞察",
+  "type": "professional",
+  "category": "ecommerce",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "电商基础概念",
+    "统计学基础知识",
+    "计算机操作能力"
+  ],
+  "learning_outcomes": [
+    "掌握电商核心数据指标的理论和计算方法",
+    "能够使用Medusa API进行数据提取和分析",
+    "具备销售数据、流量数据、客户数据的分析能力",
+    "能够基于数据洞察制定运营决策和优化方案"
+  ],
+  "cli_dependencies": [
+    "qwen",
+    "codebuddy"
+  ],
+  "skills_dependencies": [
+    "progressive-teaching-sop"
+  ],
+  "modules": [
+    {
+      "name": "销售数据分析",
+      "description": "GMV、客单价、转化率、复购率等销售核心指标分析",
+      "lessons": 8
+    },
+    {
+      "name": "流量数据分析",
+      "description": "UV、PV、跳出率、会话时长等流量指标分析",
+      "lessons": 6
+    },
+    {
+      "name": "商品数据分析",
+      "description": "热销商品、滞销商品、关联销售、商品效率分析",
+      "lessons": 6
+    },
+    {
+      "name": "客户数据分析",
+      "description": "客户画像、RFM分层、生命周期价值、客户行为分析",
+      "lessons": 8
+    }
+  ],
+  "teaching_method": "四步渐进式教学法",
+  "assessment": {
+    "process": "60%",
+    "result": "40%"
+  },
+  "resources": {
+    "documentation": "https://docs.medusajs.com/",
+    "analytics_docs": "https://docs.medusajs.com/analytics"
+  }
+}

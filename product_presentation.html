@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>电商 AI 实训平台 - 产品宣传</title>
+    <style>
+        .slide { 
+            width: 960px; 
+            height: 720px; 
+            padding: 40px; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            position: relative;
+            overflow: hidden;
+            page-break-after: always;
+        }
+        .slide.white {
+            background: #FFFFFF;
+        }
+        .slide.purple {
+            background: linear-gradient(135deg, #B165FB 0%, #181B24 100%);
+        }
+        .slide.teal {
+            background: linear-gradient(135deg, #5EA8A7 0%, #277884 100%);
+        }
+        .slide.orange {
+            background: linear-gradient(135deg, #F96D00 0%, #222831 100%);
+        }
+        h1 { 
+            font-family: Arial, sans-serif; 
+            font-size: 64px; 
+            color: #FFFFFF; 
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        h2 { 
+            font-family: Arial, sans-serif; 
+            font-size: 48px; 
+            color: #1C2833; 
+            margin-bottom: 30px;
+            border-bottom: 4px solid #667eea;
+            padding-bottom: 15px;
+        }
+        h3 {
+            font-family: Arial, sans-serif;
+            font-size: 32px;
+            color: #2E4053;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+        p { 
+            font-family: Arial, sans-serif; 
+            font-size: 24px; 
+            color: #FFFFFF;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        .white p, .white h3 {
+            color: #2C3E50;
+        }
+        .purple p {
+            color: #E8E8E8;
+        }
+        .teal p {
+            color: #F0F0F0;
+        }
+        ul {
+            font-family: Arial, sans-serif;
+            font-size: 22px;
+            color: #FFFFFF;
+            line-height: 1.8;
+            margin-left: 30px;
+        }
+        .white ul {
+            color: #34495E;
+        }
+        .purple ul {
+            color: #F0F0F0;
+        }
+        li {
+            margin-bottom: 12px;
+        }
+        .highlight {
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 5px solid #FFD700;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .stat-card {
+            background: rgba(255,255,255,0.95);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .stat-number {
+            font-size: 56px;
+            font-weight: bold;
+            color: #667eea;
+            display: block;
+            margin-bottom: 10px;
+        }
+        .stat-label {
+            font-size: 20px;
+            color: #7F8C8D;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin: 30px 0;
+        }
+        .feature-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 30px;
+            border-radius: 15px;
+            color: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+        .feature-title {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .feature-desc {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+        .skill-matrix {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin: 30px 0;
+        }
+        .skill-item {
+            background: #FFFFFF;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            border: 3px solid #667eea;
+        }
+        .skill-name {
+            font-size: 20px;
+            font-weight: bold;
+            color: #2C3E50;
+            margin-bottom: 8px;
+        }
+        .skill-desc {
+            font-size: 16px;
+            color: #7F8C8D;
+        }
+        .product-tier {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .tier-card {
+            background: #FFFFFF;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        .tier-card.featured {
+            border: 4px solid #667eea;
+            transform: scale(1.05);
+        }
+        .tier-badge {
+            background: #667eea;
+            color: white;
+            padding: 5px 30px;
+            position: absolute;
+            top: 20px;
+            right: -30px;
+            transform: rotate(45deg);
+            font-size: 14px;
+            font-weight: bold;
+        }
+        .tier-name {
+            font-size: 32px;
+            font-weight: bold;
+            color: #2C3E50;
+            margin-bottom: 10px;
+        }
+        .tier-price {
+            font-size: 42px;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 20px;
+        }
+        .tier-features {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            text-align: left;
+        }
+        .tier-features li {
+            padding: 10px 0;
+            border-bottom: 1px solid #ECF0F1;
+            font-size: 18px;
+            color: #34495E;
+        }
+        .tier-features li:before {
+            content: "✓ ";
+            color: #27AE60;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .roadmap {
+            display: flex;
+            justify-content: space-between;
+            margin: 40px 0;
+            position: relative;
+        }
+        .roadmap:before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 50px;
+            right: 50px;
+            height: 4px;
+            background: #667eea;
+            z-index: 1;
+        }
+        .roadmap-stage {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            width: 200px;
+        }
+        .roadmap-circle {
+            width: 80px;
+            height: 80px;
+            background: #667eea;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 32px;
+            font-weight: bold;
+            border: 5px solid #FFFFFF;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+        .roadmap-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #2C3E50;
+            margin-bottom: 8px;
+        }
+        .roadmap-desc {
+            font-size: 16px;
+            color: #7F8C8D;
+        }
+        .logo-area {
+            position: absolute;
+            top: 30px;
+            right: 40px;
+            font-size: 24px;
+            color: rgba(255,255,255,0.8);
+            font-weight: bold;
+        }
+        .footer {
+            position: absolute;
+            bottom: 30px;
+            left: 40px;
+            right: 40px;
+            text-align: center;
+            font-size: 18px;
+            color: rgba(255,255,255,0.7);
+        }
+        .white .footer {
+            color: #95A5A6;
+        }
+    </style>
+</head>
+<body>
+    <!-- Slide 1: 封面 -->
+    <div class="slide">
+        <div class="logo-area">stigmergy-eb-edu</div>
+        <h1 style="text-align: center; margin-top: 150px;">电商 AI 实训平台</h1>
+        <p style="text-align: center; font-size: 32px; margin-top: 30px;">基于 Stigmergy 的智能化电商人才培养解决方案</p>
+        <div class="highlight" style="margin-top: 80px; text-align: center;">
+            <p style="margin: 0; font-size: 28px;">🤖 AI 驱动 · 🛒 全流程覆盖 · 🌐 跨境电商 · 📊 数据驱动</p>
+        </div>
+        <div class="footer">赋能高职院校 · 培养电商核心技能人才</div>
+    </div>
+
+    <!-- Slide 2: 市场痛点 -->
+    <div class="slide white">
+        <div class="logo-area" style="color: #7F8C8D;">stigmergy-eb-edu</div>
+        <h2>市场痛点</h2>
+        <div class="feature-grid">
+            <div class="feature-card" style="background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);">
+                <div class="feature-icon">❌</div>
+                <div class="feature-title">理论与实践脱节</div>
+                <div class="feature-desc">传统教学缺乏真实电商环境，学生毕业后难以快速上手</div>
+            </div>
+            <div class="feature-card" style="background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);">
+                <div class="feature-icon">⚠️</div>
+                <div class="feature-title">技能培养碎片化</div>
+                <div class="feature-desc">课程内容分散，缺乏系统化的技能体系和渐进式培养路径</div>
+            </div>
+            <div class="feature-card" style="background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);">
+                <div class="feature-icon">💰</div>
+                <div class="feature-title">平台建设成本高</div>
+                <div class="feature-desc">商业软件授权费用昂贵，学校预算有限难以承担</div>
+            </div>
+            <div class="feature-card" style="background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%);">
+                <div class="feature-icon">📉</div>
+                <div class="feature-title">教学效果难评估</div>
+                <div class="feature-desc">缺乏数据驱动的教学评估体系，无法精准掌握学生学习效果</div>
+            </div>
+        </div>
+        <div class="footer">传统电商教育面临的四大挑战</div>
+    </div>
+
+    <!-- Slide 3: 解决方案 -->
+    <div class="slide purple">
+        <div class="logo-area">stigmergy-eb-edu</div>
+        <h2 style="color: #FFFFFF; border-color: #B165FB;">我们的解决方案</h2>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-number">15+</span>
+                <span class="stat-label">核心技能模块</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">4</span>
+                <span class="stat-label">渐进式学习阶段</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">开源技术栈</span>
+            </div>
+        </div>
+        <ul style="margin-top: 40px;">
+            <li><strong>AI 智能教学：</strong>利用 qwen、codebuddy、claude 等 CLI 内置 LLM，提供个性化学习路径</li>
+            <li><strong>电商全流程覆盖：</strong>从商品上架到订单处理，从数据分析到营销推广</li>
+            <li><strong>跨境电商支持：</strong>多语言、多货币、国际物流、海外营销</li>
+            <li><strong>数据驱动决策：</strong>销售分析、流量分析、转化分析、决策支持</li>
+            <li><strong>教学效果优化：</strong>智能路由、个性化学习、实时诊断、自动评估</li>
+        </ul>
+        <div class="footer">一站式电商人才培养解决方案</div>
+    </div>
+
+    <!-- Slide 4: 核心特性 -->
+    <div class="slide teal">
+        <div class="logo-area">stigmergy-eb-edu</div>
+        <h2 style="color: #FFFFFF; border-color: #5EA8A7;">核心特性</h2>
+        <div class="feature-grid">
+            <div class="feature-card" style="background: rgba(255,255,255,0.2);">
+                <div class="feature-icon">🎯</div>
+                <div class="feature-title">三位一体能力培养</div>
+                <div class="feature-desc">店铺运营 + 数据运营 + 跨境电商，全方位覆盖电商核心岗位</div>
+            </div>
+            <div class="feature-card" style="background: rgba(255,255,255,0.2);">
+                <div class="feature-icon">📚</div>
+                <div class="feature-title">四阶段渐进式教学</div>
+                <div class="feature-desc">理论讲解→实践操作→项目实践→反思提升，科学的学习路径</div>
+            </div>
+            <div class="feature-card" style="background: rgba(255,255,255,0.2);">
+                <div class="feature-icon">🔗</div>
+                <div class="feature-title">技能生态系统</div>
+                <div class="feature-desc">15 个技能形成完整的关联矩阵和整合路径，协同发展</div>
+            </div>
+            <div class="feature-card" style="background: rgba(255,255,255,0.2);">
+                <div class="feature-icon">💻</div>
+                <div class="feature-title">Medusa 开源基座</div>
+                <div class="feature-desc">基于成熟的开源电商平台，无授权费用，可定制扩展</div>
+            </div>
+        </div>
+        <div class="footer">打造电商专业 AI 实训平台标杆</div>
+    </div>
+    <!-- Slide 5: 技能体系 -->
+    <div class="slide white">
+        <div class="logo-area" style="color: #7F8C8D;">stigmergy-eb-edu</div>
+        <h2>完整技能体系（已完成内容质量优化）</h2>
+        <h3>核心基础技能</h3>
+        <div class="skill-matrix">
+            <div class="skill-item">
+                <div class="skill-name">AI 客户服务</div>
+                <div class="skill-desc">智能客服对话、问题解答、客户关系维护</div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-name">电商数据爬虫</div>
+                <div class="skill-desc">竞品数据采集、市场趋势分析、价格监控</div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-name">Medusa 店铺运营</div>
+                <div class="skill-desc">商品管理、订单处理、营销活动、客户服务</div>
+            </div>
+        </div>
+        <h3>专业运营技能</h3>
+        <div class="skill-matrix">
+            <div class="skill-item">
+                <div class="skill-name">AI 智能营销</div>
+                <div class="skill-desc">营销策略制定、广告投放优化、ROI 分析</div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-name">跨境电商运营</div>
+                <div class="skill-desc">多平台入驻、国际支付、跨境物流、海外营销</div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-name">直播电商运营</div>
+                <div class="skill-desc">直播策划、互动营销、主播培训、转化提升</div>
+            </div>
+        </div>
+        <div class="footer">15 个技能模块全面覆盖电商核心岗位能力</div>
+    </div>
+
+    <!-- Slide 6: 课程体系 -->
+    <div class="slide orange">
+        <div class="logo-area">stigmergy-eb-edu</div>
+        <h2 style="color: #FFFFFF; border-color: #F96D00;">四阶段课程体系</h2>
+        <div class="roadmap">
+            <div class="roadmap-stage">
+                <div class="roadmap-circle">1</div>
+                <div class="roadmap-title" style="color: #FFFFFF;">基础课程</div>
+                <div class="roadmap-desc" style="color: #F0F0F0;">4 周 · 144 学时<br>电商基础理论<br>AI 客服入门<br>数据采集基础<br>店铺运营实践</div>
+            </div>
+            <div class="roadmap-stage">
+                <div class="roadmap-circle">2</div>
+                <div class="roadmap-title" style="color: #FFFFFF;">运营进阶</div>
+                <div class="roadmap-desc" style="color: #F0F0F0;">6 周 · 240 学时<br>AI 营销策略<br>跨境电商实务<br>直播运营技巧<br>全渠道策划</div>
+            </div>
+            <div class="roadmap-stage">
+                <div class="roadmap-circle">3</div>
+                <div class="roadmap-title" style="color: #FFFFFF;">深度运营</div>
+                <div class="roadmap-desc" style="color: #F0F0F0;">8 周 · 256 学时<br>私域流量构建<br>社交电商实战<br>数据分析决策<br>数据驱动优化</div>
+            </div>
+            <div class="roadmap-stage">
+                <div class="roadmap-circle">4</div>
+                <div class="roadmap-title" style="color: #FFFFFF;">系统管理</div>
+                <div class="roadmap-desc" style="color: #F0F0F0;">4 周 · 176 学时<br>跨境物流管理<br>系统自动化<br>项目综合管理<br>跨境电商实训</div>
+            </div>
+        </div>
+        <div class="footer">渐进式培养 · 从入门到精通</div>
+    </div>
+
+    <!-- Slide 7: 技术架构 -->
+    <div class="slide white">
+        <div class="logo-area" style="color: #7F8C8D;">stigmergy-eb-edu</div>
+        <h2>技术架构</h2>
+        <div style="background: #F8F9FA; padding: 30px; border-radius: 15px; margin: 20px 0;">
+            <h3 style="margin-top: 0;">三层架构设计</h3>
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 25px;">
+                <div style="background: #667eea; color: white; padding: 25px; border-radius: 10px; text-align: center;">
+                    <div style="font-size: 42px; margin-bottom: 15px;">🎓</div>
+                    <div style="font-size: 24px; font-weight: bold; margin-bottom: 10px;">应用层</div>
+                    <div style="font-size: 16px; opacity: 0.9;">店铺运营 | 数据运营 | 跨境电商<br>15 个核心技能模块</div>
+                </div>
+                <div style="background: #764ba2; color: white; padding: 25px; border-radius: 10px; text-align: center;">
+                    <div style="font-size: 42px; margin-bottom: 15px;">🤖</div>
+                    <div style="font-size: 24px; font-weight: bold; margin-bottom: 10px;">AI 能力层</div>
+                    <div style="font-size: 16px; opacity: 0.9;">Qwen | CodeBuddy | Claude<br>智能教学引擎 | 个性化学习</div>
+                </div>
+                <div style="background: #2C3E50; color: white; padding: 25px; border-radius: 10px; text-align: center;">
+                    <div style="font-size: 42px; margin-bottom: 15px;">⚙️</div>
+                    <div style="font-size: 24px; font-weight: bold; margin-bottom: 10px;">平台层</div>
+                    <div style="font-size: 16px; opacity: 0.9;">Medusa 开源电商<br>Node.js + PostgreSQL + Redis</div>
+                </div>
+            </div>
+        </div>
+        <h3>多高校管理架构</h3>
+        <ul>
+            <li><strong>平台超级管理端：</strong>高校管理、平台配置、超级统计、系统运维</li>
+            <li><strong>高校独立部署：</strong>各高校独立实训平台，数据隔离，自主管理</li>
+            <li><strong>院系班级体系：</strong>支持多学院、多专业、多班级的层级管理</li>
+        </ul>
+        <div class="footer">灵活扩展 · 安全隔离 · 统一管理</div>
+    </div>
+
+    <!-- Slide 8: 产品定价 -->
+    <div class="slide">
+        <div class="logo-area">stigmergy-eb-edu</div>
+        <h2>产品方案与定价</h2>
+        <div class="product-tier">
+            <div class="tier-card">
+                <div class="tier-name">基础版</div>
+                <div class="tier-price">¥30 万</div>
+                <ul class="tier-features">
+                    <li>单平台店铺运营</li>
+                    <li>基础运营课程包</li>
+                    <li>单一技能模块</li>
+                    <li>1 年内容更新服务</li>
+                    <li>远程技术支持</li>
+                </ul>
+            </div>
+            <div class="tier-card featured">
+                <div class="tier-badge">推荐</div>
+                <div class="tier-name">专业版</div>
+                <div class="tier-price">¥60 万</div>
+                <ul class="tier-features">
+                    <li>多平台店铺运营</li>
+                    <li>专业技能课程包</li>
+                    <li>全部 15 个技能模块</li>
+                    <li>2 年内容更新服务</li>
+                    <li>优先技术支持</li>
+                    <li>师资培训课程</li>
+                </ul>
+            </div>
+            <div class="tier-card">
+                <div class="tier-name">企业版</div>
+                <div class="tier-price">¥100 万+</div>
+                <ul class="tier-features">
+                    <li>全平台 + 独立站</li>
+                    <li>定制化课程开发</li>
+                    <li>技能模块定制</li>
+                    <li>终身内容更新</li>
+                    <li>驻场技术服务</li>
+                    <li>联合实验室建设</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer">灵活选择 · 按需配置 · 持续服务</div>
+    </div>
+    <!-- Slide 9: 商业化路径 -->
+    <div class="slide white">
+        <div class="logo-area" style="color: #7F8C8D;">stigmergy-eb-edu</div>
+        <h2>商业化发展路径</h2>
+        <div class="roadmap">
+            <div class="roadmap-stage">
+                <div class="roadmap-circle" style="background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);">1-2</div>
+                <div class="roadmap-title">MVP 验证</div>
+                <div class="roadmap-desc">打磨核心功能<br>3 所试点学校签约</div>
+            </div>
+            <div class="roadmap-stage">
+                <div class="roadmap-circle" style="background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);">3-4</div>
+                <div class="roadmap-title">产品化</div>
+                <div class="roadmap-desc">标准化交付<br>产品手册、定价体系</div>
+            </div>
+            <div class="roadmap-stage">
+                <div class="roadmap-circle" style="background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);">5-8</div>
+                <div class="roadmap-title">规模化</div>
+                <div class="roadmap-desc">区域推广<br>20 所学校签约</div>
+            </div>
+            <div class="roadmap-stage">
+                <div class="roadmap-circle" style="background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%);">9-12</div>
+                <div class="roadmap-title">生态化</div>
+                <div class="roadmap-desc">建立渠道<br>50 所学校 + 10 个渠道商</div>
+            </div>
+        </div>
+        <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 25px; border-radius: 15px; margin-top: 40px; color: white;">
+            <h3 style="color: white; margin-top: 0;">商业模式</h3>
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 20px;">
+                <div style="text-align: center;">
+                    <div style="font-size: 36px; margin-bottom: 10px;">💿</div>
+                    <div style="font-weight: bold; margin-bottom: 5px;">软件授权</div>
+                    <div style="font-size: 16px; opacity: 0.9;">一次性授权费用</div>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-size: 36px; margin-bottom: 10px;">📚</div>
+                    <div style="font-weight: bold; margin-bottom: 5px;">课程内容订阅</div>
+                    <div style="font-size: 16px; opacity: 0.9;">年度内容更新服务</div>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-size: 36px; margin-bottom: 10px;">👨‍🏫</div>
+                    <div style="font-weight: bold; margin-bottom: 5px;">师资培训</div>
+                    <div style="font-size: 16px; opacity: 0.9;">教师认证培训服务</div>
+                </div>
+            </div>
+        </div>
+        <div class="footer">稳健发展 · 持续盈利 · 合作共赢</div>
+    </div>
+
+    <!-- Slide 10: 核心优势 -->
+    <div class="slide purple">
+        <div class="logo-area">stigmergy-eb-edu</div>
+        <h2 style="color: #FFFFFF; border-color: #B165FB;">为什么选择我们？</h2>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">开源技术栈</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">15+</span>
+                <span class="stat-label">核心技能</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">4</span>
+                <span class="stat-label">学习阶段</span>
+            </div>
+        </div>
+        <ul style="margin-top: 30px;">
+            <li><strong>成本优势：</strong>基于 Medusa 开源电商平台，无授权费用，大幅降低建设成本</li>
+            <li><strong>技术领先：</strong>AI 驱动的智能化教学系统，个性化学习路径，实时学习效果评估</li>
+            <li><strong>体系完整：</strong>15 个技能模块形成完整的生态系统，覆盖电商全产业链</li>
+            <li><strong>持续进化：</strong>持久化进化架构，自动跟踪行业趋势，持续更新课程内容</li>
+            <li><strong>灵活部署：</strong>支持多高校独立部署，数据隔离，可根据需求灵活配置</li>
+        </ul>
+        <div class="highlight" style="margin-top: 40px; background: rgba(255,255,255,0.15); border-left-color: #FFD700;">
+            <p style="margin: 0; text-align: center; font-size: 26px;">🎯 打造电商专业 AI 实训平台标杆</p>
+        </div>
+        <div class="footer">携手共创电商人才培养新未来</div>
+    </div>
+
+    <!-- Slide 11: 应用场景 -->
+    <div class="slide white">
+        <div class="logo-area" style="color: #7F8C8D;">stigmergy-eb-edu</div>
+        <h2>应用场景</h2>
+        <div class="feature-grid">
+            <div class="feature-card" style="background: linear-gradient(135deg, #27AE60 0%, #229954 100%);">
+                <div class="feature-icon">🏫</div>
+                <div class="feature-title">高职院校</div>
+                <div class="feature-desc">电子商务专业、跨境电商专业实训室建设，支撑日常教学与技能竞赛</div>
+            </div>
+            <div class="feature-card" style="background: linear-gradient(135deg, #2980B9 0%, #1A5276 100%);">
+                <div class="feature-icon">🎓</div>
+                <div class="feature-title">中职学校</div>
+                <div class="feature-desc">电商专业基础技能培训，帮助学生掌握实用就业技能</div>
+            </div>
+            <div class="feature-card" style="background: linear-gradient(135deg, #8E44AD 0%, #6C3483 100%);">
+                <div class="feature-icon">🏢</div>
+                <div class="feature-title">培训机构</div>
+                <div class="feature-desc">电商创业培训、跨境电商人才培训、直播带货技能培训</div>
+            </div>
+            <div class="feature-card" style="background: linear-gradient(135deg, #E67E22 0%, #CA6F1E 100%);">
+                <div class="feature-icon">👥</div>
+                <div class="feature-title">企业内训</div>
+                <div class="feature-desc">电商团队技能提升、新员工培训、运营人员进阶培训</div>
+            </div>
+        </div>
+        <div class="footer">适用于各类教育培训机构和企业</div>
+    </div>
+
+    <!-- Slide 12: 联系我们 -->
+    <div class="slide teal">
+        <div class="logo-area">stigmergy-eb-edu</div>
+        <h2 style="color: #FFFFFF; border-color: #5EA8A7;">联系我们</h2>
+        <div style="text-align: center; margin-top: 80px;">
+            <p style="font-size: 36px; margin-bottom: 30px;">期待与您合作，共创电商教育新未来！</p>
+            <div class="highlight" style="display: inline-block; text-align: left; margin-top: 40px;">
+                <p style="margin: 15px 0;"><strong>📧 邮箱：</strong>contact@stigmergy-eb-edu.com</p>
+                <p style="margin: 15px 0;"><strong>📱 电话：</strong>400-XXX-XXXX</p>
+                <p style="margin: 15px 0;"><strong>🌐 官网：</strong>www.stigmergy-eb-edu.com</p>
+                <p style="margin: 15px 0;"><strong>💬 微信：</strong>stigmergy_edu</p>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 60px;">
+            <p style="font-size: 28px; opacity: 0.9;">立即预约演示，开启智能化电商教学之旅！</p>
+        </div>
+        <div class="footer">stigmergy-eb-edu - 电商 AI 实训平台</div>
+    </div>
+
+</body>
+</html>

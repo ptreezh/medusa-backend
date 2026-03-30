@@ -1,0 +1,74 @@
+
+> medusa-backend@2.1.0 test
+> jest --coverage tests/unit/classes.test.ts --no-coverage --forceExit
+
+{"level":"info","message":"服务器启动在端口 3000","timestamp":"2026-03-17T00:03:17.258Z"}
+{"level":"info","message":"环境：test","timestamp":"2026-03-17T00:03:17.259Z"}
+{"level":"info","message":"健康检查：http://localhost:3000/health","timestamp":"2026-03-17T00:03:17.259Z"}
+{"level":"info","message":"API 文档：http://localhost:3000/api/v1","timestamp":"2026-03-17T00:03:17.259Z"}
+{"level":"info","message":"API 端点:","timestamp":"2026-03-17T00:03:17.259Z"}
+{"level":"info","message":"  - POST /api/v1/auth/register","timestamp":"2026-03-17T00:03:17.259Z"}
+{"level":"info","message":"  - POST /api/v1/auth/login","timestamp":"2026-03-17T00:03:17.260Z"}
+{"level":"info","message":"  - POST /api/v1/auth/login-by-pinyin","timestamp":"2026-03-17T00:03:17.260Z"}
+{"level":"info","message":"  - GET/POST /api/v1/schools","timestamp":"2026-03-17T00:03:17.260Z"}
+{"level":"info","message":"  - GET/POST /api/v1/classes","timestamp":"2026-03-17T00:03:17.260Z"}
+{"level":"info","message":"  - GET/POST /api/v1/users","timestamp":"2026-03-17T00:03:17.260Z"}
+{"level":"info","message":"  - POST /api/v1/users/students/import","timestamp":"2026-03-17T00:03:17.260Z"}
+  console.log
+    Database connection successful
+
+      at setupTestSchema (tests/fixtures/database.ts:30:13)
+
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/register","timestamp":"2026-03-17T00:03:17.296Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/auth/login","timestamp":"2026-03-17T00:03:17.360Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/v1/classes","timestamp":"2026-03-17T00:03:17.406Z"}
+  console.error
+    Create class error: PrismaClientValidationError: 
+    Invalid `prisma.class.findUnique()` invocation in
+    F:\aa\stigmergy-eb-edu\medusa-backend\src\routes\classes.ts:149:48
+    
+      146 const { name, grade, schoolId } = req.body;
+      147 
+      148 // 检查班级名称是否已存在
+    → 149 const existingClass = await prisma.class.findUnique({
+            where: {
+              schoolId_name: {
+              ~~~~~~~~~~~~~
+                schoolId: "53ab0d73-f469-4214-b553-e64ad2d7295a",
+                name: "Test Class"
+              },
+          ?   id?: String,
+          ?   AND?: ClassWhereInput | ClassWhereInput[],
+          ?   OR?: ClassWhereInput[],
+          ?   NOT?: ClassWhereInput | ClassWhereInput[],
+          ?   name?: StringFilter | String,
+          ?   grade?: StringFilter | String,
+          ?   schoolId?: StringFilter | String,
+          ?   createdAt?: DateTimeFilter | DateTime,
+          ?   updatedAt?: DateTimeFilter | DateTime,
+          ?   school?: SchoolRelationFilter | SchoolWhereInput,
+          ?   students?: UserListRelationFilter,
+          ?   classStudents?: ClassStudentListRelationFilter
+            }
+          })
+    
+    Unknown argument `schoolId_name`. Available options are marked with ?.
+        at wn (F:\aa\stigmergy-eb-edu\medusa-backend\node_modules\@prisma\client\runtime\library.js:29:1363)
+        at $n.handleRequestError (F:\aa\stigmergy-eb-edu\medusa-backend\node_modules\@prisma\client\runtime\library.js:121:6958)
+        at $n.handleAndLogRequestError (F:\aa\stigmergy-eb-edu\medusa-backend\node_modules\@prisma\client\runtime\library.js:121:6623)
+        at $n.request (F:\aa\stigmergy-eb-edu\medusa-backend\node_modules\@prisma\client\runtime\library.js:121:6307)
+        at l (F:\aa\stigmergy-eb-edu\medusa-backend\node_modules\@prisma\client\runtime\library.js:130:9633)
+        at F:\aa\stigmergy-eb-edu\medusa-backend\src\routes\classes.ts:149:29 {
+      clientVersion: '5.22.0'
+    }
+
+    [0m [90m 186 |[39m       })[33m;[39m
+     [90m 187 |[39m     } [36mcatch[39m (error[33m:[39m any) {
+    [31m[1m>[22m[39m[90m 188 |[39m       console[33m.[39merror([32m'Create class error:'[39m[33m,[39m error)[33m;[39m
+     [90m     |[39m               [31m[1m^[22m[39m
+     [90m 189 |[39m       res[33m.[39mstatus([35m500[39m)[33m.[39mjson({
+     [90m 190 |[39m         success[33m:[39m [36mfalse[39m[33m,[39m
+     [90m 191 |[39m         error[33m:[39m [32m'创建班级失败'[39m[33m,[39m[0m
+
+      at src/routes/classes.ts:188:15
+

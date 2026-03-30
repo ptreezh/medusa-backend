@@ -1,0 +1,345 @@
+{
+  "code": "DO001",
+  "name": "电商数据运营实务",
+  "level": "practical",
+  "duration": "48课时",
+  "prerequisites": ["电商基础"],
+  "platform": "medusa",
+  "pain_points": [
+    {
+      "id": "pp01",
+      "name": "数据孤岛问题",
+      "description": "各平台数据分散，难以统一整合分析",
+      "solution": "多源数据整合与数据仓库建设"
+    },
+    {
+      "id": "pp02",
+      "name": "数据分析能力不足",
+      "description": "面对海量数据不知道如何下手分析",
+      "solution": "标准化分析框架与AI辅助分析"
+    },
+    {
+      "id": "pp03",
+      "name": "可视化效果差",
+      "description": "制作的图表不直观，难以传达 insights",
+      "solution": "数据可视化原则与BI工具应用"
+    },
+    {
+      "id": "pp04",
+      "name": "数据驱动决策难",
+      "description": "分析结果难以转化为可执行的运营策略",
+      "solution": "数据洞察到决策的转化方法论"
+    },
+    {
+      "id": "pp05",
+      "name": "实时性差",
+      "description": "数据分析滞后，无法支持实时决策",
+      "solution": "实时数据流处理与自动化报表"
+    }
+  ],
+  "modules": [
+    {
+      "id": 1,
+      "name": "数据思维与数据化运营理念",
+      "duration": "6课时",
+      "lessons": [
+        {
+          "id": "lesson01",
+          "title": "数据思维与数据化运营概述",
+          "duration": "3课时",
+          "topics": [
+            "数据思维的定义与内涵",
+            "数据化运营的重要性与发展趋势",
+            "电商数据化的演进历程",
+            "数据思维培养路径与方法"
+          ]
+        },
+        {
+          "id": "lesson02",
+          "title": "电商数据指标体系",
+          "duration": "3课时",
+          "topics": [
+            "数据指标体系构建原则",
+            "核心KPI设定方法",
+            "指标层级与归因模型",
+            "Medusa数据模块功能介绍"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "数据采集与预处理",
+      "duration": "6课时",
+      "lessons": [
+        {
+          "id": "lesson03",
+          "title": "多源数据采集与整合",
+          "duration": "3课时",
+          "topics": [
+            "电商数据源分类与采集方法",
+            "数据孤岛问题的解决思路",
+            "数据仓库与数据湖建设",
+            "多平台数据整合实战（淘宝、京东、拼多多、抖音）"
+          ]
+        },
+        {
+          "id": "lesson04",
+          "title": "数据清洗与预处理",
+          "duration": "3课时",
+          "topics": [
+            "缺失值、异常值、重复值处理",
+            "数据标准化与特征工程",
+            "数据质量评估与监控",
+            "Python/Pandas数据预处理实战"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "核心数据分析",
+      "duration": "14课时",
+      "lessons": [
+        {
+          "id": "lesson05",
+          "title": "销售数据分析",
+          "duration": "3课时",
+          "topics": [
+            "销售额、订单量、客单价分析",
+            "销售趋势与周期性分析",
+            "销售结构分析（类目、地区、时间）",
+            "销售异常诊断与预警"
+          ]
+        },
+        {
+          "id": "lesson06",
+          "title": "流量数据分析",
+          "duration": "3课时",
+          "topics": [
+            "流量来源渠道分析",
+            "流量质量与转化漏斗",
+            "流量成本与ROI分析",
+            "流量波动诊断与优化"
+          ]
+        },
+        {
+          "id": "lesson07",
+          "title": "商品数据分析",
+          "duration": "4课时",
+          "topics": [
+            "商品销售排行与贡献度",
+            "库存周转与动销率分析",
+            "商品关联分析与购物篮分析",
+            "商品定价与利润分析"
+          ]
+        },
+        {
+          "id": "lesson08",
+          "title": "客户数据分析",
+          "duration": "4课时",
+          "topics": [
+            "客户画像与分层分析",
+            "客户获取成本与生命周期价值",
+            "客户行为路径分析",
+            "客户留存与复购分析"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "AI辅助数据分析",
+      "duration": "6课时",
+      "lessons": [
+        {
+          "id": "lesson09",
+          "title": "AI数据分析工具入门",
+          "duration": "3课时",
+          "topics": [
+            "AI数据分析工具概览",
+            "ChatGPT/Claude数据分析提示词工程",
+            "AI辅助数据清洗与处理",
+            "AI辅助数据分析案例演示"
+          ]
+        },
+        {
+          "id": "lesson10",
+          "title": "智能数据分析实战",
+          "duration": "3课时",
+          "topics": [
+            "AI辅助趋势预测",
+            "AI辅助异常检测",
+            "AI辅助用户分群",
+            "AI生成数据分析报告"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "数据可视化与BI工具",
+      "duration": "8课时",
+      "lessons": [
+        {
+          "id": "lesson11",
+          "title": "数据可视化进阶",
+          "duration": "3课时",
+          "topics": [
+            "数据可视化原则与图表选择",
+            "常用数据可视化工具介绍",
+            "Medusa数据报表功能",
+            "数据仪表盘设计"
+          ]
+        },
+        {
+          "id": "lesson12",
+          "title": "BI工具实战（Tableau/Power BI/FineBI）",
+          "duration": "5课时",
+          "topics": [
+            "Tableau/Power BI/FineBI入门操作",
+            "连接Medusa数据源",
+            "可视化图表制作与美化",
+            "交互式仪表盘搭建",
+            "自动化报表与分享"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "数据驱动决策",
+      "duration": "4课时",
+      "lessons": [
+        {
+          "id": "lesson13",
+          "title": "数据驱动决策框架",
+          "duration": "2课时",
+          "topics": [
+            "数据洞察到决策的转化路径",
+            "A/B测试方法与应用",
+            "数据假设验证流程",
+            "运营策略迭代优化"
+          ]
+        },
+        {
+          "id": "lesson14",
+          "title": "真实电商数据分析案例",
+          "duration": "2课时",
+          "topics": [
+            "头部电商店铺数据分析案例",
+            "数据分析报告撰写",
+            "数据驱动建议落地",
+            "效果评估与经验总结"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "综合实训与考核",
+      "duration": "4课时",
+      "lessons": [
+        {
+          "id": "lesson15",
+          "title": "数据分析综合实训",
+          "duration": "2课时",
+          "topics": [
+            "数据获取与清洗实操",
+            "多维度数据分析实操",
+            "数据可视化报表制作",
+            "数据分析报告撰写"
+          ]
+        },
+        {
+          "id": "lesson16",
+          "title": "项目汇报与考核",
+          "duration": "2课时",
+          "topics": [
+            "项目成果展示",
+            "问题答辩",
+            "考核点评",
+            "经验总结"
+          ]
+        }
+      ]
+    }
+  ],
+  "practices": {
+    "sales-analytics-task": "PRACTICES/sales-analytics-task.md",
+    "traffic-analytics-task": "PRACTICES/traffic-analytics-task.md",
+    "customer-analytics-task": "PRACTICES/customer-analytics-task.md",
+    "dashboard-task": "PRACTICES/dashboard-task.md",
+    "ai-analytics-task": "PRACTICES/ai-analytics-task.md",
+    "multi-platform-task": "PRACTICES/multi-platform-task.md",
+    "assessment": "PRACTICES/assessment.md"
+  },
+  "tools": [
+    {
+      "name": "Medusa后台",
+      "type": "电商平台",
+      "description": "开源电商平台数据模块"
+    },
+    {
+      "name": "Excel",
+      "type": "数据分析",
+      "description": "基础数据分析与可视化"
+    },
+    {
+      "name": "Python/Pandas",
+      "type": "数据分析",
+      "description": "数据处理与分析编程"
+    },
+    {
+      "name": "Tableau",
+      "type": "BI工具",
+      "description": "专业数据可视化与分析"
+    },
+    {
+      "name": "Power BI",
+      "type": "BI工具",
+      "description": "微软商业智能工具"
+    },
+    {
+      "name": "FineBI",
+      "type": "BI工具",
+      "description": "帆软国产商业智能工具"
+    },
+    {
+      "name": "ChatGPT/Claude",
+      "type": "AI工具",
+      "description": "AI辅助数据分析"
+    },
+    {
+      "name": "Python",
+      "type": "AI分析",
+      "description": "机器学习与预测分析"
+    }
+  ],
+  "real_cases": [
+    {
+      "id": "case01",
+      "title": "双11大促数据分析",
+      "description": "分析双11期间的销售数据、流量数据、客户行为数据"
+    },
+    {
+      "id": "case02",
+      "title": "店铺流量诊断分析",
+      "description": "分析店铺流量下滑原因，制定流量提升策略"
+    },
+    {
+      "id": "case03",
+      "title": "客户生命周期价值分析",
+      "description": "计算客户CLV，制定客户分层运营策略"
+    },
+    {
+      "id": "case04",
+      "title": "商品关联分析",
+      "description": "购物篮分析，挖掘商品关联规则"
+    }
+  ],
+  "teacher_notes": "本课程以Medusa开源电商平台为载体，重点培养学生的数据分析实操能力。建议采用项目驱动式教学，以一个完整的店铺数据分析项目贯穿整个课程，让学生在实践中掌握各项数据分析技能。课程新增AI辅助分析模块，培养学生使用AI工具提升数据分析效率的能力。",
+  "version": "2.0",
+  "created_date": "2026-02-27",
+  "updated_date": "2026-02-27"
+}

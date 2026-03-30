@@ -1,0 +1,55 @@
+{
+  "name": "ai-customer-service",
+  "version": "1.0.0",
+  "description": "AI智能客服技能 - 电商场景智能客户服务",
+  "triggers": [
+    "智能客服",
+    "AI客服",
+    "客服培训"
+  ],
+  "capabilities": [
+    "智能问答",
+    "意图识别",
+    "情绪分析",
+    "知识库管理",
+    "数据分析"
+  ],
+  "curriculum": {
+    "modules": [
+      {
+        "id": "intro",
+        "name": "AI客服入门",
+        "duration": "4小时",
+        "topics": ["AI客服概念", "系统架构", "核心能力"]
+      },
+      {
+        "id": "nlp",
+        "name": "NLP技术基础",
+        "duration": "8小时",
+        "topics": ["自然语言处理", "意图识别", "实体抽取"]
+      },
+      {
+        "id": "knowledge",
+        "name": "知识库构建",
+        "duration": "6小时",
+        "topics": ["FAQ管理", "商品知识", "知识图谱"]
+      },
+      {
+        "id": "dialog",
+        "name": "对话系统",
+        "duration": "8小时",
+        "topics": ["对话管理", "多轮对话", "情绪应对"]
+      },
+      {
+        "id": "practice",
+        "name": "实战项目",
+        "duration": "6小时",
+        "topics": ["系统搭建", "模型训练", "优化部署"]
+      }
+    ]
+  },
+  "references": [
+    "curriculum/outline.md",
+    "references/technologies.md"
+  ]
+}

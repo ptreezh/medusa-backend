@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Microsoft YaHei', Arial, sans-serif; background: #E11D48; }
+.slide { width: 720pt; height: 405pt; position: relative; overflow: hidden; }
+.slide-content { padding: 40pt; height: 100%; display: flex; flex-direction: column; justify-content: center; }
+.cover { background: linear-gradient(135deg, #881337 0%, #E11D48 100%); }
+.cover .logo { position: absolute; top: 30pt; left: 40pt; font-size: 14pt; color: rgba(255,255,255,0.7); }
+.cover h1 { font-size: 36pt; color: #FFFFFF; margin-bottom: 16pt; font-weight: 700; }
+.cover h2 { font-size: 18pt; color: rgba(255,255,255,0.85); font-weight: 400; margin-bottom: 40pt; }
+.cover .tagline { font-size: 14pt; color: rgba(255,255,255,0.6); border-top: 1pt solid rgba(255,255,255,0.2); padding-top: 20pt; margin-top: auto; }
+.content { background: #FFFFFF; }
+.content h1 { font-size: 28pt; color: #881337; margin-bottom: 24pt; border-left: 4pt solid #E11D48; padding-left: 16pt; }
+.content h2 { font-size: 20pt; color: #E11D48; margin-bottom: 16pt; }
+.content p { font-size: 12pt; color: #4A5568; line-height: 1.8; margin-bottom: 12pt; }
+.content ul { margin-left: 20pt; }
+.content li { font-size: 11pt; color: #4A5568; line-height: 1.8; margin-bottom: 8pt; }
+.columns { display: flex; gap: 30pt; }
+.column { flex: 1; }
+.column h3 { font-size: 14pt; color: #E11D48; margin-bottom: 12pt; padding-bottom: 8pt; border-bottom: 2pt solid #E11D48; }
+.highlight-box { background: linear-gradient(135deg, #FFF1F2 0%, #FFE4E6 100%); border-radius: 8pt; padding: 16pt; margin: 12pt 0; }
+.highlight-box h3 { font-size: 13pt; color: #BE123C; margin-bottom: 8pt; }
+.highlight-box p { font-size: 11pt; color: #881337; }
+.number-cards { display: flex; gap: 16pt; }
+.card { flex: 1; background: #FFF1F2; border-radius: 8pt; padding: 16pt; text-align: center; border: 1pt solid #FFE4E6; }
+.card .num { font-size: 28pt; color: #E11D48; font-weight: 700; }
+.card .label { font-size: 10pt; color: #64748B; margin-top: 4pt; }
+.process { display: flex; align-items: center; gap: 8pt; }
+.process-step { background: #E11D48; color: white; padding: 10pt 16pt; border-radius: 20pt; font-size: 10pt; }
+.process-arrow { color: #E11D48; font-size: 14pt; }
+.footer { position: absolute; bottom: 20pt; left: 40pt; right: 40pt; display: flex; justify-content: space-between; font-size: 9pt; color: #94A3B8; border-top: 1pt solid #E2E8F0; padding-top: 10pt; }
+.theory-box { background: #F0FDF4; border-left: 4pt solid #10B981; padding: 12pt; margin: 8pt 0; border-radius: 0 8pt 8pt 0; }
+.theory-box h4 { font-size: 12pt; color: #047857; margin-bottom: 6pt; }
+.theory-box p { font-size: 10pt; color: #065F46; }
+.practice-box { background: #FEF3C7; border-left: 4pt solid #F59E0B; padding: 12pt; margin: 8pt 0; border-radius: 0 8pt 8pt 0; }
+.practice-box h4 { font-size: 12pt; color: #B45309; margin-bottom: 6pt; }
+.practice-box p { font-size: 10pt; color: #92400E; }
+.ending { background: linear-gradient(135deg, #E11D48 0%, #881337 100%); }
+.ending h1 { font-size: 32pt; color: #FFFFFF; text-align: center; }
+.ending p { font-size: 14pt; color: rgba(255,255,255,0.7); text-align: center; margin-top: 20pt; }
+</style>
+</head>
+<body>
+
+<!-- Slide 1: Cover -->
+<div class="slide cover">
+  <div class="slide-content">
+    <div class="logo">电商专业核心技能课程</div>
+    <h1>直播电商运营</h1>
+    <h2>内容娱乐 + 商品销售 + 社交互动</h2>
+    <div class="tagline">
+      直播策划 · 主播表演 · 互动营销 · 数据复盘
+    </div>
+  </div>
+  <div class="footer"><span>直播电商运营</span><span>第 1 页</span></div>
+</div>
+
+<!-- Slide 2: 痛点与方案 -->
+<div class="slide content">
+  <div class="slide-content">
+    <h1>三大痛点与解决方案</h1>
+    <div class="columns">
+      <div class="column">
+        <div class="highlight-box">
+          <h3>痛点一：转化率低</h3>
+          <p>产品选择不当、脚本缺乏吸引力、话术不够打动人心、氛围营造不足</p>
+        </div>
+        <div class="highlight-box">
+          <h3>痛点二：互动氛围差</h3>
+          <p>观众参与度低、评论数量少、弹幕质量差、留人困难</p>
+        </div>
+        <div class="highlight-box">
+          <h3>痛点三：复盘无头绪</h3>
+          <p>数据指标不清晰、分析维度不全面、优化方法不系统</p>
+        </div>
+      </div>
+      <div class="column">
+        <h3>解决方案</h3>
+        <ul>
+          <li><strong>脚本设计</strong>：开场破冰→产品呈现→价值塑造→限时优惠→促单逼单</li>
+          <li><strong>话术优化</strong>：FABE法则、场景化描述、痛点共鸣</li>
+          <li><strong>互动技巧</strong>：情绪调动、福利设计、留人技巧</li>
+          <li><strong>数据复盘</strong>：指标体系→分析方法→优化方向→效果跟踪</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>直播电商运营</span><span>第 2 页</span></div>
+</div>
+
+<!-- Slide 3: 理论框架 -->
+<div class="slide content">
+  <div class="slide-content">
+    <h1>理论框架</h1>
+    <div class="columns">
+      <div class="column">
+        <div class="theory-box">
+          <h4>直播电商生态理论</h4>
+          <p>平台、主播、商家、消费者、服务商多方参与的生态系统，理解生态位定位</p>
+        </div>
+        <div class="theory-box">
+          <h4>注意力经济理论</h4>
+          <p>注意力稀缺时代，获取和保持用户注意力是核心竞争力</p>
+        </div>
+      </div>
+      <div class="column">
+        <div class="theory-box">
+          <h4>马斯洛需求层次</h4>
+          <p>直播满足用户社交需求、尊重需求、自我实现需求</p>
+        </div>
+        <div class="theory-box">
+          <h4>社会临场感理论</h4>
+          <p>直播创造"身临其境"体验，提升信任度和购买转化</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>直播电商运营</span><span>第 3 页</span></div>
+</div>
+
+<!-- Slide 4: 核心技能 -->
+<div class="slide content">
+  <div class="slide-content">
+    <h1>核心技能模块</h1>
+    <div class="columns">
+      <div class="column">
+        <h3>直播策划</h3>
+        <ul>
+          <li>目标设定与主题确定</li>
+          <li>产品组合与选品策略</li>
+          <li>脚本设计与流程规划</li>
+          <li>福利设计与预热引流</li>
+        </ul>
+      <h3>主播表演</h3>
+        <ul>
+          <li>形象打造与话术设计</li>
+          <li>情绪调动与氛围营造</li>
+          <li>互动引导与留人技巧</li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>互动营销</h3>
+        <ul>
+          <li>限时折扣与限量赠品</li>
+          <li>抽奖互动与拼团优惠</li>
+          <li>连麦互动与内容共创</li>
+          <li>粉丝粘度与复购促进</li>
+        </ul>
+        <h3>数据复盘</h3>
+        <ul>
+          <li>流量/互动/转化分析</li>
+          <li>对比/趋势/漏斗分析</li>
+          <li>PDCA持续改进循环</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>直播电商运营</span><span>第 4 页</span></div>
+</div>
+
+<!-- Slide 5: 考核 -->
+<div class="slide content">
+  <div class="slide-content">
+    <h1>考核评估方式</h1>
+    <div class="columns">
+      <div class="column">
+        <h3>实训任务 (70%)</h3>
+        <ul>
+          <li>直播策划方案 - 20分</li>
+          <li>主播话术设计 - 15分</li>
+          <li>互动活动策划 - 15分</li>
+          <li>数据复盘报告 - 20分</li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>理论考试 (30%)</h3>
+        <ul>
+          <li>选择题 - 20分</li>
+          <li>案例分析 - 30分</li>
+          <li>方案设计 - 20分</li>
+        </ul>
+        <div class="highlight-box" style="margin-top: 12pt;">
+          <h3>及格标准</h3>
+          <p>总分 ≥ 60分，实操单项 ≥ 12分</p>
+        </div>
+      </div>
+    </div>
+    <div class="number-cards" style="margin-top: 16pt;">
+      <div class="card"><div class="num">90+</div><div class="label">优秀</div></div>
+      <div class="card"><div class="num">80+</div><div class="label">良好</div></div>
+      <div class="card"><div class="num">60+</div><div class="label">及格</div></div>
+    </div>
+  </div>
+  <div class="footer"><span>直播电商运营</span><span>第 5 页</span></div>
+</div>
+
+<!-- Slide 6: Ending -->
+<div class="slide ending">
+  <div class="slide-content">
+    <h1>谢谢观看</h1>
+    <p>电商专业核心技能课程系列</p>
+  </div>
+  <div class="footer" style="border-color: rgba(255,255,255,0.2);"><span>直播电商运营</span><span>第 6 页</span></div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,210 @@
+{
+  "code": "SCS001",
+  "name": "智能客服实训",
+  "level": "practical",
+  "duration": "12课时+5实训",
+  "prerequisites": ["电商基础"],
+  "platform": "multi-platform",
+  "tools": ["店小蜜", "智齿科技", "网易七鱼", "ChatGPT"],
+  "modules": [
+    {
+      "id": 1,
+      "name": "客服话术设计基础",
+      "duration": "4课时",
+      "lessons": [
+        {
+          "id": "lesson01",
+          "title": "电商客服角色认知与职业素养",
+          "duration": "2课时",
+          "topics": [
+            "客服岗位认知与职责",
+            "客服职业素养要求",
+            "客服沟通心理学的应用",
+            "客户需求洞察技巧"
+          ]
+        },
+        {
+          "id": "lesson02",
+          "title": "咨询应答话术设计",
+          "duration": "2课时",
+          "topics": [
+            "常见咨询问题分类",
+            "产品咨询应答技巧",
+            "价格咨询处理方法",
+            "物流配送咨询回复",
+            "AI话术生成工具应用"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "销售促单与售后话术",
+      "duration": "4课时",
+      "lessons": [
+        {
+          "id": "lesson03",
+          "title": "销售促单话术设计",
+          "duration": "2课时",
+          "topics": [
+            "客户购买决策心理",
+            "促成交易的话术技巧",
+            "催单与付款引导话术",
+            "异议处理与化解方法",
+            "AI销售话术生成实战"
+          ]
+        },
+        {
+          "id": "lesson04",
+          "title": "售后处理话术设计",
+          "duration": "2课时",
+          "topics": [
+            "售后问题分类与处理原则",
+            "退换货话术设计",
+            "物流异常处理话术",
+            "客户抱怨与投诉应对",
+            "AI售后话术库建设"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "智能客服系统配置",
+      "duration": "4课时",
+      "lessons": [
+        {
+          "id": "lesson05",
+          "title": "智能客服平台认知",
+          "duration": "2课时",
+          "topics": [
+            "主流智能客服平台对比",
+            "店小蜜功能与应用场景",
+            "智齿科技产品特点",
+            "网易七鱼功能介绍",
+            "智能客服选型策略"
+          ]
+        },
+        {
+          "id": "lesson06",
+          "title": "知识库搭建与问答配置",
+          "duration": "2课时",
+          "topics": [
+            "知识库架构设计",
+            "常见问题库建设",
+            "问答对配置技巧",
+            "转人工策略设置",
+            "情绪识别与应对配置"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "客服数据分析",
+      "duration": "4课时",
+      "lessons": [
+        {
+          "id": "lesson07",
+          "title": "客服数据指标体系",
+          "duration": "2课时",
+          "topics": [
+            "响应时效指标",
+            "服务满意度指标",
+            "问题分类统计方法",
+            "客服绩效考核体系",
+            "数据看板搭建"
+          ]
+        },
+        {
+          "id": "lesson08",
+          "title": "AI辅助客服数据分析",
+          "duration": "2课时",
+          "topics": [
+            "ChatGPT数据分析应用",
+            "自动化报告生成",
+            "问题趋势分析",
+            "客户情绪洞察",
+            "数据驱动服务优化"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "客诉处理与危机公关",
+      "duration": "4课时",
+      "lessons": [
+        {
+          "id": "lesson09",
+          "title": "差评预防与处理",
+          "duration": "2课时",
+          "topics": [
+            "差评产生原因分析",
+            "差评预防机制建立",
+            "差评回复策略",
+            "差评转化技巧",
+            "评价管理流程优化"
+          ]
+        },
+        {
+          "id": "lesson10",
+          "title": "投诉升级与危机公关",
+          "duration": "2课时",
+          "topics": [
+            "投诉升级识别标准",
+            "升级投诉处理流程",
+            "危机公关基本原则",
+            "客户关系修复策略",
+            "典型案例分析与复盘"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "综合实训与考核",
+      "duration": "4课时",
+      "lessons": [
+        {
+          "id": "lesson11",
+          "title": "智能客服系统搭建综合实训",
+          "duration": "2课时",
+          "topics": [
+            "完整客服系统配置",
+            "话术库优化整合",
+            "人机协作模式设计",
+            "系统上线测试与优化"
+          ]
+        },
+        {
+          "id": "lesson12",
+          "title": "项目汇报与考核",
+          "duration": "2课时",
+          "topics": [
+            "项目成果展示",
+            "问题答辩",
+            "考核点评",
+            "经验总结与分享"
+          ]
+        }
+      ]
+    }
+  ],
+  "practices": {
+    "customer-service-script-design": "PRACTICES/customer-service-script-design.md",
+    "intelligent-system-configuration": "PRACTICES/intelligent-system-configuration.md",
+    "customer-data-analysis": "PRACTICES/customer-data-analysis.md",
+    "complaint-handling-simulation": "PRACTICES/complaint-handling-simulation.md",
+    "comprehensive-assessment": "PRACTICES/comprehensive-assessment.md"
+  },
+  "teacher_notes": "本课程聚焦电商智能客服核心能力培养，采用理论+实践+项目驱动的教学模式。课程涵盖客服话术设计、智能客服系统配置、数据分析和客诉处理四大核心模块，融合店小蜜、智齿科技、网易七鱼等主流智能客服平台，以及ChatGPT等AI辅助工具。建议以真实电商客服场景为载体，让学生在项目中掌握智能客服的全流程能力。",
+  "version": "1.0",
+  "created_date": "2026-02-28",
+  "optimization_highlights": {
+    "话术设计": "涵盖咨询应答、销售促单、售后处理全流程话术，并引入ChatGPT等AI工具辅助话术生成",
+    "系统配置": "详解店小蜜、智齿科技、网易七鱼三大主流平台的知识库搭建和转人工策略配置",
+    "数据分析": "构建完整的客服数据指标体系，引入AI辅助分析和报告生成",
+    "实战导向": "通过5个完整实训任务，将理论转化为实际操作能力"
+  }
+}

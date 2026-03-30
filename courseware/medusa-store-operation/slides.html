@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Microsoft YaHei', Arial, sans-serif; background: #2563EB; }
+.slide { width: 720pt; height: 405pt; position: relative; overflow: hidden; }
+.slide-content { padding: 40pt; height: 100%; display: flex; flex-direction: column; justify-content: center; }
+
+/* Cover Slide */
+.cover { background: linear-gradient(135deg, #1E3A5F 0%, #2563EB 100%); }
+.cover .logo { position: absolute; top: 30pt; left: 40pt; font-size: 14pt; color: rgba(255,255,255,0.7); }
+.cover h1 { font-size: 36pt; color: #FFFFFF; margin-bottom: 16pt; font-weight: 700; }
+.cover h2 { font-size: 18pt; color: rgba(255,255,255,0.85); font-weight: 400; margin-bottom: 40pt; }
+.cover .tagline { font-size: 14pt; color: rgba(255,255,255,0.6); border-top: 1pt solid rgba(255,255,255,0.2); padding-top: 20pt; margin-top: auto; }
+
+/* Content Slides */
+.content { background: #FFFFFF; }
+.content h1 { font-size: 28pt; color: #1E3A5F; margin-bottom: 24pt; border-left: 4pt solid #2563EB; padding-left: 16pt; }
+.content h2 { font-size: 20pt; color: #2563EB; margin-bottom: 16pt; }
+.content p { font-size: 12pt; color: #4A5568; line-height: 1.8; margin-bottom: 12pt; }
+.content ul { margin-left: 20pt; }
+.content li { font-size: 11pt; color: #4A5568; line-height: 1.8; margin-bottom: 8pt; }
+
+/* Two Column Layout */
+.columns { display: flex; gap: 30pt; }
+.column { flex: 1; }
+.column h3 { font-size: 14pt; color: #2563EB; margin-bottom: 12pt; padding-bottom: 8pt; border-bottom: 2pt solid #2563EB; }
+
+/* Highlight Box */
+.highlight-box { background: linear-gradient(135deg, #EBF4FF 0%, #DBEAFE 100%); border-radius: 8pt; padding: 16pt; margin: 12pt 0; }
+.highlight-box h3 { font-size: 13pt; color: #1E40AF; margin-bottom: 8pt; }
+.highlight-box p { font-size: 11pt; color: #1E3A8A; }
+
+/* Number Cards */
+.number-cards { display: flex; gap: 16pt; }
+.card { flex: 1; background: #F8FAFC; border-radius: 8pt; padding: 16pt; text-align: center; border: 1pt solid #E2E8F0; }
+.card .num { font-size: 28pt; color: #2563EB; font-weight: 700; }
+.card .label { font-size: 10pt; color: #64748B; margin-top: 4pt; }
+
+/* Process Flow */
+.process { display: flex; align-items: center; gap: 8pt; }
+.process-step { background: #2563EB; color: white; padding: 10pt 16pt; border-radius: 20pt; font-size: 10pt; }
+.process-arrow { color: #2563EB; font-size: 14pt; }
+
+/* Footer */
+.footer { position: absolute; bottom: 20pt; left: 40pt; right: 40pt; display: flex; justify-content: space-between; font-size: 9pt; color: #94A3B8; border-top: 1pt solid #E2E8F0; padding-top: 10pt; }
+
+/* Theory Box */
+.theory-box { background: #F0FDF4; border-left: 4pt solid #10B981; padding: 12pt; margin: 8pt 0; border-radius: 0 8pt 8pt 0; }
+.theory-box h4 { font-size: 12pt; color: #047857; margin-bottom: 6pt; }
+.theory-box p { font-size: 10pt; color: #065F46; }
+
+/* Practice Box */
+.practice-box { background: #FEF3C7; border-left: 4pt solid #F59E0B; padding: 12pt; margin: 8pt 0; border-radius: 0 8pt 8pt 0; }
+.practice-box h4 { font-size: 12pt; color: #B45309; margin-bottom: 6pt; }
+.practice-box p { font-size: 10pt; color: #92400E; }
+
+/* Ending Slide */
+.ending { background: linear-gradient(135deg, #2563EB 0%, #1E3A5F 100%); }
+.ending h1 { font-size: 32pt; color: #FFFFFF; text-align: center; }
+.ending p { font-size: 14pt; color: rgba(255,255,255,0.7); text-align: center; margin-top: 20pt; }
+</style>
+</head>
+<body>
+
+<!-- Slide 1: Cover -->
+<div class="slide cover">
+  <div class="slide-content">
+    <div class="logo">电商专业核心技能课程</div>
+    <h1>Medusa 店铺运营</h1>
+    <h2>电子商务实训核心技能</h2>
+    <div class="tagline">
+      商品管理 · 订单处理 · 客户关系 · 营销配置
+    </div>
+  </div>
+  <div class="footer">
+    <span>杭州职业技能学校</span>
+    <span>第 1 页</span>
+  </div>
+</div>
+
+<!-- Slide 2: 课程目标 -->
+<div class="slide content">
+  <div class="slide-content">
+    <h1>课程学习目标</h1>
+    <div class="columns">
+      <div class="column">
+        <h3>核心能力</h3>
+        <ul>
+          <li>商品管理能力：商品上架、属性设置、库存管理</li>
+          <li>订单处理能力：订单生命周期、异常处理、物流追踪</li>
+          <li>客户关系管理：客户分层、信息管理、服务响应</li>
+          <li>营销活动配置：促销设置、优惠券、组合销售</li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>适用对象</h3>
+        <ul>
+          <li>电商专业学生</li>
+          <li>跨境电商方向学员</li>
+          <li>转型进入电商行业人员</li>
+          <li>在职提升人员</li>
+        </ul>
+        <div class="highlight-box" style="margin-top: 16pt;">
+          <h3>培养目标</h3>
+          <p>掌握从商品上架到订单履约的全链路运营技能</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Medusa 店铺运营</span>
+    <span>第 2 页</span>
+  </div>
+</div>
+
+<!-- Slide 3: 技术背景 -->
+<div class="slide content">
+  <div class="slide-content">
+    <h1>Medusa 电商平台</h1>
+    <div class="columns">
+      <div class="column">
+        <h3>什么是 Medusa？</h3>
+        <p>Node.js 生态中最灵活的开源电商平台，采用<strong>Headless（无头）架构</strong>，将前端展示层与后端业务层完全分离。</p>
+        <div class="highlight-box">
+          <h3>核心优势</h3>
+          <p>• 完全开源免费<br>• 高度模块化设计<br>• 强大的插件系统<br>• 原生支持多语言/多货币</p>
+        </div>
+      </div>
+      <div class="column">
+        <h3>为什么选择 Medusa？</h3>
+        <ul>
+          <li><strong>教学友好</strong>：理解业务核心逻辑，不必被复杂UI困扰</li>
+          <li><strong>功能完整</strong>：商品、订单、支付、会员、营销全覆盖</li>
+          <li><strong>易于扩展</strong>：插件系统可快速扩展功能</li>
+          <li><strong>实战性强</strong>：与企业实际使用系统接轨</li>
+        </ul>
+        <div class="number-cards" style="margin-top: 12pt;">
+          <div class="card"><div class="num">4</div><div class="label">周实训</div></div>
+          <div class="card"><div class="num">12</div><div class="label">核心任务</div></div>
+          <div class="card"><div class="num">100%</div><div class="label">实操比例</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Medusa 店铺运营</span>
+    <span>第 3 页</span>
+  </div>
+</div>
+
+<!-- Slide 4: 消费者行为理论 -->
+<div class="slide content">
+  <div class="slide-content">
+    <h1>消费者购买决策过程</h1>
+    <div class="process" style="justify-content: center; margin-bottom: 24pt;">
+      <div class="process-step">问题识别</div>
+      <div class="process-arrow">→</div>
+      <div class="process-step">信息搜索</div>
+      <div class="process-arrow">→</div>
+      <div class="process-step">方案评估</div>
+      <div class="process-arrow">→</div>
+      <div class="process-step">购买决策</div>
+      <div class="process-arrow">→</div>
+      <div class="process-step">购后行为</div>
+    </div>
+    <div class="columns">
+      <div class="column">
+        <div class="theory-box">
+          <h4>问题识别</h4>
+          <p>通过商品展示、内容营销激发需求</p>
+        </div>
+        <div class="theory-box">
+          <h4>信息搜索</h4>
+          <p>提供充分产品信息、用户评价、对比参数</p>
+        </div>
+        <div class="theory-box">
+          <h4>方案评估</h4>
+          <p>帮助建立评估标准，通过差异化影响选择</p>
+        </div>
+      </div>
+      <div class="column">
+        <div class="theory-box">
+          <h4>购买决策</h4>
+          <p>降低购买阻力，提供便捷支付、物流信息</p>
+        </div>
+        <div class="theory-box">
+          <h4>购后行为</h4>
+          <p>关注售后服务，鼓励正面评价收集</p>
+        </div>
+        <div class="practice-box">
+          <h4>Medusa 应用</h4>
+          <p>商品主图设计、详情页文案、搜索优化、评价管理</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Medusa 店铺运营</span>
+    <span>第 4 页</span>
+  </div>
+</div>
+
+<!-- Slide 5: 4P营销理论 -->
+<div class="slide content">
+  <div class="slide-content">
+    <h1>4P 营销理论</h1>
+    <div class="columns">
+      <div class="column">
+        <div class="highlight-box">
+          <h3>产品 (Product)</h3>
+          <p>商品规划、设计、功能、质量、品牌、差异化特征、核心卖点、产品线组合</p>
+        </div>
+        <div class="highlight-box">
+          <h3>价格 (Price)</h3>
+          <p>定价方法、价格调整、折扣策略、促销定价、成本结构分析</p>
+        </div>
+      </div>
+      <div class="column">
+        <div class="highlight-box">
+          <h3>渠道 (Place)</h3>
+          <p>销售渠道选择、物流配送、支付结算、供应链协同</p>
+        </div>
+        <div class="highlight-box">
+          <h3>促销 (Promotion)</h3>
+          <p>广告、公关、销售促进、人员推销、折扣优惠、组合销售</p>
+        </div>
+      </div>
+    </div>
+    <div class="practice-box" style="margin-top: 16pt;">
+      <h4>实训任务</h4>
+      <p>在 Medusa 平台完成：商品上架(产品) → 价格策略配置(价格) → 物流设置(渠道) → 营销活动创建(促销)</p>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Medusa 店铺运营</span>
+    <span>第 5 页</span>
+  </div>
+</div>
+
+<!-- Slide 6: 店铺运营核心任务 -->
+<div class="slide content">
+  <div class="slide-content">
+    <h1>店铺运营核心任务</h1>
+    <div class="columns">
+      <div class="column">
+        <h3>商品层</h3>
+        <ul>
+          <li>选品分析</li>
+          <li>商品上架</li>
+          <li>库存管理</li>
+          <li>价格策略</li>
+        </ul>
+        <h3 style="margin-top: 16pt;">流量层</h3>
+        <ul>
+          <li>流量获取</li>
+          <li>转化优化</li>
+          <li>用户留存</li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>服务层</h3>
+        <ul>
+          <li>客户服务</li>
+          <li>售后处理</li>
+          <li>评价管理</li>
+        </ul>
+        <h3 style="margin-top: 16pt;">数据层</h3>
+        <ul>
+          <li>销售分析</li>
+          <li>运营监控</li>
+          <li>决策支持</li>
+        </ul>
+      </div>
+    </div>
+    <div class="highlight-box" style="margin-top: 12pt;">
+      <h3>本课程重点</h3>
+      <p>聚焦<strong>商品层</strong>和<strong>服务层</strong>的运营能力培养</p>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Medusa 店铺运营</span>
+    <span>第 6 页</span>
+  </div>
+</div>
+
+<!-- Slide 7: 考核方式 -->
+<div class="slide content">
+  <div class="slide-content">
+    <h1>考核评估方式</h1>
+    <div class="columns">
+      <div class="column">
+        <h3>实训任务 (70%)</h3>
+        <ul>
+          <li>商品上架操作 - 20分</li>
+          <li>订单处理流程 - 20分</li>
+          <li>客户关系管理 - 15分</li>
+          <li>营销活动配置 - 15分</li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>理论考试 (30%)</h3>
+        <ul>
+          <li>选择题 - 20分</li>
+          <li>简答题 - 30分</li>
+          <li>方案设计 - 20分</li>
+        </ul>
+        <div class="highlight-box" style="margin-top: 12pt;">
+          <h3>及格标准</h3>
+          <p>总分 ≥ 60分，实操单项 ≥ 12分</p>
+        </div>
+      </div>
+    </div>
+    <div class="number-cards" style="margin-top: 16pt;">
+      <div class="card"><div class="num">90+</div><div class="label">优秀</div></div>
+      <div class="card"><div class="num">80+</div><div class="label">良好</div></div>
+      <div class="card"><div class="num">60+</div><div class="label">及格</div></div>
+      <div class="card"><div class="num">&lt;60</div><div class="label">需重修</div></div>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Medusa 店铺运营</span>
+    <span>第 7 页</span>
+  </div>
+</div>
+
+<!-- Slide 8: Summary -->
+<div class="slide content">
+  <div class="slide-content">
+    <h1>课程总结</h1>
+    <div class="columns">
+      <div class="column">
+        <h3>知识目标</h3>
+        <ul>
+          <li>理解 Medusa 平台架构</li>
+          <li>掌握消费者购买决策理论</li>
+          <li>熟悉 4P 营销理论框架</li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>技能目标</h3>
+        <ul>
+          <li>独立完成商品上架</li>
+          <li>处理订单全流程</li>
+          <li>配置营销活动</li>
+        </ul>
+      </div>
+    </div>
+    <div class="highlight-box" style="margin-top: 20pt;">
+      <h3>下一课程</h3>
+      <p><strong>Medusa 数据运营</strong> - 销售数据分析、运营监控、决策支持</p>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Medusa 店铺运营</span>
+    <span>第 8 页</span>
+  </div>
+</div>
+
+<!-- Slide 9: Ending -->
+<div class="slide ending">
+  <div class="slide-content">
+    <h1>谢谢观看</h1>
+    <p>电商专业核心技能课程系列</p>
+  </div>
+  <div class="footer" style="border-color: rgba(255,255,255,0.2);">
+    <span>Medusa 店铺运营</span>
+    <span>第 9 页</span>
+  </div>
+</div>
+
+</body>
+</html>

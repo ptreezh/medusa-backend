@@ -1,0 +1,93 @@
+{
+  "name": "evolution",
+  "version": "2.0.0",
+  "description": "stigmergy-eb-edu 自动化进化系统 - 在iFlow CLI中执行，定时触发agent和skills完成进化",
+  "type": "automation",
+  "category": "system",
+  
+  "triggers": {
+    "commands": ["/evolve", "进化检查", "执行进化", "运行进化"],
+    "schedule": {
+      "interval_minutes": 30,
+      "enabled": true
+    },
+    "hooks": ["on_session_start", "on_file_change"]
+  },
+  
+  "workflow": {
+    "stages": [
+      {
+        "name": "状态评估",
+        "action": "assess_status",
+        "reads": ["progress.md", "findings.md", "task_plan.md"],
+        "output": "status_snapshot"
+      },
+      {
+        "name": "目标规划",
+        "action": "plan_goals",
+        "checks": ["completion_gap", "quality_gap", "time_gap"],
+        "output": "new_goals"
+      },
+      {
+        "name": "任务重启",
+        "action": "restart_stuck",
+        "thresholds": {
+          "stuck_minutes": 30,
+          "zombie_hours": 24
+        },
+        "output": "restarted_tasks"
+      },
+      {
+        "name": "技能自检",
+        "action": "check_skills",
+        "scan_path": "skills/",
+        "checks": ["file_exists", "content_quality", "theory_mapping"],
+        "output": "skill_health_report"
+      },
+      {
+        "name": "质量门禁",
+        "action": "quality_gate",
+        "checkpoints": {
+          "accuracy": {"weight": 0.30, "min": 0.90},
+          "completeness": {"weight": 0.25, "min": 0.85},
+          "freshness": {"weight": 0.20, "min": 0.80},
+          "consistency": {"weight": 0.25, "min": 0.90}
+        },
+        "pass_threshold": 0.85,
+        "output": "quality_score"
+      },
+      {
+        "name": "进化记录",
+        "action": "log_evolution",
+        "writes": ["progress_log.md"],
+        "creates_snapshot": true
+      }
+    ]
+  },
+  
+  "quality_gate": {
+    "min_score": 0.85,
+    "on_fail": "rollback",
+    "snapshot_before": true
+  },
+  
+  "calls_skills": [
+    "e-commerce-scraper",
+    "curriculum-generator", 
+    "quality-checker"
+  ],
+  
+  "called_by": ["system", "user"],
+  
+  "output": {
+    "log_file": "progress_log.md",
+    "report_dir": "scripts/evolution/reports",
+    "snapshot_dir": "data/snapshots"
+  },
+  
+  "files": {
+    "config": "hooks_config.yaml",
+    "trigger": "evolution_trigger.yaml",
+    "skill_md": "SKILL.md"
+  }
+}

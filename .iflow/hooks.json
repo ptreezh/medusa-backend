@@ -1,0 +1,54 @@
+{
+  "version": "2.0",
+  "name": "stigmergy-eb-edu-evolution",
+  "description": "电商 AI 实训平台持续进化系统",
+  "hooks": {
+    "on_session_start": {
+      "enabled": true,
+      "priority": 50,
+      "script": "F:/aa/stigmergy-eb-edu/scripts/evolution/hook_session_start.py",
+      "actions": [
+        "load_progress_state",
+        "init_evolution_engine",
+        "sync_work_queue"
+      ],
+      "timeout": 30000
+    },
+    "on_session_end": {
+      "enabled": true,
+      "priority": 30,
+      "script": "F:/aa/stigmergy-eb-edu/scripts/evolution/hook_session_end.py",
+      "actions": [
+        "save_progress_state",
+        "queue_pending_tasks",
+        "generate_session_report"
+      ],
+      "timeout": 30000
+    }
+  },
+  "evolution_engine": {
+    "always_on": true,
+    "max_concurrent_tasks": 3,
+    "task_timeout": 600,
+    "retry_policy": {
+      "max_retries": 3,
+      "backoff_multiplier": 2,
+      "initial_delay": 5
+    },
+    "quality_gate": {
+      "min_score": 0.85,
+      "auto_rollback": true
+    }
+  },
+  "work_queue": {
+    "backend": "file",
+    "persist_path": "F:/aa/stigmergy-eb-edu/.evolution/queue.json",
+    "max_size": 1000,
+    "ttl": 86400
+  },
+  "state_management": {
+    "persist_path": "F:/aa/stigmergy-eb-edu/.evolution/state.json",
+    "sync_interval": 60,
+    "checkpoint_interval": 300
+  }
+}

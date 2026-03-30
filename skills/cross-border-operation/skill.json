@@ -1,0 +1,72 @@
+{
+  "name": "cross-border-operation",
+  "version": "1.0.0",
+  "description": "跨境电商运营全链路技能，涵盖平台运营、国际物流、跨境支付、海外营销、合规税务、品牌出海等核心能力，培养具备全球化视野的跨境电商专业人才",
+  "type": "professional",
+  "category": "ecommerce-crossborder",
+  "difficulty": "advanced",
+  "prerequisites": [
+    "电商基础概念",
+    "英语基础",
+    "计算机操作能力",
+    "国际贸易基础知识"
+  ],
+  "learning_outcomes": [
+    "掌握主流跨境电商平台（亚马逊、eBay、速卖通、Temu、TikTok Shop）的运营规则和操作方法",
+    "能够进行市场调研、选品分析和产品listing优化",
+    "掌握国际物流与仓储的管理方法和成本控制技巧",
+    "熟悉跨境支付工具的使用和汇率风险管理",
+    "具备海外营销推广的策划和执行能力",
+    "了解跨境电商合规要求和税务知识",
+    "能够制定品牌出海战略和执行方案"
+  ],
+  "cli_dependencies": [
+    "qwen",
+    "codebuddy"
+  ],
+  "skills_dependencies": [
+    "progressive-teaching-sop",
+    "medusa-store-operation"
+  ],
+  "modules": [
+    {
+      "name": "跨境电商平台运营",
+      "description": "亚马逊、eBay、速卖通、Temu、TikTok Shop等主流平台的运营规则和操作方法",
+      "lessons": 8
+    },
+    {
+      "name": "国际物流与仓储",
+      "description": "跨境物流模式选择、海外仓运营、物流成本控制",
+      "lessons": 6
+    },
+    {
+      "name": "跨境支付与结算",
+      "description": "主流支付工具、汇率风险管理、资金回笼策略",
+      "lessons": 6
+    },
+    {
+      "name": "海外营销推广",
+      "description": "社交媒体营销、搜索引擎营销、网红合作、内容营销",
+      "lessons": 6
+    },
+    {
+      "name": "跨境税务合规",
+      "description": "主要市场VAT要求、知识产权保护、消费者保护法规",
+      "lessons": 4
+    },
+    {
+      "name": "品牌出海战略",
+      "description": "品牌定位与策略、品牌传播与运营、品牌资产管理",
+      "lessons": 6
+    }
+  ],
+  "teaching_method": "四步渐进式教学法",
+  "assessment": {
+    "process": "60%",
+    "result": "40%"
+  },
+  "resources": {
+    "documentation": "各平台卖家中心官方文档",
+    "community": "跨境电商行业社区"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "medusa-store-operation",
+  "version": "1.0.0",
+  "description": "基于Medusa开源电商平台的店铺运营教学技能，涵盖商品管理、订单处理、客户关系管理、营销活动等核心能力",
+  "type": "professional",
+  "category": "ecommerce",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "电商基础概念",
+    "计算机操作能力"
+  ],
+  "learning_outcomes": [
+    "掌握Medusa平台商品管理模块的使用",
+    "能够独立完成店铺日常运营工作",
+    "具备处理常见运营问题的能力",
+    "能够基于数据制定运营策略"
+  ],
+  "cli_dependencies": [
+    "qwen",
+    "codebuddy"
+  ],
+  "skills_dependencies": [
+    "progressive-teaching-sop"
+  ],
+  "modules": [
+    {
+      "name": "商品管理",
+      "description": "商品创建、变体管理、库存管理、价格策略",
+      "lessons": 8
+    },
+    {
+      "name": "订单处理",
+      "description": "订单状态管理、支付集成、物流履约",
+      "lessons": 6
+    },
+    {
+      "name": "客户关系管理",
+      "description": "客户信息管理、客户分层、互动管理",
+      "lessons": 6
+    },
+    {
+      "name": "营销活动",
+      "description": "促销规则、优惠券配置、活动策划",
+      "lessons": 6
+    }
+  ],
+  "teaching_method": "四步渐进式教学法",
+  "assessment": {
+    "process": "60%",
+    "result": "40%"
+  },
+  "resources": {
+    "documentation": "https://docs.medusajs.com/",
+    "community": "https://discord.gg/medusadb"
+  }
+}

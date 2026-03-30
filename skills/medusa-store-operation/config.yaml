@@ -1,0 +1,229 @@
+skill:
+  name: medusa-store-operation
+  display_name: Medusa店铺运营
+  description: 基于Medusa开源电商平台的店铺运营技能
+  version: "1.0.0"
+  author: 电商实战专家团队
+
+# 渐进式用户级别配置
+progressive_levels:
+  - level: 1
+    name: Beginner
+    description: 初级 - 基础操作能力
+    focus_areas:
+      - 电商运营基本概念
+      - Medusa平台界面熟悉
+      - 简单商品上架
+      - 订单状态查看
+    learning_objectives:
+      - 理解电商运营基本概念和核心指标
+      - 掌握Medusa平台基本架构和操作界面
+      - 能够完成简单的商品上架操作
+      - 能够查看和理解订单信息
+    task_count: 5
+
+  - level: 2
+    name: Intermediate
+    description: 中级 - 业务处理能力
+    focus_areas:
+      - 商品管理全功能
+      - 订单异常处理
+      - 客户分层运营
+      - 复杂营销活动配置
+    learning_objectives:
+      - 熟练掌握商品管理的全部功能
+      - 能够处理常见的订单异常情况
+      - 理解客户分层理论，能够进行客户分组
+      - 能够配置复杂的营销活动
+    task_count: 8
+
+  - level: 3
+    name: Advanced
+    description: 高级 - 运营策略能力
+    focus_areas:
+      - 商品运营策略制定
+      - 客户生命周期管理
+      - 业务数据分析
+      - 复杂问题协调处理
+    learning_objectives:
+      - 能够制定完整的商品运营策略
+      - 能够设计并执行客户生命周期管理方案
+      - 能够分析业务数据并提出优化建议
+      - 能够协调多部门解决复杂问题
+    task_count: 6
+
+  - level: 4
+    name: Expert
+    description: 专家级 - 战略思维能力
+    focus_areas:
+      - 全渠道电商运营架构
+      - 运营指标体系设计
+      - 店铺长期发展规划
+      - 团队管理与培训
+    learning_objectives:
+      - 理解全渠道电商运营的整体架构
+      - 能够设计运营指标体系和数据分析框架
+      - 能够制定店铺长期发展规划
+      - 具备一定的团队管理和培训能力
+    task_count: 4
+
+# 核心教学模块
+teaching_modules:
+  - module_id: product_management
+    name: 商品管理
+    description: 商品创建、变体管理、库存管理、价格策略
+    duration: 8课时
+    lessons:
+      - 商品创建与上架
+      - 商品属性与变体管理
+      - 库存数量管理
+      - 库存预警设置
+      - 价格策略配置
+      - 促销价格设置
+      - 商品分类与标签
+      - 商品SEO优化
+
+  - module_id: order_processing
+    name: 订单处理
+    description: 订单状态管理、支付集成、物流履约
+    duration: 6课时
+    lessons:
+      - 订单生命周期理解
+      - 订单状态管理
+      - 支付确认处理
+      - 发货操作与物流
+      - 物流追踪更新
+      - 订单异常处理
+
+  - module_id: customer_management
+    name: 客户关系管理
+    description: 客户信息管理、客户分层、互动管理
+    duration: 6课时
+    lessons:
+      - 客户信息完善
+      - 客户分组管理
+      - RFM客户分层模型
+      - 差异化客户服务
+      - 客户投诉处理
+      - 客户回访与维护
+
+  - module_id: marketing_activities
+    name: 营销活动
+    description: 促销规则、优惠券配置、活动策划
+    duration: 6课时
+    lessons:
+      - 促销工具介绍
+      - 折扣活动配置
+      - 优惠券设置
+      - 满减活动策划
+      - 组合销售设计
+      - 活动效果分析
+
+# 实训任务配置
+practical_tasks:
+  basic_tasks:
+    - task_id: basic_01
+      title: 创建第一个商品
+      description: 掌握商品创建的基本流程
+      difficulty: 1
+      estimated_time: 30分钟
+    - task_id: basic_02
+      title: 处理日常订单
+      description: 熟悉订单处理的基本流程
+      difficulty: 1
+      estimated_time: 30分钟
+    - task_id: basic_03
+      title: 配置简单促销活动
+      description: 掌握促销工具的基本配置方法
+      difficulty: 1
+      estimated_time: 30分钟
+
+  intermediate_tasks:
+    - task_id: intermediate_01
+      title: 商品批量管理
+      description: 掌握商品批量管理的方法和技巧
+      difficulty: 2
+      estimated_time: 60分钟
+    - task_id: intermediate_02
+      title: 订单异常处理
+      description: 掌握订单异常的处理方法和沟通技巧
+      difficulty: 2
+      estimated_time: 60分钟
+    - task_id: intermediate_03
+      title: 客户分层运营
+      description: 掌握客户分层的方法和差异化运营策略
+      difficulty: 2
+      estimated_time: 60分钟
+
+  advanced_tasks:
+    - task_id: advanced_01
+      title: 促销活动策划与执行
+      description: 掌握营销活动策划和执行的全流程
+      difficulty: 3
+      estimated_time: 120分钟
+    - task_id: advanced_02
+      title: 店铺运营诊断与优化
+      description: 具备店铺运营诊断和优化的能力
+      difficulty: 3
+      estimated_time: 120分钟
+
+# 数据源配置
+data_sources:
+  - name: Products API
+    description: 商品数据接口
+    capabilities:
+      - 商品CRUD
+      - 变体管理
+      - 库存查询
+  - name: Orders API
+    description: 订单数据接口
+    capabilities:
+      - 订单查询
+      - 状态更新
+      - 退款处理
+  - name: Customers API
+    description: 客户数据接口
+    capabilities:
+      - 客户管理
+      - 分组操作
+      - 行为追踪
+  - name: Discounts API
+    description: 促销数据接口
+    capabilities:
+      - 折扣配置
+      - 优惠券管理
+      - 活动规则
+
+# 评估配置
+assessment:
+  process_evaluation:
+    weight: 60%
+    criteria:
+      - name: 课堂参与
+        weight: 15%
+      - name: 实训操作
+        weight: 25%
+      - name: 阶段作业
+        weight: 20%
+  result_evaluation:
+    weight: 40%
+    criteria:
+      - name: 期末考试
+        weight: 20%
+      - name: 综合项目
+        weight: 20%
+
+# Medusa API 配置
+medusa_config:
+  api_version: "v2"
+  admin_api_required: true
+  store_api_required: true
+  authentication:
+    - type: api_key
+    - type: jwt
+  webhooks:
+    - order.created
+    - order.updated
+    - order.completed
+    - product.created
+    - customer.created

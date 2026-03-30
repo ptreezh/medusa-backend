@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Microsoft YaHei', Arial, sans-serif; background: #8B5CF6; }
+.slide { width: 720pt; height: 405pt; position: relative; overflow: hidden; }
+.slide-content { padding: 40pt; height: 100%; display: flex; flex-direction: column; justify-content: center; }
+.cover { background: linear-gradient(135deg, #4C1D95 0%, #8B5CF6 100%); }
+.cover h1 { font-size: 36pt; color: #FFFFFF; margin-bottom: 16pt; }
+.cover h2 { font-size: 18pt; color: rgba(255,255,255,0.85); margin-bottom: 40pt; }
+.content { background: #FFFFFF; }
+.content h1 { font-size: 28pt; color: #4C1D95; margin-bottom: 24pt; border-left: 4pt solid #8B5CF6; padding-left: 16pt; }
+.content h2 { font-size: 20pt; color: #8B5CF6; margin-bottom: 16pt; }
+.content ul { margin-left: 20pt; }
+.content li { font-size: 11pt; color: #4A5568; line-height: 1.8; margin-bottom: 8pt; }
+.columns { display: flex; gap: 30pt; }
+.column { flex: 1; }
+.column h3 { font-size: 14pt; color: #8B5CF6; margin-bottom: 12pt; padding-bottom: 8pt; border-bottom: 2pt solid #8B5CF6; }
+.highlight-box { background: #F5F3FF; border-radius: 8pt; padding: 16pt; margin: 12pt 0; }
+.highlight-box h3 { font-size: 13pt; color: #6D28D9; }
+.footer { position: absolute; bottom: 20pt; left: 40pt; right: 40pt; display: flex; justify-content: space-between; font-size: 9pt; color: #94A3B8; border-top: 1pt solid #E2E8F0; padding-top: 10pt; }
+.ending { background: linear-gradient(135deg, #8B5CF6 0%, #4C1D95 100%); }
+.ending h1 { font-size: 32pt; color: #FFFFFF; text-align: center; }
+.ending p { font-size: 14pt; color: rgba(255,255,255,0.7); text-align: center; margin-top: 20pt; }
+</style>
+</head>
+<body>
+
+<!-- Slide 1: Cover -->
+<div class="slide cover">
+  <div class="slide-content">
+    <h1>AI 智能客服</h1>
+    <h2>大语言模型赋能的电商客服</h2>
+    <div class="tagline" style="font-size: 14pt; color: rgba(255,255,255,0.6); border-top: 1pt solid rgba(255,255,255,0.2); padding-top: 20pt; margin-top: auto;">智能问答 · 意图识别 · 情感分析 · 人机协作</div>
+  </div>
+  <div class="footer"><span>AI 智能客服</span><span>第 1 页</span></div>
+</div>
+
+<!-- Slide 2: AI客服价值 -->
+<div class="slide content">
+  <div class="slide-content">
+    <h1>AI 客服的核心价值</h1>
+    <div class="columns">
+      <div class="column">
+        <h3>传统客服痛点</h3>
+        <ul>
+          <li>响应速度慢</li>
+          <li>人力成本高</li>
+          <li>服务时间受限</li>
+          <li>难以批量处理</li>
+          <li>情绪影响服务</li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>AI 客服优势</h3>
+        <div class="highlight-box">
+          <h3>秒级响应</h3>
+          <p>7×24小时即时响应</p>
+        </div>
+        <div class="highlight-box">
+          <h3>成本降低</h3>
+          <p>替代80%重复问题</p>
+        </div>
+        <div class="highlight-box">
+          <h3>情绪稳定</h3>
+          <p>标准化服务无情绪波动</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>AI 智能客服</span><span>第 2 页</span></div>
+</div>
+
+<!-- Slide 3: 核心技能 -->
+<div class="slide content">
+  <div class="slide-content">
+    <h1>核心技能模块</h1>
+    <div class="columns">
+      <div class="column">
+        <h3>系统配置</h3>
+        <ul>
+          <li>客服系统部署</li>
+          <li>知识库构建</li>
+          <li>意图定义</li>
+          <li>对话流程设计</li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>模型优化</h3>
+        <ul>
+          <li>Prompt工程</li>
+          <li>Few-shot学习</li>
+          <li>RAG检索增强</li>
+          <li>人机协作设计</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>AI 智能客服</span><span>第 3 页</span></div>
+</div>
+
+<!-- Slide 4: 考核 -->
+<div class="slide content">
+  <div class="slide-content">
+    <h1>考核评估方式</h1>
+    <div class="columns">
+      <div class="column">
+        <h3>实训任务 (70%)</h3>
+        <ul>
+          <li>系统部署 - 15分</li>
+          <li>知识库构建 - 20分</li>
+          <li>对话流程设计 - 20分</li>
+          <li>效果优化 - 15分</li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>理论考试 (30%)</h3>
+        <ul>
+          <li>选择题 - 20分</li>
+          <li>简答题 - 30分</li>
+        </ul>
+        <div class="highlight-box" style="margin-top: 12pt;">
+          <h3>及格标准</h3>
+          <p>总分 ≥ 60分</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>AI 智能客服</span><span>第 4 页</span></div>
+</div>
+
+<!-- Slide 5: Ending -->
+<div class="slide ending">
+  <div class="slide-content">
+    <h1>谢谢观看</h1>
+    <p>电商专业核心技能课程系列</p>
+  </div>
+  <div class="footer" style="border-color: rgba(255,255,255,0.2);"><span>AI 智能客服</span><span>第 5 页</span></div>
+</div>
+
+</body>
+</html>

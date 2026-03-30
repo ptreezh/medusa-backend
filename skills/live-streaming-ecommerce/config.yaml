@@ -1,0 +1,115 @@
+# 直播电商运营技能配置文件
+
+## 基础设置
+skill:
+  name: "直播电商运营技能"
+  code: "live-streaming-ecommerce"
+  version: "1.0.0"
+  language: "zh-CN"
+  category: "电商运营"
+
+## 难度与先验知识
+difficulty:
+  level: "intermediate"
+  estimated_hours: 40
+  prerequisites:
+    - "具备基本的电商知识"
+    - "了解主流电商平台规则"
+    - "具备良好的表达能力"
+
+## 教学目标
+learning_objectives:
+  - "掌握直播电商全链路运营能力"
+  - "能够独立完成直播策划与执行"
+  - "具备主播核心技能与话术"
+  - "掌握互动营销与转化提升方法"
+  - "建立数据复盘与持续优化体系"
+
+## 课程模块配置
+modules:
+  - id: "直播策划与准备"
+    duration_hours: 8
+    key_topics:
+      - "直播目标设定与受众分析"
+      - "直播主题选择与内容规划"
+      - "产品组合与选品策略"
+      - "直播脚本设计与撰写"
+      - "直播间场景搭建"
+
+  - id: "主播技能与话术"
+    duration_hours: 10
+    key_topics:
+      - "主播镜头表现力训练"
+      - "语言表达与情绪感染"
+      - "产品介绍话术设计"
+      - "FABE法则应用"
+      - "促单逼单技巧"
+      - "互动话术设计"
+
+  - id: "直播技术设备"
+    duration_hours: 6
+    key_topics:
+      - "摄像头与麦克风选型"
+      - "补光系统配置"
+      - "直播软件使用"
+      - "网络环境保障"
+      - "设备调试技巧"
+
+  - id: "互动营销与转化"
+    duration_hours: 8
+    key_topics:
+      - "互动环节设计"
+      - "福利策略制定"
+      - "产品呈现技巧"
+      - "信任建立机制"
+      - "价格策略与促单"
+      - "转化率优化"
+
+  - id: "直播复盘与优化"
+    duration_hours: 8
+    key_topics:
+      - "数据指标体系"
+      - "数据分析方法"
+      - "问题诊断与归因"
+      - "优化方案制定"
+      - "效果跟踪评估"
+
+## 实践痛点配置
+practice_pain_points:
+  - name: "直播转化率低"
+    description: "直播间转化效果差，销售额不达预期"
+    solutions:
+      - "脚本设计方法论"
+      - "话术优化技巧"
+      - "转化技术手段"
+
+  - name: "互动氛围差"
+    description: "观众参与度低，直播间活跃度不足"
+    solutions:
+      - "情绪调动方法"
+      - "互动引导技巧"
+      - "福利设计策略"
+      - "留人技巧"
+
+  - name: "复盘无头绪"
+    description: "数据复盘缺乏方法论，改进方向不明确"
+    solutions:
+      - "数据指标体系"
+      - "分析方法论"
+      - "优化方案制定"
+      - "效果跟踪"
+
+## 评估方式
+assessment:
+  methods:
+    - "理论测验"
+    - "实操演练"
+    - "项目作业"
+    - "直播模拟"
+  passing_score: 70
+
+## 参考文献
+references:
+  - "curriculum/outline.md"
+  - "references/platforms.md"
+  - "references/metrics.md"

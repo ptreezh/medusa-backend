@@ -1,0 +1,85 @@
+{
+  "name": "live-streaming-ecommerce",
+  "version": "1.0.0",
+  "description": "直播电商运营技能，解决直播转化率低、互动氛围差、复盘无头绪等实践痛点，培养具备直播策划、主播技能、互动营销、数据复盘等全链路运营能力的专业人才",
+  "type": "professional",
+  "category": "ecommerce-live",
+  "difficulty": "intermediate",
+  "tags": [
+    "直播电商",
+    "抖音直播",
+    "快手直播",
+    "淘宝直播",
+    "主播培训",
+    "直播运营",
+    "电商带货"
+  ],
+  "prerequisites": [
+    "具备基本的电商知识",
+    "了解主流电商平台规则",
+    "具备良好的表达能力"
+  ],
+  "learning_objectives": [
+    "掌握直播电商全链路运营能力",
+    "能够独立完成直播策划与执行",
+    "具备主播核心技能与话术",
+    "掌握互动营销与转化提升方法",
+    "建立数据复盘与持续优化体系"
+  ],
+  "target_audience": [
+    "电商从业者",
+    "主播新人",
+    "品牌方运营人员",
+    "创业者和MCN机构"
+  ],
+  "level": "四级渐进式教学架构",
+  "modules": [
+    {
+      "id": "module1",
+      "title": "直播策划与准备",
+      "description": "直播策划全流程，包括目标设定、受众分析、主题选择、产品组合、时间规划、场景搭建、脚本撰写等"
+    },
+    {
+      "id": "module2",
+      "title": "主播技能与话术",
+      "description": "主播核心能力培养，包括镜头表现力、语言表达、情绪感染、应变反应、产品介绍话术、促单逼单话术等"
+    },
+    {
+      "id": "module3",
+      "title": "直播技术设备",
+      "description": "直播间设备配置与调试，包括摄像头、麦克风、补光灯、直播软件、网络配置等"
+    },
+    {
+      "id": "module4",
+      "title": "互动营销与转化",
+      "description": "互动策略设计与转化提升方法，包括互动环节设计、福利策略、产品呈现、信任建立、价格策略等"
+    },
+    {
+      "id": "module5",
+      "title": "直播复盘与优化",
+      "description": "数据复盘方法论与持续优化，包括数据指标体系、分析方法、问题诊断、优化方案、效果跟踪等"
+    }
+  ],
+  "practice_focus": [
+    {
+      "pain_point": "直播转化率低",
+      "solution": "脚本设计方法论+话术优化技巧+转化技术手段"
+    },
+    {
+      "pain_point": "互动氛围差",
+      "solution": "情绪调动方法+互动引导技巧+福利设计策略+留人技巧"
+    },
+    {
+      "pain_point": "复盘无头绪",
+      "solution": "数据指标体系+分析方法论+优化方案制定+效果跟踪"
+    }
+  ],
+  "reference_files": [
+    "curriculum/outline.md",
+    "references/platforms.md",
+    "references/metrics.md"
+  ],
+  "author": "Stigmergy Edu Team",
+  "created_date": "2026-02-27",
+  "updated_date": "2026-02-27"
+}

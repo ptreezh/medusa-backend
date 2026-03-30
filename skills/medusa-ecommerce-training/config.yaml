@@ -1,0 +1,17 @@
+training:
+  mode: hybrid
+  default_level: beginner
+  enable_projects: true
+  enable_certification: true
+  
+assessment:
+  passing_score: 70
+  realtime_evaluation: true
+  
+customization:
+  allow_custom_path: true
+  enable_recommendation: true
+  
+curriculum:
+  total_modules: 4
+  estimated_hours: 32

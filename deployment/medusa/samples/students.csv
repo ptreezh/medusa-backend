@@ -1,0 +1,11 @@
+studentId,email,firstName,lastName,class,group,createStore
+2024001,student001@training.local,李,一,电商2024-1班,A组,true
+2024002,student002@training.local,王,二,电商2024-1班,A组,true
+2024003,student003@training.local,赵,三,电商2024-1班,B组,true
+2024004,student004@training.local,钱,四,电商2024-1班,B组,true
+2024005,student005@training.local,孙,五,电商2024-1班,C组,true
+2024006,student006@training.local,周,六,电商2024-1班,C组,true
+2024007,student007@training.local,吴,七,电商2024-1班,A组,true
+2024008,student008@training.local,郑,八,电商2024-1班,B组,true
+2024009,student009@training.local,冯,九,电商2024-1班,C组,true
+2024010,student010@training.local,陈,十,电商2024-1班,A组,true

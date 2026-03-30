@@ -1,0 +1,118 @@
+{
+  "project": {
+    "name": "stigmergy-eb-edu",
+    "version": "1.1.0",
+    "description": "电商专业核心课程实训平台 - 技能与课程体系完善",
+    "base_directory": "F:\\aa\\stigmergy-eb-edu"
+  },
+  "features": [
+    {
+      "id": "skill-assessment",
+      "title": "创建考核评估标准体系",
+      "description": "为各技能创建标准化的考核评估文档，包括评分维度、权重、样题",
+      "priority": "high",
+      "steps": [
+        "创建店铺运营考核标准",
+        "创建直播电商考核标准",
+        "创建私域运营考核标准",
+        "创建AI营销考核标准",
+        "创建跨境电商考核标准",
+        "创建社交电商考核标准",
+        "创建数据运营考核标准",
+        "创建智能客服考核标准"
+      ],
+      "dependencies": [],
+      "status": "completed"
+    },
+    {
+      "id": "skill-marketing",
+      "title": "创建Medusa网络营销技能",
+      "description": "创建基于Medusa的网络营销技能，涵盖SEO/SEM、社交媒体营销、内容营销、付费广告等",
+      "priority": "high",
+      "steps": [
+        "创建skills/medusa-marketing目录结构",
+        "编写SKILL.md营销技能主文档",
+        "创建skill.json技能配置",
+        "创建config.yaml技能设置",
+        "创建curriculum/outline.md课程大纲",
+        "创建references/metrics.md营销指标"
+      ],
+      "dependencies": [],
+      "status": "pending"
+    },
+    {
+      "id": "skill-crossborder-ops",
+      "title": "创建跨境电商运营技能",
+      "description": "创建跨境电商运营技能，涵盖平台选择、国际物流、跨境支付、海外营销、合规税务等",
+      "priority": "high",
+      "steps": [
+        "创建skills/cross-border-operation目录结构",
+        "编写SKILL.md跨境运营技能主文档",
+        "创建skill.json技能配置",
+        "创建config.yaml技能设置",
+        "创建curriculum/outline.md课程大纲",
+        "创建references/regulations.md法规指南"
+      ],
+      "dependencies": [],
+      "status": "pending"
+    },
+    {
+      "id": "update-store-operation",
+      "title": "更新店铺运营技能对接经典理论",
+      "description": "更新现有店铺运营技能，增加网络零售、运营理论对接",
+      "priority": "high",
+      "steps": [
+        "更新SKILL.md增加理论框架",
+        "增加4P营销理论、消费者行为理论",
+        "更新课程大纲对接教材章节",
+        "补充实训任务理论依据"
+      ],
+      "dependencies": [],
+      "status": "pending"
+    },
+    {
+      "id": "update-data-operation",
+      "title": "更新数据运营技能对接经典理论",
+      "description": "更新现有数据运营技能，增加网络运营、数据分析方法论",
+      "priority": "high",
+      "steps": [
+        "更新SKILL.md增加数据分析理论",
+        "增加数据挖掘、统计学基础",
+        "更新课程大纲对接网络零售数据分析",
+        "补充数据运营实训方法"
+      ],
+      "dependencies": [],
+      "status": "pending"
+    },
+    {
+      "id": "course-theory-docs",
+      "title": "创建课程包理论基础文档",
+      "description": "为课程包创建理论对接文档，对接网络零售、网络营销经典理论",
+      "priority": "high",
+      "steps": [
+        "创建foundation/ecommerce-basics/THEORY.md",
+        "创建practical/store-operation/THEORY.md",
+        "创建practical/data-operation/THEORY.md",
+        "创建professional/cross-border-ecommerce/THEORY.md"
+      ],
+      "dependencies": [],
+      "status": "pending"
+    },
+    {
+      "id": "update-curriculum-mapping",
+      "title": "更新课程映射关系",
+      "description": "更新课程与理论教材的映射关系",
+      "priority": "medium",
+      "steps": [
+        "创建课程理论映射表",
+        "更新COURSE.md增加理论章节引用",
+        "创建知识点对照表"
+      ],
+      "dependencies": ["course-theory-docs"],
+      "status": "pending"
+    }
+  ],
+  "total_features": 6,
+  "created": "2026-02-27",
+  "version": "1.0.0"
+}

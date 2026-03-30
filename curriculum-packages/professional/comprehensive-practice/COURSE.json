@@ -1,0 +1,275 @@
+{
+  "code": "CP001",
+  "name": "电商综合实训",
+  "level": "professional",
+  "duration": "64课时",
+  "prerequisites": [
+    "电商运营基础",
+    "营销策划实务",
+    "数据分析入门",
+    "团队协作能力",
+    "AI工具应用基础"
+  ],
+  "pain_points": [
+    {
+      "id": "pp01",
+      "name": "理论与实践脱节",
+      "description": "传统教学注重理论讲解，缺乏真实项目实操，学生难以将知识转化为能力",
+      "solution": "引入全流程真实项目实训，模拟完整电商运营周期，让学生在做中学"
+    },
+    {
+      "id": "pp02",
+      "name": "项目难度把控难",
+      "description": "项目难度要么过简单缺乏挑战性，要么过难导致学生失去信心",
+      "solution": "采用渐进式项目设计，从单一模块到综合项目，分阶段递进"
+    },
+    {
+      "id": "pp03",
+      "name": "团队协作难以评估",
+      "description": "传统考核只看结果，团队成员贡献度难以量化，影响学习积极性",
+      "solution": "引入过程考核机制，建立团队协作评估体系，记录每个成员的工作轨迹"
+    },
+    {
+      "id": "pp04",
+      "name": "AI工具应用不足",
+      "description": "现有课程缺乏AI辅助运营工具的教学，与行业实际脱节",
+      "solution": "系统融入AI辅助运营工具，培养学生人机协作能力"
+    }
+  ],
+  "modules": [
+    {
+      "id": "mod01",
+      "name": "电商项目规划与启动",
+      "lessons": ["lesson01", "lesson02", "lesson03", "lesson04"],
+      "duration": "8课时",
+      "objectives": [
+        "掌握电商项目策划的方法和流程",
+        "理解电商项目的商业模式设计",
+        "能够进行市场调研和竞争分析",
+        "具备项目计划制定和团队分工能力"
+      ],
+      "ai_tools": ["AI市场调研助手", "AI竞品分析工具"]
+    },
+    {
+      "id": "mod02",
+      "name": "店铺搭建与商品管理",
+      "lessons": ["lesson05", "lesson06", "lesson07", "lesson08"],
+      "duration": "12课时",
+      "objectives": [
+        "掌握店铺开设和装修的完整流程",
+        "熟悉商品选品和上架策略",
+        "能够进行商品定价和库存管理",
+        "理解商品详情页设计要点"
+      ],
+      "ai_tools": ["AI商品卖点挖掘", "AI详情页生成", "AI定价助手"]
+    },
+    {
+      "id": "mod03",
+      "name": "营销推广与流量获取",
+      "lessons": ["lesson09", "lesson10", "lesson11", "lesson12"],
+      "duration": "12课时",
+      "objectives": [
+        "掌握站内推广工具的使用方法",
+        "熟悉站外引流策略和渠道",
+        "能够制定整合营销推广方案",
+        "具备付费推广的预算管理和优化能力"
+      ],
+      "ai_tools": ["AI推广文案生成", "AI受众分析", "AI投放优化"]
+    },
+    {
+      "id": "mod04",
+      "name": "客户服务与运营转化",
+      "lessons": ["lesson13", "lesson14", "lesson15", "lesson16"],
+      "duration": "8课时",
+      "objectives": [
+        "掌握客户服务体系的构建方法",
+        "熟悉售前、售中、售后服务流程",
+        "能够处理客户投诉和危机公关",
+        "具备客户关系管理和复购提升能力"
+      ],
+      "ai_tools": ["AI客服话术助手", "AI客户情绪分析", "AI复购预测"]
+    },
+    {
+      "id": "mod05",
+      "name": "数据分析与运营优化",
+      "lessons": ["lesson17", "lesson18", "lesson19", "lesson20"],
+      "duration": "8课时",
+      "objectives": [
+        "掌握电商数据分析的核心指标",
+        "熟悉数据可视化工具的使用",
+        "能够通过数据驱动运营决策",
+        "具备AB测试和效果评估能力"
+      ],
+      "ai_tools": ["AI数据洞察", "AI异常检测", "AI预测分析"]
+    },
+    {
+      "id": "mod06",
+      "name": "多平台整合运营",
+      "lessons": ["lesson21", "lesson22", "lesson23", "lesson24"],
+      "duration": "8课时",
+      "objectives": [
+        "了解主流电商平台的特点和规则",
+        "掌握多平台店铺运营策略",
+        "熟悉跨平台整合营销方法",
+        "具备全渠道运营思维"
+      ],
+      "ai_tools": ["AI全渠道协同", "AI跨平台内容分发"]
+    },
+    {
+      "id": "mod07",
+      "name": "AI辅助运营实战",
+      "lessons": ["lesson25", "lesson26", "lesson27", "lesson28"],
+      "duration": "8课时",
+      "objectives": [
+        "掌握主流AI辅助运营工具的使用方法",
+        "能够运用AI提升电商运营效率",
+        "具备人机协作的运营思维",
+        "理解AI辅助运营的最佳实践"
+      ],
+      "ai_tools": ["AI运营助手", "AI内容生成平台", "AI数据分析平台"]
+    },
+    {
+      "id": "mod08",
+      "name": "综合实训项目",
+      "lessons": ["lesson29", "lesson30", "lesson31", "lesson32"],
+      "duration": "8课时",
+      "objectives": [
+        "完成电商项目全流程实战",
+        "具备团队协作和项目管理能力",
+        "能够独立完成店铺运营工作",
+        "达到电商运营岗位要求"
+      ]
+    }
+  ],
+  "practices": [
+    {
+      "id": "practice01",
+      "name": "电商项目策划实训",
+      "type": "planning",
+      "duration": "4课时",
+      "description": "完成电商项目商业计划书，包括市场分析、商业模式、运营策略等",
+      "ai_assisted": true,
+      "ai_tools": ["AI市场调研", "AI竞品分析", "AI文案生成"]
+    },
+    {
+      "id": "practice02",
+      "name": "店铺搭建实训",
+      "type": "operation",
+      "duration": "8课时",
+      "description": "完成店铺开设、商品上架、页面装修等全流程操作",
+      "ai_assisted": true,
+      "ai_tools": ["AI商品描述", "AI图片处理", "AI详情页生成"]
+    },
+    {
+      "id": "practice03",
+      "name": "营销推广方案设计实训",
+      "type": "design",
+      "duration": "8课时",
+      "description": "制定整合营销推广方案，包括推广策略、预算分配、效果预估等",
+      "ai_assisted": true,
+      "ai_tools": ["AI推广文案", "AI受众分析", "AI投放优化"]
+    },
+    {
+      "id": "practice04",
+      "name": "客户服务实战演练",
+      "type": "operation",
+      "duration": "4课时",
+      "description": "模拟客户服务的完整流程，处理各类客户问题和投诉",
+      "ai_assisted": true,
+      "ai_tools": ["AI话术建议", "AI情绪分析", "AI问题预判"]
+    },
+    {
+      "id": "practice05",
+      "name": "数据分析实战",
+      "type": "analysis",
+      "duration": "4课时",
+      "description": "运用数据分析工具进行店铺诊断和运营优化",
+      "ai_assisted": true,
+      "ai_tools": ["AI数据洞察", "AI异常预警", "AI优化建议"]
+    },
+    {
+      "id": "practice06",
+      "name": "AI辅助运营实战",
+      "type": "operation",
+      "duration": "4课时",
+      "description": "使用AI工具完成商品选品、内容创作、数据分析等运营任务",
+      "ai_assisted": true,
+      "ai_tools": ["AI运营助手", "AI内容生成", "AI数据分析"]
+    },
+    {
+      "id": "practice07",
+      "name": "综合实战项目",
+      "type": "project",
+      "duration": "8课时",
+      "description": "完成电商项目全流程实战，从项目规划到运营优化，全流程使用AI辅助",
+      "ai_assisted": true,
+      "ai_tools": ["全流程AI辅助"]
+    }
+  ],
+  "assessment": {
+    "theoretical": 20,
+    "practical": 50,
+    "process": 20,
+    "team_collaboration": 10,
+    "criteria": {
+      "excellent": "90-100",
+      "good": "80-89",
+      "pass": "60-79",
+      "fail": "0-59"
+    },
+    "process_assessment": {
+      "description": "过程考核记录学生每周的学习进度、任务完成情况和问题解决能力",
+      "weights": {
+        "weekly_progress": 50,
+        "task_completion": 30,
+        "problem_solving": 20
+      },
+      "tools": ["学习日志系统", "任务看板", "AI进度追踪"]
+    },
+    "team_assessment": {
+      "description": "团队协作考核评估每个成员的贡献度、协作能力和领导力",
+      "weights": {
+        "individual_contribution": 40,
+        "team_collaboration": 30,
+        "leadership": 15,
+        "peer_evaluation": 15
+      },
+      "tools": ["团队贡献记录", "协作评价系统"]
+    }
+  },
+  "outcomes": [
+    "具备电商项目全流程运营能力",
+    "能够独立完成店铺开设和日常运营",
+    "掌握营销推广和流量获取技能",
+    "具备客户服务和客户关系管理能力",
+    "掌握数据分析和运营优化方法",
+    "具备多平台整合运营思维",
+    "熟练使用AI辅助运营工具提升工作效率",
+    "具备人机协作的运营思维和能力"
+  ],
+  "ai_tools_coverage": {
+    "description": "课程中引入的AI辅助运营工具覆盖",
+    "categories": [
+      {
+        "category": "内容创作",
+        "tools": ["AI文案生成", "AI图片生成", "AI视频生成", "AI详情页生成"]
+      },
+      {
+        "category": "数据分析",
+        "tools": ["AI数据洞察", "AI趋势预测", "AI异常检测", "AI优化建议"]
+      },
+      {
+        "category": "客户服务",
+        "tools": ["AI客服助手", "AI话术推荐", "AI情绪分析", "AI投诉预警"]
+      },
+      {
+        "category": "营销推广",
+        "tools": ["AI受众分析", "AI投放优化", "AI创意生成", "AI效果预测"]
+      },
+      {
+        "category": "运营管理",
+        "tools": ["AI选品助手", "AI定价策略", "AI库存预测", "AI竞品监控"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "version": "1.0.0",
+  "name": "电商实训教学配置",
+  "description": "Medusa电商平台教学实训配置",
+  
+  "defaultPassword": "Training@123",
+  
+  "teacherRole": {
+    "role": "admin",
+    "permissions": ["all"]
+  },
+  
+  "studentRole": {
+    "role": "user",
+    "permissions": ["read", "create_orders", "create_customers"]
+  },
+  
+  "groups": [
+    {
+      "id": "group-a",
+      "name": "A组",
+      "description": "店铺运营实训",
+      "task": "store-operation",
+      "color": "#2563EB"
+    },
+    {
+      "id": "group-b",
+      "name": "B组",
+      "description": "数据运营实训",
+      "task": "data-operation",
+      "color": "#10B981"
+    },
+    {
+      "id": "group-c",
+      "name": "C组",
+      "description": "营销运营实训",
+      "task": "marketing-operation",
+      "color": "#F59E0B"
+    }
+  ],
+  
+  "tasks": [
+    {
+      "id": "task-store-001",
+      "name": "店铺基础设置",
+      "type": "store-operation",
+      "difficulty": "beginner",
+      "duration": "2课时",
+      "score": 100,
+      "requirements": [
+        "完成店铺基本信息设置",
+        "配置支付方式",
+        "设置配送方式",
+        "上传至少5个商品"
+      ]
+    },
+    {
+      "id": "task-order-001",
+      "name": "订单处理流程",
+      "type": "order-handling",
+      "difficulty": "intermediate",
+      "duration": "2课时",
+      "score": 100,
+      "requirements": [
+        "模拟客户下单",
+        "订单确认与发货",
+        "物流跟踪更新",
+        "售后处理"
+      ]
+    },
+    {
+      "id": "task-data-001",
+      "name": "数据报表分析",
+      "type": "data-analysis",
+      "difficulty": "advanced",
+      "duration": "4课时",
+      "score": 150,
+      "requirements": [
+        "生成销售报表",
+        "分析客户数据",
+        "制作数据可视化",
+        "提出运营建议"
+      ]
+    },
+    {
+      "id": "task-marketing-001",
+      "name": "营销活动策划",
+      "type": "marketing",
+      "difficulty": "intermediate",
+      "duration": "3课时",
+      "score": 120,
+      "requirements": [
+        "制定活动方案",
+        "配置优惠券",
+        "设置促销规则",
+        "效果数据分析"
+      ]
+    }
+  ],
+  
+  "assessment": {
+    "passScore": 60,
+    "grading": {
+      "excellent": { "min": 90, "label": "优秀" },
+      "good": { "min": 80, "label": "良好" },
+      "pass": { "min": 60, "label": "及格" },
+      "fail": { "min": 0, "label": "不及格" }
+    }
+  }
+}

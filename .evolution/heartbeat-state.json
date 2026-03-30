@@ -1,0 +1,31 @@
+{
+  "last_heartbeat": "2026-03-01T11:59:52.650497",
+  "checks": {
+    "health": {
+      "last_run": "2026-03-01T11:42:51.642106",
+      "count": 1,
+      "last_result": "success"
+    },
+    "tasks": {
+      "last_run": "2026-03-01T11:59:52.650497",
+      "count": 3,
+      "last_result": "success"
+    },
+    "memory": {
+      "last_run": "2026-03-01T11:42:51.643154",
+      "count": 1,
+      "last_result": "success"
+    },
+    "reflection": {
+      "last_run": "2026-03-01T11:42:51.644155",
+      "count": 1,
+      "last_result": "success"
+    },
+    "consolidation": {
+      "last_run": null,
+      "count": 0
+    }
+  },
+  "pending_alerts": [],
+  "errors": []
+}

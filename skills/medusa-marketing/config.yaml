@@ -1,0 +1,107 @@
+skill:
+  name: medusa-marketing
+  display_name: Medusa网络营销
+  version: "1.0.0"
+  difficulty: intermediate
+  duration: 48课时
+  type: professional
+  category: ecommerce-marketing
+
+learning:
+  prerequisites:
+    - 基础电商知识
+    - 了解HTML/CSS基础
+    - 熟悉主流社交媒体平台
+
+  objectives:
+    - 掌握Medusa平台的营销工具使用
+    - 理解并应用4P营销理论于电商实践
+    - 掌握搜索引擎营销（SEO/SEM）技能
+    - 具备社交媒体营销运营能力
+    - 能够进行内容营销策划与执行
+    - 熟练使用付费广告投放平台
+    - 建立邮件营销体系
+    - 具备营销数据分析与优化能力
+
+  methodology:
+    - 理论讲授与案例分析相结合
+    - 实践操作与项目驱动
+    - 数据分析与效果导向
+    - 渐进式学习路径
+
+levels:
+  level_1:
+    name: 基础操作
+    duration: 8课时
+    focus: Medusa平台营销工具基础操作
+
+  level_2:
+    name: 中级运营
+    duration: 12课时
+    focus: 内容营销与SEO基础
+
+  level_3:
+    name: 高级策略
+    duration: 14课时
+    focus: 付费广告与数据优化
+
+  level_4:
+    name: 专家级
+    duration: 14课时
+    focus: 全渠道营销整合
+
+modules:
+  - code: sem
+    name: 搜索引擎营销
+    lessons: 6
+
+  - code: social-media
+    name: 社交媒体营销
+    lessons: 6
+
+  - code: content-marketing
+    name: 内容营销
+    lessons: 6
+
+  - code: paid-advertising
+    name: 付费广告投放
+    lessons: 6
+
+  - code: email-marketing
+    name: 邮件营销
+    lessons: 4
+
+  - code: marketing-analytics
+    name: 营销数据分析
+    lessons: 6
+
+tools:
+  required:
+    - Medusa测试环境
+    - Google Analytics
+    - Google Ads
+    - Meta Business Suite
+    - 邮件营销平台（Mailchimp等）
+
+  recommended:
+    - SEO工具（SEMrush、Ahrefs等）
+    - BI数据可视化工具
+    - 设计工具（Canva、Figma等）
+
+assessment:
+  methods:
+    - 理论考试
+    - 实践项目
+    - 案例分析
+    - 课堂参与
+
+  criteria:
+    - 理论知识掌握程度：30%
+    - 实践操作能力：40%
+    - 项目完成质量：20%
+    - 课堂参与度：10%
+
+certification:
+  name: Medusa网络营销专家
+  requirements: 完成全部四个等级课程并通过考核
+  validity_period: 2年

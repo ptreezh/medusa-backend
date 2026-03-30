@@ -1,0 +1,19 @@
+{
+  "vision": "打造最专业的跨境电商AI教育实训平台",
+  "goals": [
+    "构建完整的13+技能体系",
+    "每个技能具备：课件、考核、示例、实践任务",
+    "实现自动化持续进化",
+    "产出高质量教学内容"
+  ],
+  "quality_standards": {
+    "min_courseware_words": 2000,
+    "min_assessment_items": 10,
+    "required_sections": [
+      "理论基础",
+      "核心技能",
+      "实践应用",
+      "考核评估"
+    ]
+  }
+}

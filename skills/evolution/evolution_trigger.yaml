@@ -1,0 +1,83 @@
+# 进化触发钩子
+# 此文件用于iFlow CLI自动化触发进化检查
+# 可通过以下方式触发:
+#   1. 定时触发: 每30分钟自动执行
+#   2. 手动触发: 用户执行 /evolve 命令
+#   3. 事件触发: 文件变更、用户反馈等
+
+trigger:
+  # 定时触发配置
+  schedule:
+    interval_minutes: 30
+    enabled: true
+    
+  # 文件变更触发
+  file_change:
+    watch_paths:
+      - curriculum-packages/**/*.md
+      - skills/**/*.md
+      - progress.md
+      - task_plan.md
+    enabled: true
+    
+  # 手动触发
+  manual:
+    commands:
+      - "/evolve"
+      - "执行进化检查"
+      - "运行stigmergy-eb-edu进化"
+    enabled: true
+
+# 进化检查流程
+workflow:
+  - stage: "状态评估"
+    action: "read_progress"
+    files:
+      - progress.md
+      - findings.md
+      - task_plan.md
+    output: "当前项目状态快照"
+    
+  - stage: "目标规划"
+    action: "analyze_gaps"
+    thresholds:
+      completion_rate_warning: 0.3
+      quality_score_minimum: 0.85
+    output: "新目标和任务列表"
+    
+  - stage: "任务重启"
+    action: "check_stuck_tasks"
+    thresholds:
+      stuck_minutes: 30
+      zombie_hours: 24
+    output: "需要重启的任务"
+    
+  - stage: "技能自检"
+    action: "scan_skills"
+    checks:
+      - has_skill_md: true
+      - has_skill_json: true
+      - content_length_min: 500
+      - has_theory_mapping: false
+    output: "技能健康度报告"
+    
+  - stage: "质量门禁"
+    action: "quality_gate"
+    checkpoints:
+      accuracy: 0.90
+      completeness: 0.85
+      freshness: 0.80
+      consistency: 0.90
+    minimum_score: 0.85
+    output: "质量检查结果"
+
+# 输出配置
+output:
+  log_file: "progress_log.md"
+  report_dir: "reports/evolution"
+  snapshot_dir: "data/snapshots"
+  
+# 下一次进化
+next_evolution:
+  trigger_time: "+30 minutes"
+  auto_start: true

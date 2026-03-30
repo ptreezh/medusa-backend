@@ -1,0 +1,15 @@
+README.md
+setup.py
+cli_anything/eb_edu/__init__.py
+cli_anything/eb_edu/__main__.py
+cli_anything/eb_edu/eb_edu_cli.py
+cli_anything/eb_edu/core/__init__.py
+cli_anything/eb_edu/core/api_client.py
+cli_anything/eb_edu/core/session.py
+cli_anything/eb_edu/utils/__init__.py
+cli_anything_eb_edu.egg-info/PKG-INFO
+cli_anything_eb_edu.egg-info/SOURCES.txt
+cli_anything_eb_edu.egg-info/dependency_links.txt
+cli_anything_eb_edu.egg-info/entry_points.txt
+cli_anything_eb_edu.egg-info/requires.txt
+cli_anything_eb_edu.egg-info/top_level.txt
